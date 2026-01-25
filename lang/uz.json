@@ -27,8 +27,29 @@
 
   "popular_forklifts": "Ommabop forkliftlar",
 
-  "p101_name": "HELI CB 1.5t",
-  "p101_desc": "1500 kg — ixcham va samarali",
+  "product_201_name": "HELI CPCD10-18 K2",
+  "product_201_desc": "Dizelli vilkali yuklovchilar HELI CPCD10/15/18 K2 seriyali",
+
+  "product_202_name": "HELI CPCD20-38 K2",
+  "product_202_desc": "Dizelli vilkali yuklovchilar HELI CPCD20/25/30/35/38 K2 seriyali",
+
+  "product_203_name": "HELI CPCD40-55 K2",
+  "product_203_desc": "Dizelli vilkali yuklovchilar HELI CPCD40/45/50/55 K2 seriyali",
+
+  "product_204_name": "HELI CPCD50-100 K2",
+  "product_204_desc": "Dizelli vilkali yuklovchilar HELI CPCD60/70/80/90/100 K2 seriyali",
+
+  "product_401_name": "HELI CBS10-20J",
+  "product_401_desc": "Yarim elektr pallet stacker HELI CBS10J/15J/20J",
+
+  "product_403_name": "HELI CDD12J",
+  "product_403_desc": "Elektr pallet stacker HELI CDD12J",
+
+  "product_405_name": "HELI CDD15J-RE",
+  "product_405_desc": "Platformali elektr pallet stacker (iqtisodiy tur) HELI CDD15J-RE",
+
+  "product_101_name": "HELI CPD08-12 SQ H4",
+  "product_101_desc": "Elektr vilkali yuklovchilar HELI CPD08/10/12 SQ H4 seriyali",
 
   "view_btn": "Ko‘rish",
   "quote_btn": "Narx so‘rash",
