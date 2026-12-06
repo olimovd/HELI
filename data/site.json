@@ -1,0 +1,34 @@
+{
+  "siteUrl": "https://www.heliuzbekistan.uz",
+  "phone": "+998 95 178 55 55",
+  "phone2": "",
+  "email": "heliuzbekistan1@gmail.com",
+  "address": {
+    "uz": "Toshkent, Oʻzbekiston",
+    "ru": "Ташкент, Узбекистан",
+    "en": "Tashkent, Uzbekistan"
+  },
+  "hours": {
+    "uz": "",
+    "ru": "",
+    "en": ""
+  },
+  "telegram": "https://t.me/Heli_uzb_admin",
+  "instagram": "https://www.instagram.com/heli_uzbekistan_official",
+  "whatsapp": "998951785555",
+  "geo": {
+    "lat": 41.235556,
+    "lng": 69.215
+  },
+  "announcement": {
+    "enabled": false,
+    "uz": "",
+    "ru": "",
+    "en": ""
+  },
+  "emailjs": {
+    "publicKey": "LNsWUF2aP7Th7tjek",
+    "serviceId": "service_go6ktbe",
+    "templateId": "template_j9y2e5m"
+  }
+}

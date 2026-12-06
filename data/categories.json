@@ -1,8 +1,9 @@
-{
-  "1": {
+[
+  {
     "id": 1,
     "slug": "electric-forklifts",
-    "image": "assets/categories/category1.png",
+    "visible": true,
+    "image": "assets/img/categories/electric-forklifts.webp",
     "name": {
       "uz": "Elektr forkliftlar",
       "en": "Electric Forklifts",
@@ -12,14 +13,13 @@
       "uz": "Sokin, ekologik va energiya tejamkor yuk ko'targichlar.",
       "en": "Silent, eco-friendly, energy-efficient forklifts.",
       "ru": "Тихие, экологичные и энергоэффективные погрузчики."
-    },
-    "products": [101, 102, 103, 104, 105, 106, 107, 108]
+    }
   },
-
-  "2": {
+  {
     "id": 2,
     "slug": "diesel-forklifts",
-    "image": "assets/categories/category2.png",
+    "visible": true,
+    "image": "assets/img/categories/diesel-forklifts.webp",
     "name": {
       "uz": "Dizel forkliftlar",
       "en": "Diesel Forklifts",
@@ -29,14 +29,13 @@
       "uz": "Og'ir yuklar va tashqi maydonlar uchun qudratli texnika.",
       "en": "Powerful forklifts for outdoor and heavy-duty operations.",
       "ru": "Мощные погрузчики для тяжелых условий и улицы."
-    },
-    "products": [201, 202, 203, 204, 205, 206, 207, 208]
+    }
   },
-
-  "3": {
+  {
     "id": 3,
     "slug": "reach-trucks",
-    "image": "assets/categories/category3.png",
+    "visible": true,
+    "image": "assets/img/categories/reach-trucks.webp",
     "name": {
       "uz": "Richtraklar",
       "en": "Reach Trucks",
@@ -46,14 +45,13 @@
       "uz": "Tor ombor yo‘laklarida ishlash uchun ideal.",
       "en": "Ideal for narrow-aisle warehouse environments.",
       "ru": "Идеальны для работы в узких складских проходах."
-    },
-    "products": [301, 302, 303]
+    }
   },
-
-  "4": {
+  {
     "id": 4,
     "slug": "stackers",
-    "image": "assets/categories/category4.png",
+    "visible": true,
+    "image": "assets/img/categories/stackers.webp",
     "name": {
       "uz": "Shtabelyerlar",
       "en": "Stackers",
@@ -63,14 +61,13 @@
       "uz": "Palletlarni ko'tarish va joylashtirish uchun iqtisodiy texnika.",
       "en": "Economic equipment for lifting and pallet stacking.",
       "ru": "Экономичное оборудование для подъема и штабелирования."
-    },
-    "products": [401, 402, 403, 404, 405, 406, 407, 408, 409, 410]
+    }
   },
-
-  "5": {
+  {
     "id": 5,
     "slug": "narrow-aisle-stackers",
-    "image": "assets/categories/category5.png",
+    "visible": true,
+    "image": "assets/img/categories/narrow-aisle-stackers.webp",
     "name": {
       "uz": "Tor yo‘lakli shtabelyerlar",
       "en": "Narrow-Aisle Stackers",
@@ -80,14 +77,13 @@
       "uz": "Juda tor ombor yo‘laklarida maksimal samaradorlik.",
       "en": "Maximum efficiency in ultra-narrow storage aisles.",
       "ru": "Максимальная эффективность в узких складских проходах."
-    },
-    "products": [501, 502]
+    }
   },
-
-  "6": {
+  {
     "id": 6,
     "slug": "order-pickers",
-    "image": "assets/categories/category6.png",
+    "visible": true,
+    "image": "assets/img/categories/order-pickers.webp",
     "name": {
       "uz": "Buyurtma yig'uvchilar",
       "en": "Order Pickers",
@@ -97,14 +93,13 @@
       "uz": "Buyurtmalarni tez va aniq yig‘ish uchun yaratilgan texnika.",
       "en": "Designed for fast and precise order picking.",
       "ru": "Созданы для быстрой и точной комплектации заказов."
-    },
-    "products": [601, 602]
+    }
   },
-
-  "7": {
+  {
     "id": 7,
     "slug": "tow-tractors",
-    "image": "assets/categories/category7.png",
+    "visible": true,
+    "image": "assets/img/categories/tow-tractors.webp",
     "name": {
       "uz": "Sklad tortish traktorlar",
       "en": "Tow Tractors",
@@ -114,14 +109,13 @@
       "uz": "Ko‘p miqdordagi yuklarni tashish uchun qulay traktorlar.",
       "en": "Efficient tractors for moving large quantities of goods.",
       "ru": "Эффективные тягачи для перемещения больших грузов."
-    },
-    "products": [701, 702, 703]
+    }
   },
-
-  "8": {
+  {
     "id": 8,
     "slug": "pallet-trucks",
-    "image": "assets/categories/category8.png",
+    "visible": true,
+    "image": "assets/img/categories/pallet-trucks.webp",
     "name": {
       "uz": "Elektro-aravachalar",
       "en": "Electric Pallet Trucks",
@@ -131,14 +125,13 @@
       "uz": "Oson va xavfsiz pallet tashish uchun texnika.",
       "en": "Easy and safe pallet transport equipment.",
       "ru": "Безопасная и удобная техника для перемещения паллет."
-    },
-    "products": [801, 802, 803, 804]
+    }
   },
-
-  "9": {
+  {
     "id": 9,
     "slug": "heavy-forklifts",
-    "image": "assets/categories/category9.png",
+    "visible": true,
+    "image": "assets/img/categories/heavy-forklifts.webp",
     "name": {
       "uz": "Yirik yuk forkliftlar",
       "en": "Heavy-Duty Forklifts",
@@ -148,31 +141,29 @@
       "uz": "Eng og'ir sanoat yuklarini ko‘tarishga mo‘ljallangan.",
       "en": "Engineered for extremely heavy industrial loads.",
       "ru": "Предназначены для сверхтяжелых промышленных грузов."
-    },
-    "products": [901, 902, 903, 904]
+    }
   },
-
-  "11": {
+  {
     "id": 11,
     "slug": "telehandlers",
-    "image": "assets/categories/category11.png",
+    "visible": true,
+    "image": "assets/img/categories/telehandlers.webp",
     "name": {
       "uz": "Telehandlerlar",
       "en": "Telehandlers",
       "ru": "Телескопические погрузчики"
     },
     "desc": {
-      "uz": "Uzoq masофaga ko‘tarиш uchun universal texnika.",
+      "uz": "Baland va uzoqqa ko‘tarish uchun universal texnika.",
       "en": "Versatile equipment for extended lifting.",
       "ru": "Универсальная техника для высоких подъемов."
-    },
-    "products": [1101, 1102]
+    }
   },
-
-  "12": {
+  {
     "id": 12,
     "slug": "reach-stackers",
-    "image": "assets/categories/category12.png",
+    "visible": true,
+    "image": "assets/img/categories/reach-stackers.webp",
     "name": {
       "uz": "Reach-stakerlar",
       "en": "Reach Stackers",
@@ -182,7 +173,6 @@
       "uz": "Konteyner terminallari uchun kuchli yuk ko'tarish texnikasi.",
       "en": "Powerful lifting equipment for container terminals.",
       "ru": "Мощная техника для контейнерных терминалов."
-    },
-    "products": [1201]
+    }
   }
-}
+]

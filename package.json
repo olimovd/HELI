@@ -1,0 +1,14 @@
+{
+  "name": "heli-uzbekistan-site",
+  "private": true,
+  "description": "Static website for heliuzbekistan.uz with a GitHub-backed admin panel",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node src/build.mjs && node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
