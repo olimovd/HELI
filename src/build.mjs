@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { LANGS } from './lib/i18n.mjs';
 import { url, hash, writeFile, copyDir, esc } from './lib/util.mjs';
 import {
-  homePage, catalogPage, categoryPage, productPage, servicePage, automationPage, aboutPage, contactPage, notFoundPage,
+  homePage, inStockPage, catalogPage, categoryPage, productPage, servicePage, automationPage, aboutPage, contactPage, notFoundPage,
 } from './lib/pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -73,6 +73,7 @@ for (const lang of LANGS) {
 
   emit(lang, '/', homePage(ctx('/')));
   emit(lang, '/catalog/', catalogPage(ctx('/catalog/')));
+  emit(lang, '/in-stock/', inStockPage(ctx('/in-stock/')));
   for (const c of categories) emit(lang, `/catalog/${c.slug}/`, categoryPage(ctx(`/catalog/${c.slug}/`), c));
   for (const p of products) emit(lang, `/products/${p.slug}/`, productPage(ctx(`/products/${p.slug}/`), p));
   emit(lang, '/service/', servicePage(ctx('/service/')));
@@ -84,6 +85,7 @@ for (const lang of LANGS) {
 
 pages.push({ path: '/', lastmod: lastmodAll, priority: '1.0' });
 pages.push({ path: '/catalog/', lastmod: lastmodAll, priority: '0.9' });
+pages.push({ path: '/in-stock/', lastmod: products.filter((p) => p.stock === 'in_stock').map((p) => p.updatedAt).filter(Boolean).sort().pop() || lastmodAll, priority: '0.9' });
 for (const c of categories) {
   const lm = products.filter((p) => p.categoryId === c.id).map((p) => p.updatedAt).filter(Boolean).sort().pop();
   pages.push({ path: `/catalog/${c.slug}/`, lastmod: lm, priority: '0.8' });

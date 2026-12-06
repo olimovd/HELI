@@ -9,12 +9,23 @@ import {
 const sortForDisplay = (list) =>
   [...list].sort((a, b) => STOCKS.indexOf(a.stock) - STOCKS.indexOf(b.stock) || (capacityRange(a)?.max ?? 0) - (capacityRange(b)?.max ?? 0));
 
+/** Products grouped the way the catalog shows them: category order first, then the catalog sort. */
+const groupByCategory = (ctx, list) =>
+  ctx.categories
+    .map((c) => ({ c, items: sortForDisplay(list.filter((p) => p.categoryId === c.id)) }))
+    .filter((g) => g.items.length);
+const catalogOrder = (ctx, list) => groupByCategory(ctx, list).flatMap((g) => g.items);
+
 // ---------------------------------------------------------------- HOME
 export function homePage(ctx) {
   const { lang, products, categories, site } = ctx;
-  const inStock = products.filter((p) => p.stock === 'in_stock').length;
-  let featured = products.filter((p) => p.featured);
-  if (featured.length < 4) featured = [...featured, ...sortForDisplay(products.filter((p) => !p.featured))].slice(0, 8);
+  const stockList = catalogOrder(ctx, products.filter((p) => p.stock === 'in_stock'));
+  const inStock = stockList.length;
+  const strip = stockList.slice(0, 4);
+  const stripIds = new Set(strip.map((p) => p.id));
+  const rest = products.filter((p) => !stripIds.has(p.id));
+  let featured = rest.filter((p) => p.featured);
+  if (featured.length < 4) featured = [...featured, ...sortForDisplay(rest.filter((p) => !p.featured))].slice(0, 8);
   featured = sortForDisplay(featured).slice(0, 8);
 
   const body = `
@@ -28,7 +39,7 @@ export function homePage(ctx) {
         <a class="btn btn--red btn--lg" href="${url(lang, '/catalog/')}">${esc(t(lang, 'hero_catalog'))}${icon('arrow')}</a>
         <button class="btn btn--outline btn--lg" type="button" data-quote="">${esc(t(lang, 'cta_quote'))}</button>
       </div>
-      ${inStock ? `<a class="hero__live" href="${url(lang, '/catalog/')}?stock=1"><span class="pulse"></span>${esc(t(lang, 'hero_instock', { n: inStock }))}</a>` : ''}
+      ${inStock ? `<a class="hero__live" href="${url(lang, '/in-stock/')}"><span class="pulse"></span>${esc(t(lang, 'hero_instock', { n: inStock }))}${icon('arrow')}</a>` : ''}
     </div>
     <div class="hero__media">
       ${img(ctx, 'assets/img/hero.webp', 'HELI forklift', { cls: 'hero__img', lazy: false, priority: true })}
@@ -44,7 +55,16 @@ export function homePage(ctx) {
     </dl>
   </div>
 </section>
-
+${inStock ? `
+<section class="sec sec--stock">
+  <div class="wrap">
+    <div class="sec__head">
+      <div><p class="kicker kicker--stock"><span class="pulse"></span>${esc(t(lang, 'home_instock_kicker'))}</p><h2 class="sec__title">${esc(t(lang, 'home_instock_title'))}</h2></div>
+      <a class="link-arrow" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'see_all_n', { n: inStock }))}${icon('arrow')}</a>
+    </div>
+    <div class="pgrid">${strip.map((p) => productCard(ctx, p)).join('')}</div>
+  </div>
+</section>` : ''}
 <section class="sec">
   <div class="wrap">
     <div class="sec__head">
@@ -134,7 +154,6 @@ function filtersPanel(ctx, activeCat) {
     `<label class="chip"><input type="${type}" name="${name}" value="${esc(value)}"${checked ? ' checked' : ''}><span>${esc(label)}</span></label>`;
   return `<aside class="filters" id="filters" aria-label="${esc(t(lang, 'filters'))}">
   <div class="filters__head"><b>${esc(t(lang, 'filters'))}</b><button class="filters__close" type="button" data-filters-close aria-label="${esc(t(lang, 'close'))}">${icon('x')}</button></div>
-  <label class="switch"><input type="checkbox" name="stock" value="1"><span class="switch__ui"></span><span>${esc(t(lang, 'filter_instock'))}</span></label>
   ${activeCat ? '' : `<fieldset class="fgroup"><legend>${esc(t(lang, 'filter_category'))}</legend><div class="chips chips--col">
     ${chip('cat', '', t(lang, 'filter_all'), true)}
     ${categories.map((c) => chip('cat', c.id, `${loc(c.name, lang)}`, false)).join('')}
@@ -257,6 +276,73 @@ ${ctaBand(ctx, { product: name })}`;
   });
 }
 
+// ---------------------------------------------------------------- IN STOCK
+export function inStockPage(ctx) {
+  const { lang } = ctx;
+  const groups = groupByCategory(ctx, ctx.products.filter((p) => p.stock === 'in_stock'));
+  const list = groups.flatMap((g) => g.items);
+  const arriving = catalogOrder(ctx, ctx.products.filter((p) => p.stock === 'arriving'));
+  const updated = list.map((p) => p.updatedAt).filter(Boolean).sort().pop();
+  const crumbs = breadcrumbs(ctx, [{ name: t(lang, 'nav_instock'), href: url(lang, '/in-stock/') }]);
+
+  const groupHtml = (g) => {
+    const name = loc(g.c.name, lang);
+    return `<section class="sgroup" id="${esc(g.c.slug)}" aria-labelledby="g-${esc(g.c.slug)}">
+      <div class="sgroup__head">
+        <h2 class="sgroup__title" id="g-${esc(g.c.slug)}">${esc(name)}<small>${g.items.length}</small></h2>
+        <a class="link-arrow link-arrow--sm" href="${categoryUrl(lang, g.c)}">${esc(t(lang, 'instock_cat_link'))}${icon('arrow')}</a>
+      </div>
+      <div class="pgrid pgrid--catalog">${g.items.map((p) => productCard(ctx, p)).join('')}</div>
+    </section>`;
+  };
+
+  const body = `
+<section class="phead phead--stock">
+  <div class="wrap">
+    ${crumbs.html}
+    <h1 class="phead__title">${esc(t(lang, 'instock_title'))}</h1>
+    <p class="phead__text">${esc(t(lang, 'instock_intro'))}</p>
+    <div class="stockmeta">
+      ${list.length ? `<span class="stockmeta__n"><span class="pulse"></span>${esc(t(lang, 'hero_instock', { n: list.length }))}</span>` : ''}
+      ${updated ? `<span class="stockmeta__date">${icon('clock')}${esc(t(lang, 'instock_updated', { date: formatDate(updated, lang) }))}</span>` : ''}
+    </div>
+    ${groups.length > 1 ? `<nav class="catnav" aria-label="${esc(t(lang, 'filter_category'))}">
+      ${groups.map((g) => `<a href="#${esc(g.c.slug)}">${esc(loc(g.c.name, lang))}<small>${g.items.length}</small></a>`).join('')}
+    </nav>` : ''}
+  </div>
+</section>
+<section class="sec sec--tight">
+  <div class="wrap">
+    ${groups.length ? groups.map(groupHtml).join('') : `<div class="empty">
+      ${icon('box', 'i empty__ic')}
+      <h2>${esc(t(lang, 'instock_empty_title'))}</h2>
+      <p>${esc(t(lang, 'instock_empty_text'))}</p>
+      <div class="empty__btns">
+        <button class="btn btn--red" type="button" data-quote="">${esc(t(lang, 'cta_quote'))}</button>
+        <a class="btn btn--outline" href="${url(lang, '/catalog/')}">${esc(t(lang, 'nav_catalog'))}</a>
+      </div>
+    </div>`}
+  </div>
+</section>
+${arriving.length ? `<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="sec__head">
+      <div><p class="kicker">${esc(t(lang, 'arriving_kicker'))}</p><h2 class="sec__title">${esc(t(lang, 'arriving_title'))}</h2><p class="lead">${esc(t(lang, 'arriving_text'))}</p></div>
+    </div>
+    <div class="pgrid pgrid--catalog">${arriving.map((p) => productCard(ctx, p)).join('')}</div>
+  </div>
+</section>` : ''}
+${ctaBand(ctx, { title: t(lang, 'instock_cta_title'), text: t(lang, 'instock_cta_text') })}`;
+
+  return layout(ctx, {
+    title: t(lang, 'instock_seo_title'),
+    desc: list.length ? t(lang, 'instock_seo_desc', { n: t(lang, 'models_count', { n: list.length }) }) : t(lang, 'instock_intro'),
+    body,
+    jsonld: [crumbs.ld, list.length ? itemListLd(ctx, list) : null],
+    bodyClass: 'page-instock',
+  });
+}
+
 // ---------------------------------------------------------------- PRODUCT
 export function productPage(ctx, p) {
   const { lang, site } = ctx;
@@ -306,7 +392,7 @@ export function productPage(ctx, p) {
       <div class="prod__info">
         <p class="kicker">${esc(catName)}</p>
         <h1 class="prod__title">${esc(p.name)}</h1>
-        <div class="prod__status">${stockBadge(lang, p, 'badge--lg')}</div>
+        <div class="prod__status">${stockBadge(lang, p, 'badge--lg')}${p.stock === 'in_stock' ? `<a class="link-arrow link-arrow--sm" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'prod_instock_more'))}${icon('arrow')}</a>` : ''}</div>
         ${short ? `<p class="prod__lead">${esc(short)}</p>` : ''}
         <dl class="keyspecs">${keyspecs.map(([ic, k, v]) => `<div>${icon(ic)}<dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <div class="prod__buy">

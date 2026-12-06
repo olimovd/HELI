@@ -186,11 +186,13 @@
     }
 
     var params = new URLSearchParams(location.search);
-    ['q', 'stock', 'cat', 'drive', 'cap', 'sort'].forEach(function (k) { if (params.has(k)) setVal(k, params.get(k)); });
+    // The old "in stock only" switch became its own page.
+    if (params.get('stock') === '1') { location.replace((lang === 'uz' ? '' : '/' + lang) + '/in-stock/'); return; }
+    ['q', 'cat', 'drive', 'cap', 'sort'].forEach(function (k) { if (params.has(k)) setVal(k, params.get(k)); });
 
     function apply() {
       var q = val('q').trim().toLowerCase().replace(/\s+/g, ' ');
-      var stock = val('stock'), c = val('cat'), drive = val('drive'), cap = val('cap'), sort = val('sort') || 'default';
+      var c = val('cat'), drive = val('drive'), cap = val('cap'), sort = val('sort') || 'default';
       var range = cap ? cap.split('-').map(Number) : null;
       var shown = 0;
       cards.forEach(function (el) {
@@ -200,7 +202,6 @@
           var hay = d.name + ' ' + d.name.replace(/[\s-]/g, '');
           ok = q.split(' ').every(function (w) { return hay.indexOf(w) !== -1 || hay.indexOf(w.replace(/[\s-]/g, '')) !== -1; });
         }
-        if (ok && stock) ok = d.stock === 'in_stock';
         if (ok && c) ok = d.cat === c;
         if (ok && drive) ok = d.drive === drive;
         if (ok && range) {
@@ -224,7 +225,6 @@
 
       var out = new URLSearchParams();
       if (q) out.set('q', val('q').trim());
-      if (stock) out.set('stock', '1');
       if (c) out.set('cat', c);
       if (drive) out.set('drive', drive);
       if (cap) out.set('cap', cap);

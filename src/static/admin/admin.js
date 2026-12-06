@@ -524,8 +524,14 @@
     }
     const field = el.dataset.field;
     if (field === 'stock') p.stock = el.value;
-    else if (field === 'qty') p.qty = el.value === '' ? null : Math.max(0, parseInt(el.value, 10) || 0);
-    else if (field === 'visible') p.visible = el.checked;
+    else if (field === 'qty') {
+      p.qty = el.value === '' ? null : Math.max(0, parseInt(el.value, 10) || 0);
+      // A warehouse count only makes sense for "in stock"; switch it so the item shows up on /in-stock/.
+      if (p.qty > 0 && (p.stock === 'on_order' || p.stock === 'out_of_stock')) {
+        p.stock = 'in_stock';
+        toast('Holat “Omborda bor” ga o‘zgartirildi — mahsulot saytdagi “Omborda bor” bo‘limida chiqadi.', 'ok');
+      }
+    } else if (field === 'visible') p.visible = el.checked;
     else return;
     if (field === 'visible' && p.visible && !p.images.length) toast('Diqqat: bu mahsulotda rasm yo‘q — saytda bo‘sh rasm ko‘rinadi.', '');
     renderProducts();
@@ -659,7 +665,7 @@
         <h4>Mavjudlik va narx</h4>
         <div class="seg">${Object.entries(STOCK).map(([k, v]) => html`<label><input type="radio" name="stock" value="${k}" ${k === d.stock ? 'checked' : ''}><span class="s-${k}">${v}</span></label>`)}</div>
         <div class="grid2">
-          <label class="label"><span>Omborda soni <small>(ixtiyoriy — saytda “3 dona” bo‘lib chiqadi)</small></span><input class="input" type="number" min="0" name="qty" value="${d.qty ?? ''}"></label>
+          <label class="label"><span>Omborda soni <small>(ixtiyoriy — “Omborda bor” bo‘lsa, saytda “3 dona” bo‘lib chiqadi)</small></span><input class="input" type="number" min="0" name="qty" value="${d.qty ?? ''}"></label>
           <label class="label"><span>Narx <small>(bo‘sh bo‘lsa — “Narx so‘rov bo‘yicha”)</small></span>
             <span style="display:flex;gap:8px"><input class="input" type="number" min="0" step="any" name="price" value="${d.price ?? ''}" placeholder="—">
             <select class="select" name="currency" style="width:110px">${['USD', 'UZS'].map((c) => html`<option ${c === d.currency ? 'selected' : ''}>${c}</option>`)}</select></span></label>
@@ -738,6 +744,10 @@
     }
 
     form.addEventListener('input', (e) => {
+      if (e.target.name === 'qty' && Number(e.target.value) > 0) {
+        const cur = form.querySelector('input[name=stock]:checked');
+        if (cur && (cur.value === 'on_order' || cur.value === 'out_of_stock')) form.querySelector('input[name=stock][value=in_stock]').checked = true;
+      }
       if (e.target.name === 'name' && !slugTouched) {
         const s = uniqueSlug(slugify(e.target.value), takenSlugs());
         form.elements.slug.value = s;

@@ -130,8 +130,10 @@ export { contactButtons, tel };
 
 function header(ctx, path) {
   const { lang, site } = ctx;
+  const nInStock = ctx.products.filter((p) => p.stock === 'in_stock').length;
   const nav = [
     ['/catalog/', 'nav_catalog'],
+    ['/in-stock/', 'nav_instock', nInStock],
     ['/service/', 'nav_service'],
     ['/automation/', 'nav_automation'],
     ['/about/', 'nav_about'],
@@ -154,7 +156,9 @@ ${ann}<header class="hdr" data-hdr>
     </a>
     <nav class="nav" id="site-nav" aria-label="${esc(t(lang, 'menu'))}">
       <ul class="nav__list">${nav
-        .map(([p, k]) => `<li><a href="${url(lang, p)}"${isActive(p) ? ' aria-current="page"' : ''}>${esc(t(lang, k))}</a></li>`)
+        .map(([p, k, n]) => n === undefined
+          ? `<li><a href="${url(lang, p)}"${isActive(p) ? ' aria-current="page"' : ''}>${esc(t(lang, k))}</a></li>`
+          : `<li><a class="nav__stock" href="${url(lang, p)}"${isActive(p) ? ' aria-current="page"' : ''}><i class="nav__dot${n ? '' : ' is-off'}"></i>${esc(t(lang, k))}${n ? `<span class="nav__count">${n}</span>` : ''}</a></li>`)
         .join('')}</ul>
       <div class="nav__extra">
         <div class="lang" aria-label="Language">${langs}</div>
@@ -195,6 +199,7 @@ function footer(ctx) {
       <h2 class="ftr__h">${esc(t(lang, 'footer_company'))}</h2>
       <ul class="ftr__list">
         <li><a href="${url(lang, '/catalog/')}">${esc(t(lang, 'all_models'))}</a></li>
+        <li><a href="${url(lang, '/in-stock/')}">${esc(t(lang, 'nav_instock'))}</a></li>
         <li><a href="${url(lang, '/service/')}">${esc(t(lang, 'nav_service'))}</a></li>
         <li><a href="${url(lang, '/service/')}#spare-parts">${esc(t(lang, 'spare_title'))}</a></li>
         <li><a href="${url(lang, '/automation/')}">${esc(t(lang, 'nav_automation'))}</a></li>
