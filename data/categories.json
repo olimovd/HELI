@@ -162,7 +162,7 @@
   {
     "id": 12,
     "slug": "reach-stackers",
-    "visible": true,
+    "visible": false,
     "image": "assets/img/categories/reach-stackers.webp",
     "name": {
       "uz": "Reach-stakerlar",
