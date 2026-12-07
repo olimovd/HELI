@@ -4718,5 +4718,49 @@
       }
     ],
     "updatedAt": "2026-12-06"
+  },
+  {
+    "id": 1202,
+    "slug": "heli-cpd20-38-k2",
+    "categoryId": 1,
+    "name": "HELI CPD20-38 K2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cpd20-38-k2-mxcst9m9uqq.webp",
+      "assets/uploads/products/heli-cpd20-38-k2-mxcst9pibn4.webp",
+      "assets/uploads/products/heli-cpd20-38-k2-mxcst9sm2h3.webp",
+      "assets/uploads/products/heli-cpd20-38-k2-mxcst9vkpq8.webp",
+      "assets/uploads/products/heli-cpd20-38-k2-mxcst9yfm21.webp"
+    ],
+    "shortDesc": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "fullDesc": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "variants": [],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "2000-3800 kg",
+        "values": []
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "3000-7000 mm",
+        "values": []
+      }
+    ],
+    "updatedAt": "2026-12-07"
   }
 ]
