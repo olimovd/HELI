@@ -363,7 +363,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd15-38-g2.webp"
+      "assets/uploads/products/heli-cpd15-38-g2-mxczv1w8x98.webp",
+      "assets/uploads/products/heli-cpd15-38-g2-mxczv3yl26f.webp",
+      "assets/uploads/products/heli-cpd15-38-g2-mxczv550ldn.webp",
+      "assets/uploads/products/heli-cpd15-38-g2-mxczvg1qgoq.webp",
+      "assets/uploads/products/heli-cpd15-38-g2-mxczvhqaahh.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD15/18/20/25/30/35/38 G2 seriyali",
@@ -477,7 +481,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": 105,
