@@ -246,7 +246,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd13-20-sq-g3.webp"
+      "assets/uploads/products/heli-cpd13-20-sq-g3-mxcz4fnfqi1.webp",
+      "assets/uploads/products/heli-cpd13-20-sq-g3-mxcz4fuzxgh.webp",
+      "assets/uploads/products/heli-cpd13-20-sq-g3-mxcz4g2czu1.webp",
+      "assets/uploads/products/heli-cpd13-20-sq-g3-mxcz4ga6qp3.webp",
+      "assets/uploads/products/heli-cpd13-20-sq-g3-mxcz4gd8xe7.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD13/15/16/18/20 SQ G3 seriyali",
@@ -344,7 +348,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": 104,
