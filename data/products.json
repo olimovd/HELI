@@ -4756,17 +4756,123 @@
       "ru": "",
       "en": ""
     },
-    "variants": [],
+    "variants": [
+      "CPD20 K2",
+      "CPD25 K2",
+      "CPD30 K2",
+      "CPD35 K2",
+      "CPD38 K2"
+    ],
     "specs": [
       {
         "key": "capacity",
-        "unit": "2000-3800 kg",
-        "values": []
+        "unit": "kg",
+        "values": [
+          "2000",
+          "2500",
+          "3000",
+          "3500",
+          "3800"
+        ]
       },
       {
         "key": "liftingHeight",
-        "unit": "3000-7000 mm",
-        "values": []
+        "unit": "mm",
+        "values": [
+          "3000-7000",
+          "3000-7000",
+          "3000-7000",
+          "3000-7000",
+          "3000-7000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "500",
+          "500",
+          "500",
+          "500",
+          "500"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2540",
+          "2610",
+          "2792",
+          "2798",
+          "2800"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1160",
+          "1160",
+          "1225",
+          "1225",
+          "1225"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2120",
+          "2120",
+          "2140",
+          "2140",
+          "2140"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1220",
+          "1220",
+          "1220",
+          "1220",
+          "1220"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "",
+        "values": [
+          "Litiy - ion",
+          "Litiy - ion",
+          "Litiy - ion",
+          "Litiy - ion",
+          "Litiy - ion"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic/Pneumatic",
+          "Pneumatic/Pneumatic",
+          "Pneumatic/Pneumatic",
+          "Pneumatic/Pneumatic",
+          "Pneumatic/Pneumatic"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "14/15",
+          "14/15",
+          "14/15",
+          "14/15",
+          "13/14"
+        ]
       }
     ],
     "updatedAt": "2026-12-07"
