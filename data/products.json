@@ -6,7 +6,7 @@
     "name": "HELI CPD08-12 SQ H4",
     "drive": "electric",
     "stock": "in_stock",
-    "qty": 2,
+    "qty": 0,
     "price": null,
     "currency": "USD",
     "featured": true,
@@ -94,7 +94,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": 102,
