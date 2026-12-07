@@ -9,7 +9,7 @@
     "qty": 0,
     "price": null,
     "currency": "USD",
-    "featured": true,
+    "featured": false,
     "visible": true,
     "images": [
       "assets/uploads/products/heli-cpd08-12-sq-h4-mxctz88kwro.webp",
@@ -113,7 +113,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd15-38-h4.webp"
+      "assets/uploads/products/heli-cpd15-38-h4-mxcxlnocap0.webp",
+      "assets/uploads/products/heli-cpd15-38-h4-mxcxlvvnnfz.webp",
+      "assets/uploads/products/heli-cpd15-38-h4-mxcxlx4m8r4.webp",
+      "assets/uploads/products/heli-cpd15-38-h4-mxcxlyemp15.webp",
+      "assets/uploads/products/heli-cpd15-38-h4-mxcxlzsnzxf.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD15/18/20/25/30/35/38 H4 seriyali",
@@ -227,7 +231,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": 103,
