@@ -1,6 +1,7 @@
 import { t, T, SPEC_LABELS } from './i18n.mjs';
 import { esc, url, loc, unit, capacityRange, formatCapacity, liftRange, formatLift, formatPrice, formatDate, richText, truncate } from './util.mjs';
 import { icon } from './icons.mjs';
+import { formatKg, formatMm, positionTags, positionLabel, etaText, unitsInStock } from './stock.mjs';
 import {
   layout, img, productCard, categoryCard, breadcrumbs, quoteForm, stockBadge, organizationLd,
   productUrl, categoryUrl, contactButtons, tel, SCHEMA_AVAIL, STOCKS,
@@ -21,6 +22,7 @@ export function homePage(ctx) {
   const { lang, products, categories, site } = ctx;
   const stockList = catalogOrder(ctx, products.filter((p) => p.stock === 'in_stock'));
   const inStock = stockList.length;
+  const units = unitsInStock(products);
   const strip = stockList.slice(0, 4);
   const stripIds = new Set(strip.map((p) => p.id));
   const rest = products.filter((p) => !stripIds.has(p.id));
@@ -39,7 +41,7 @@ export function homePage(ctx) {
         <a class="btn btn--red btn--lg" href="${url(lang, '/catalog/')}">${esc(t(lang, 'hero_catalog'))}${icon('arrow')}</a>
         <button class="btn btn--outline btn--lg" type="button" data-quote="">${esc(t(lang, 'cta_quote'))}</button>
       </div>
-      ${inStock ? `<a class="hero__live" href="${url(lang, '/in-stock/')}"><span class="pulse"></span>${esc(t(lang, 'hero_instock', { n: inStock }))}${icon('arrow')}</a>` : ''}
+      ${inStock ? `<a class="hero__live" href="${url(lang, '/in-stock/')}"><span class="pulse"></span>${esc(t(lang, 'units_in_stock', { n: units }))}${icon('arrow')}</a>` : ''}
     </div>
     <div class="hero__media">
       ${img(ctx, 'assets/img/hero.webp', 'HELI forklift', { cls: 'hero__img', lazy: false, priority: true })}
@@ -60,7 +62,7 @@ ${inStock ? `
   <div class="wrap">
     <div class="sec__head">
       <div><p class="kicker kicker--stock"><span class="pulse"></span>${esc(t(lang, 'home_instock_kicker'))}</p><h2 class="sec__title">${esc(t(lang, 'home_instock_title'))}</h2></div>
-      <a class="link-arrow" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'see_all_n', { n: inStock }))}${icon('arrow')}</a>
+      <a class="link-arrow" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'see_all_n', { n: units }))}${icon('arrow')}</a>
     </div>
     <div class="pgrid">${strip.map((p) => productCard(ctx, p)).join('')}</div>
   </div>
@@ -277,22 +279,81 @@ ${ctaBand(ctx, { product: name })}`;
 }
 
 // ---------------------------------------------------------------- IN STOCK
+/** One warehouse position: capacity, lift height, equipment, quantity, price, quote button. */
+function cfgRow(ctx, p, pos) {
+  const { lang } = ctx;
+  const tags = positionTags(pos, lang);
+  const note = loc(pos.note, lang);
+  const price = formatPrice(pos, lang);
+  const label = positionLabel(p, pos, lang);
+  const eta = etaText(pos, lang);
+  const cap = formatKg(pos.capacity, lang);
+  const lift = formatMm(pos.liftHeight, lang);
+  return `<li class="cfg${pos.status === 'arriving' ? ' cfg--arriving' : ''}">
+    ${pos.image ? `<a class="cfg__photo" href="/${esc(pos.image)}" target="_blank" rel="noopener" title="${esc(t(lang, 'cfg_photo'))}">${img(ctx, pos.image, label, { cls: 'cfg__img' })}</a>` : ''}
+    <div class="cfg__spec">
+      ${cap ? `<span title="${esc(t(lang, 'key_capacity'))}">${icon('weight')}<b>${esc(cap)}</b></span>` : ''}
+      ${lift ? `<span title="${esc(t(lang, 'key_lift'))}">${icon('lift')}<b>${esc(lift)}</b></span>` : ''}
+    </div>
+    <div class="cfg__info">
+      ${tags.length ? `<ul class="cfg__tags">${tags.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${note ? `<p class="cfg__note">${esc(note)}</p>` : ''}
+    </div>
+    <div class="cfg__side">
+      ${pos.status === 'arriving' ? `<span class="badge badge--arriving"><i></i>${esc(eta ? t(lang, 'cfg_eta', { date: eta }) : t(lang, 'stock_arriving'))}</span>` : ''}
+      <span class="cfg__qty">${esc(t(lang, 'qty_units', { n: pos.qty }))}</span>
+      <span class="cfg__price${price ? '' : ' cfg__price--muted'}">${esc(price || t(lang, 'price_on_request'))}</span>
+      <button class="btn btn--dark btn--sm" type="button" data-quote="${esc(label)}">${esc(t(lang, 'cta_quote'))}</button>
+    </div>
+  </li>`;
+}
+
+/** A model with its positions; models marked "in stock" by hand (no positions) get one plain row. */
+function stockItem(ctx, p, status) {
+  const { lang } = ctx;
+  const href = productUrl(lang, p);
+  const rows = p.positions.filter((x) => x.status === status);
+  const units = rows.reduce((s, x) => s + x.qty, 0) || (status === 'in_stock' && p.qty > 0 ? p.qty : 0);
+  const sub = [t(lang, 'drive_' + p.drive), rows.length ? t(lang, 'cfg_count', { n: rows.length }) : '', units ? t(lang, 'qty_units', { n: units }) : ''].filter(Boolean).join(' · ');
+  const price = formatPrice(p, lang);
+  const plain = `<li class="cfg cfg--plain">
+    <div class="cfg__info"><p class="cfg__note">${esc(t(lang, 'cfg_ask'))}</p></div>
+    <div class="cfg__side">
+      ${status === 'arriving' ? `<span class="badge badge--arriving"><i></i>${esc(t(lang, 'stock_arriving'))}</span>` : ''}
+      <span class="cfg__price${price ? '' : ' cfg__price--muted'}">${esc(price || t(lang, 'price_on_request'))}</span>
+      <button class="btn btn--dark btn--sm" type="button" data-quote="${esc(p.name)}">${esc(t(lang, 'cta_quote'))}</button>
+    </div>
+  </li>`;
+  return `<article class="sitem">
+    <a class="sitem__media" href="${href}" tabindex="-1" aria-hidden="true">${img(ctx, p.images[0], p.name, { cls: 'sitem__img' })}</a>
+    <div class="sitem__head">
+      <div><h3 class="sitem__title"><a href="${href}">${esc(p.name)}</a></h3><p class="sitem__sub">${esc(sub)}</p></div>
+      <a class="link-arrow link-arrow--sm" href="${href}">${esc(t(lang, 'details'))}${icon('arrow')}</a>
+    </div>
+    <ul class="cfgs">${rows.length ? rows.map((pos) => cfgRow(ctx, p, pos)).join('') : plain}</ul>
+  </article>`;
+}
+
+const unitsOf = (p) => (p.qty > 0 ? p.qty : 1);
+
 export function inStockPage(ctx) {
   const { lang } = ctx;
   const groups = groupByCategory(ctx, ctx.products.filter((p) => p.stock === 'in_stock'));
   const list = groups.flatMap((g) => g.items);
-  const arriving = catalogOrder(ctx, ctx.products.filter((p) => p.stock === 'arriving'));
+  const units = unitsInStock(ctx.products);
+  const arriving = catalogOrder(ctx, ctx.products.filter((p) => p.positions.some((x) => x.status === 'arriving') || (!p.hasPositions && p.stock === 'arriving')));
   const updated = list.map((p) => p.updatedAt).filter(Boolean).sort().pop();
   const crumbs = breadcrumbs(ctx, [{ name: t(lang, 'nav_instock'), href: url(lang, '/in-stock/') }]);
+  const groupUnits = (g) => g.items.reduce((s, p) => s + unitsOf(p), 0);
 
   const groupHtml = (g) => {
     const name = loc(g.c.name, lang);
     return `<section class="sgroup" id="${esc(g.c.slug)}" aria-labelledby="g-${esc(g.c.slug)}">
       <div class="sgroup__head">
-        <h2 class="sgroup__title" id="g-${esc(g.c.slug)}">${esc(name)}<small>${g.items.length}</small></h2>
+        <h2 class="sgroup__title" id="g-${esc(g.c.slug)}">${esc(name)}<small>${esc(t(lang, 'qty_units', { n: groupUnits(g) }))}</small></h2>
         <a class="link-arrow link-arrow--sm" href="${categoryUrl(lang, g.c)}">${esc(t(lang, 'instock_cat_link'))}${icon('arrow')}</a>
       </div>
-      <div class="pgrid pgrid--catalog">${g.items.map((p) => productCard(ctx, p)).join('')}</div>
+      <div class="slist">${g.items.map((p) => stockItem(ctx, p, 'in_stock')).join('')}</div>
     </section>`;
   };
 
@@ -303,11 +364,11 @@ export function inStockPage(ctx) {
     <h1 class="phead__title">${esc(t(lang, 'instock_title'))}</h1>
     <p class="phead__text">${esc(t(lang, 'instock_intro'))}</p>
     <div class="stockmeta">
-      ${list.length ? `<span class="stockmeta__n"><span class="pulse"></span>${esc(t(lang, 'hero_instock', { n: list.length }))}</span>` : ''}
+      ${units ? `<span class="stockmeta__n"><span class="pulse"></span>${esc(t(lang, 'units_in_stock', { n: units }))}</span>` : ''}
       ${updated ? `<span class="stockmeta__date">${icon('clock')}${esc(t(lang, 'instock_updated', { date: formatDate(updated, lang) }))}</span>` : ''}
     </div>
     ${groups.length > 1 ? `<nav class="catnav" aria-label="${esc(t(lang, 'filter_category'))}">
-      ${groups.map((g) => `<a href="#${esc(g.c.slug)}">${esc(loc(g.c.name, lang))}<small>${g.items.length}</small></a>`).join('')}
+      ${groups.map((g) => `<a href="#${esc(g.c.slug)}">${esc(loc(g.c.name, lang))}<small>${groupUnits(g)}</small></a>`).join('')}
     </nav>` : ''}
   </div>
 </section>
@@ -329,7 +390,7 @@ ${arriving.length ? `<section class="sec sec--paper">
     <div class="sec__head">
       <div><p class="kicker">${esc(t(lang, 'arriving_kicker'))}</p><h2 class="sec__title">${esc(t(lang, 'arriving_title'))}</h2><p class="lead">${esc(t(lang, 'arriving_text'))}</p></div>
     </div>
-    <div class="pgrid pgrid--catalog">${arriving.map((p) => productCard(ctx, p)).join('')}</div>
+    <div class="slist">${arriving.map((p) => stockItem(ctx, p, 'arriving')).join('')}</div>
   </div>
 </section>` : ''}
 ${ctaBand(ctx, { title: t(lang, 'instock_cta_title'), text: t(lang, 'instock_cta_text') })}`;
@@ -361,6 +422,7 @@ export function productPage(ctx, p) {
   const images = p.images.length ? p.images : [null];
   const related = sortForDisplay(ctx.products.filter((x) => x.categoryId === p.categoryId && x.id !== p.id)).slice(0, 4);
   const notify = p.stock === 'out_of_stock';
+  const stockRows = p.positions.filter((x) => x.status === 'in_stock');
   const waHref = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(t(lang, 'wa_text', { name: p.name }))}` : '';
 
   const keyspecs = [
@@ -392,7 +454,7 @@ export function productPage(ctx, p) {
       <div class="prod__info">
         <p class="kicker">${esc(catName)}</p>
         <h1 class="prod__title">${esc(p.name)}</h1>
-        <div class="prod__status">${stockBadge(lang, p, 'badge--lg')}${p.stock === 'in_stock' ? `<a class="link-arrow link-arrow--sm" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'prod_instock_more'))}${icon('arrow')}</a>` : ''}</div>
+        <div class="prod__status">${stockBadge(lang, p, 'badge--lg')}${stockRows.length ? `<a class="link-arrow link-arrow--sm" href="#stock">${esc(t(lang, 'prod_stock_link', { n: stockRows.length }))}${icon('chevron')}</a>` : p.stock === 'in_stock' ? `<a class="link-arrow link-arrow--sm" href="${url(lang, '/in-stock/')}">${esc(t(lang, 'prod_instock_more'))}${icon('arrow')}</a>` : ''}</div>
         ${short ? `<p class="prod__lead">${esc(short)}</p>` : ''}
         <dl class="keyspecs">${keyspecs.map(([ic, k, v]) => `<div>${icon(ic)}<dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <div class="prod__buy">
@@ -413,6 +475,14 @@ export function productPage(ctx, p) {
     </div>
   </div>
 </section>
+
+${p.positions.length ? `<section class="sec sec--tight pstock" id="stock">
+  <div class="wrap">
+    <h2 class="sec__title sec__title--sm">${esc(t(lang, stockRows.length ? 'prod_stock_title' : 'arriving_title'))}</h2>
+    <p class="pstock__text">${esc(t(lang, 'prod_stock_text'))}</p>
+    <ul class="cfgs cfgs--wide">${p.positions.map((pos) => cfgRow(ctx, p, pos)).join('')}</ul>
+  </div>
+</section>` : ''}
 
 ${full || specTable ? `<section class="sec sec--paper">
   <div class="wrap prod-details${full && specTable ? '' : ' prod-details--single'}">
@@ -440,6 +510,16 @@ ${related.length ? `<section class="sec">
   <img alt="${esc(p.name)}" data-lightbox-img>
 </dialog>`;
 
+  const priced = stockRows.filter((x) => x.price != null && x.price !== '' && Number.isFinite(Number(x.price)));
+  const cur = priced.length && priced.every((x) => (x.currency || 'USD') === (priced[0].currency || 'USD')) ? (priced[0].currency === 'UZS' ? 'UZS' : 'USD') : null;
+  const aggOffer = cur ? {
+    '@type': 'AggregateOffer',
+    priceCurrency: cur,
+    lowPrice: Math.min(...priced.map((x) => Number(x.price))),
+    highPrice: Math.max(...priced.map((x) => Number(x.price))),
+    offerCount: priced.reduce((s, x) => s + x.qty, 0),
+    availability: SCHEMA_AVAIL.in_stock,
+  } : null;
   const productLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -452,6 +532,7 @@ ${related.length ? `<section class="sec">
     description: truncate(short ? `${short} ${full}` : full, 600) || p.name,
     image: p.images.map((s) => `${site.siteUrl}/${s}`),
     url: site.siteUrl + productUrl(lang, p),
+    ...(!price && aggOffer ? { offers: aggOffer } : {}),
     ...(price
       ? {
           offers: {

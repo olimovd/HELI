@@ -9,7 +9,7 @@
     owner: 'olimovd',
     repo: 'HELI',
     branch: 'main',
-    files: { products: 'data/products.json', categories: 'data/categories.json', site: 'data/site.json' },
+    files: { products: 'data/products.json', stock: 'data/stock.json', categories: 'data/categories.json', site: 'data/site.json' },
     maxImage: 1600,
   };
   const API = 'https://api.github.com';
@@ -24,6 +24,14 @@
     out_of_stock: 'Sotuvda yo‘q',
   };
   const DRIVE = { electric: 'Elektr', diesel: 'Dizel', lpg: 'Gaz (LPG)', manual: 'Qo‘lda' };
+  // warehouse positions (data/stock.json) — keys must match src/lib/stock.mjs
+  const PSTATUS = { in_stock: 'Omborda', arriving: 'Yo‘lda', reserved: 'Band qilingan' };
+  const MAST = { '': '— ko‘rsatilmagan', duplex: '2 seksiyali', duplex_ffl: '2 seksiyali, to‘liq erkin ko‘tarish (FFL)', triplex: '3 seksiyali' };
+  const OPTS = {
+    sideshift: 'Yon siljitish (side shift)', positioner: 'Vilka pozitsioneri', longforks: 'Uzaytirilgan vilkalar', solid: 'Quyma shinalar',
+    nonmarking: 'Iz qoldirmaydigan shinalar', lithium: 'Litiy batareya', cabin: 'Kabina', bluelight: 'Ko‘k xavfsizlik chirog‘i',
+  };
+  const HEIGHTS = [3000, 3300, 3500, 4000, 4500, 4800, 5000, 5500, 6000];
   const SPECS = {
     capacity: ['Yuk ko‘tarish quvvati', 'kg'],
     loadCenter: ['Yuk markazi', 'mm'],
@@ -66,6 +74,7 @@
     plus: '<path d="M12 5v14M5 12h14"/>',
     x: '<path d="M18 6 6 18M6 6l12 12"/>',
     up: '<path d="m18 15-6-6-6 6"/>',
+    box: '<path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/>',
     down: '<path d="m6 9 6 6 6-6"/>',
     left: '<path d="m15 18-6-6 6-6"/>',
     right: '<path d="m9 18 6-6-6-6"/>',
@@ -88,6 +97,10 @@
     return s;
   }
 
+  const n2 = (v) => String(Math.round(v * 100) / 100).replace('.', ',');
+  const fmtKg = (kg) => (kg == null || kg === '' ? '' : kg < 1000 ? `${kg} kg` : `${n2(kg / 1000)} t`);
+  const fmtMm = (mm) => (mm == null || mm === '' ? '' : `${n2(mm / 1000)} m`);
+
   function b64ToText(b64) {
     const bin = atob(b64.replace(/\n/g, ''));
     return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
@@ -107,11 +120,13 @@
     baseSha: null,
     original: {},        // file key -> original text
     products: [],
+    stock: [],
     categories: [],
     site: {},
     uploads: new Map(),  // repo path -> { blob, url, before, after }
     tab: 'products',
     filter: { q: '', cat: '', stock: '', vis: '' },
+    sfilter: { q: '', cat: '', product: '', status: '' },
     selected: new Set(),
     saving: false,
   };
@@ -150,6 +165,16 @@
     return b64ToText(blob.content);
   }
 
+  async function readData(key, path, sha) {
+    try {
+      return await readFileAt(path, sha);
+    } catch (err) {
+      // data/stock.json is optional: a missing file is an empty warehouse
+      if (key === 'stock' && (err.status === 404 || /not found/i.test(err.message))) return '[]\n';
+      throw err;
+    }
+  }
+
   async function loadData() {
     let sha = 'demo';
     if (!S.demo) {
@@ -157,10 +182,11 @@
       sha = ref.object.sha;
     }
     const texts = {};
-    for (const [k, p] of Object.entries(CONFIG.files)) texts[k] = await readFileAt(p, sha);
+    for (const [k, p] of Object.entries(CONFIG.files)) texts[k] = await readData(k, p, sha);
     S.baseSha = sha;
     S.original = texts;
     S.products = JSON.parse(texts.products);
+    S.stock = JSON.parse(texts.stock);
     S.categories = JSON.parse(texts.categories);
     S.site = JSON.parse(texts.site);
     S.uploads.clear();
@@ -190,6 +216,21 @@
       out.push(`${p.name}: ${parts.join(', ') || 'tahrirlandi'}`);
     }
     for (const o of oldP.values()) if (!newP.has(o.id)) out.push(`− O‘chirildi: ${o.name}`);
+    const oldS = new Map(origList('stock').map((x) => [x.id, x]));
+    const newS = new Set(S.stock.map((x) => x.id));
+    for (const x of S.stock) {
+      const o = oldS.get(x.id);
+      if (!o) { out.push(`+ Omborga: ${posName(x)} — ${x.qty} dona`); continue; }
+      if (JSON.stringify({ ...o, updatedAt: null }) === JSON.stringify({ ...x, updatedAt: null })) continue;
+      const parts = [];
+      if (o.qty !== x.qty) parts.push(`soni: ${o.qty} → ${x.qty}`);
+      if (o.status !== x.status) parts.push(`${PSTATUS[o.status]} → ${PSTATUS[x.status]}`);
+      if (o.visible !== x.visible) parts.push(x.visible ? 'saytda ko‘rsatildi' : 'yashirildi');
+      if ((o.price ?? null) !== (x.price ?? null) || o.currency !== x.currency) parts.push('narx');
+      if (['productId', 'variant', 'capacity', 'liftHeight', 'mast', 'options', 'year', 'eta', 'note', 'image'].some((k) => JSON.stringify(o[k]) !== JSON.stringify(x[k]))) parts.push('konfiguratsiya');
+      out.push(`Ombor · ${posName(x)}: ${parts.join(', ') || 'tahrirlandi'}`);
+    }
+    for (const o of oldS.values()) if (!newS.has(o.id)) out.push(`− Ombordan olindi: ${posName(o)}`);
     if (serialize(S.categories) !== S.original.categories) out.push('Turkumlar o‘zgardi');
     if (serialize(S.site) !== S.original.site) out.push('Sozlamalar (kontaktlar) o‘zgardi');
     return out;
@@ -198,7 +239,41 @@
     const oldP = new Map(origList('products').map((p) => [p.id, JSON.stringify(p)]));
     return new Set(S.products.filter((p) => oldP.get(p.id) !== JSON.stringify(p)).map((p) => p.id));
   }
+  function changedStockIds() {
+    const old = new Map(origList('stock').map((x) => [x.id, JSON.stringify(x)]));
+    return new Set(S.stock.filter((x) => old.get(x.id) !== JSON.stringify(x)).map((x) => x.id));
+  }
   const isDirty = () => changes().length > 0;
+
+  // ------------------------------------------------------------------ warehouse helpers (mirror src/lib/stock.mjs)
+  const posOf = (pid) => S.stock.filter((x) => x.productId === pid);
+  const isLive = (x) => x.visible !== false && x.qty > 0 && (x.status === 'in_stock' || x.status === 'arriving');
+  /** The status the site will show for a product: from its positions if it has any, else the manual one. */
+  function effStock(p) {
+    const all = posOf(p.id);
+    if (!all.length) return { stock: p.stock, qty: p.qty, managed: false, n: 0 };
+    const live = all.filter(isLive);
+    const inS = live.filter((x) => x.status === 'in_stock');
+    if (inS.length) return { stock: 'in_stock', qty: inS.reduce((s, x) => s + x.qty, 0), managed: true, n: all.length };
+    const stock = live.length ? 'arriving' : p.stock === 'in_stock' || p.stock === 'arriving' ? 'on_order' : p.stock;
+    return { stock, qty: null, managed: true, n: all.length };
+  }
+  function posName(x) {
+    const p = S.products.find((q) => q.id === x.productId);
+    return [p ? p.name : `#${x.productId}`, fmtKg(x.capacity), fmtMm(x.liftHeight)].filter(Boolean).join(' · ');
+  }
+  /** Capacity (kg) / lift height (mm) of a product variant from its spec table. */
+  function specNum(p, key, i) {
+    const row = (p?.specs || []).find((s) => s.key === key);
+    if (!row) return null;
+    // no variant chosen: use the value only if every variant has the same one (e.g. standard 3000 mm mast)
+    const vals = i >= 0 ? [row.values[i]] : [...new Set(row.values)];
+    if (vals.length !== 1) return null;
+    const v = parseFloat(String(vals[0] ?? '').replace(/\s/g, '').replace(',', '.'));
+    if (!Number.isFinite(v)) return null;
+    return Math.round(v * ((key === 'capacity' && row.unit === 't') || (key === 'liftingHeight' && row.unit === 'm') ? 1000 : 1));
+  }
+  const unitsOnShelf = () => S.stock.filter((x) => x.status === 'in_stock' && x.visible !== false).reduce((s, x) => s + (x.qty || 0), 0);
 
   // ------------------------------------------------------------------ image helpers
   function imgUrl(path) {
@@ -362,12 +437,15 @@
 
   // ------------------------------------------------------------------ shell
   function renderShell() {
+    const h = location.hash.slice(1);
+    if (['products', 'stock', 'categories', 'settings'].includes(h)) S.tab = h;
     app.className = '';
     app.innerHTML = String(html`
     <header class="top"><div class="top__in">
       <div class="top__brand"><img src="/assets/img/logo-red.png" alt="HELI"><span>Admin panel</span></div>
       <nav class="tabs" role="tablist">
         <button role="tab" data-tab="products">Mahsulotlar</button>
+        <button role="tab" data-tab="stock">Ombor <span class="tabn" data-stockn></span></button>
         <button role="tab" data-tab="categories">Turkumlar</button>
         <button role="tab" data-tab="settings">Sozlamalar</button>
       </nav>
@@ -381,7 +459,7 @@
     <div id="savebar"></div>`);
     $('.tabs').addEventListener('click', (e) => {
       const b = e.target.closest('[data-tab]');
-      if (b) { S.tab = b.dataset.tab; renderView(); }
+      if (b) { S.tab = b.dataset.tab; history.replaceState(null, '', '#' + S.tab); renderView(); }
     });
     $('[data-act="logout"]').addEventListener('click', async () => {
       if (isDirty() && !(await confirmBox({ title: 'Saqlanmagan o‘zgarishlar bor', text: 'Chiqsangiz, ular yo‘qoladi.', ok: 'Baribir chiqish', danger: true }))) return;
@@ -392,7 +470,10 @@
 
   function renderView() {
     $$('.tabs [data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === S.tab)));
+    const n = $('[data-stockn]');
+    if (n) n.textContent = unitsOnShelf() || '';
     if (S.tab === 'products') renderProducts();
+    else if (S.tab === 'stock') renderStock();
     else if (S.tab === 'categories') renderCategories();
     else renderSettings();
     renderSavebar();
@@ -412,6 +493,7 @@
     $('[data-act="discard"]', box).addEventListener('click', async () => {
       if (!(await confirmBox({ title: 'O‘zgarishlarni bekor qilasizmi?', text: 'Oxirgi saqlangan holatga qaytadi.', ok: 'Bekor qilish', danger: true }))) return;
       S.products = JSON.parse(S.original.products);
+      S.stock = JSON.parse(S.original.stock);
       S.categories = JSON.parse(S.original.categories);
       S.site = JSON.parse(S.original.site);
       S.selected.clear();
@@ -433,7 +515,7 @@
       .map((p, i) => ({ p, i }))
       .filter(({ p }) => (!q || p.name.toLowerCase().includes(q) || p.slug.includes(q))
         && (!f.cat || String(p.categoryId) === f.cat)
-        && (!f.stock || p.stock === f.stock)
+        && (!f.stock || effStock(p).stock === f.stock)
         && (!f.vis || (f.vis === 'on' ? p.visible : !p.visible)))
       .sort((a, b) => (order.get(a.p.categoryId) ?? 99) - (order.get(b.p.categoryId) ?? 99) || a.i - b.i)
       .map(({ p }) => p);
@@ -452,7 +534,7 @@
         ${stat('Jami', all.length, 'vis', '', '')}
         ${stat('Saytda', count((p) => p.visible), 'vis', 'on', '#121418')}
         ${stat('Yashirin', count((p) => !p.visible), 'vis', 'off', '#d5d2ca')}
-        ${Object.entries(STOCK).map(([k, v]) => stat(v, count((p) => p.stock === k), 'stock', k, `var(--${{ in_stock: 'green', arriving: 'blue', on_order: 'amber', out_of_stock: 'grey' }[k]})`))}
+        ${Object.entries(STOCK).map(([k, v]) => stat(v, count((p) => effStock(p).stock === k), 'stock', k, `var(--${{ in_stock: 'green', arriving: 'blue', on_order: 'amber', out_of_stock: 'grey' }[k]})`))}
       </div>
       <div class="filters">
         <input class="input" type="search" placeholder="Model nomi bo‘yicha qidirish…" data-f="q" value="${f.q}">
@@ -486,17 +568,21 @@
       const head = p.categoryId !== lastCat ? html`<div class="group-h">${catName(p.categoryId)}</div>` : '';
       lastCat = p.categoryId;
       const warn = !p.images.length ? html` · <span class="prow__warn">rasm yo‘q</span>` : '';
+      const eff = effStock(p);
       return html`${head}<div class="prow ${changed.has(p.id) ? 'is-changed' : ''} ${p.visible ? '' : 'is-off'}" data-id="${p.id}">
         <input class="prow__check" type="checkbox" data-sel ${S.selected.has(p.id) ? 'checked' : ''} aria-label="Tanlash">
         ${imgTag(p.images[0], 'prow__thumb', p.name)}
         <div class="prow__name"><b data-act="edit">${p.name || '(nomsiz)'}</b><span>${p.variants.length ? p.variants.length + ' ta modifikatsiya' : 'modifikatsiya yo‘q'}${p.price ? ` · ${p.price} ${p.currency === 'UZS' ? 'so‘m' : '$'}` : ''}${warn}</span></div>
         <div class="prow__ctrl">
-          <select class="select stock stock--${p.stock}" data-field="stock" aria-label="Holat">${Object.entries(STOCK).map(([k, v]) => html`<option value="${k}" ${k === p.stock ? 'selected' : ''}>${v}</option>`)}</select>
-          <input class="input qty" type="number" min="0" step="1" placeholder="soni" data-field="qty" value="${p.qty ?? ''}" title="Omborda nechta (ixtiyoriy)">
+          ${eff.managed
+            ? html`<button class="poschip stock--${eff.stock}" data-act="positions" type="button" title="Holat Ombor bo‘limidagi pozitsiyalardan olinadi — ochish">${STOCK[eff.stock]}${eff.qty ? ` · ${eff.qty} dona` : ''}<small>${eff.n} poz.</small></button>`
+            : html`<select class="select stock stock--${p.stock}" data-field="stock" aria-label="Holat">${Object.entries(STOCK).map(([k, v]) => html`<option value="${k}" ${k === p.stock ? 'selected' : ''}>${v}</option>`)}</select>
+          <input class="input qty" type="number" min="0" step="1" placeholder="soni" data-field="qty" value="${p.qty ?? ''}" title="Omborda nechta (ixtiyoriy)">`}
           <label class="toggle" title="Saytda ko‘rinsin"><input type="checkbox" data-field="visible" ${p.visible ? 'checked' : ''}><span class="toggle__ui"></span></label>
           <button class="star ${p.featured ? 'is-on' : ''}" data-field="featured" title="Bosh sahifada ko‘rsatish" type="button">${starSvg}</button>
           <span class="prow__actions">
             <button class="btn btn--icon btn--ghost" data-act="edit" title="Tahrirlash" type="button">${icon('edit')}</button>
+            <button class="btn btn--icon btn--ghost" data-act="addpos" title="Omborga pozitsiya qo‘shish (masalan 1,5 t · 3 m)" type="button">${icon('box')}</button>
             <button class="btn btn--icon btn--ghost" data-act="dup" title="Nusxa olish" type="button">${icon('copy')}</button>
             <a class="btn btn--icon btn--ghost" href="/products/${p.slug}/" target="_blank" rel="noopener" title="Saytda ko‘rish">${icon('eye')}</a>
             <button class="btn btn--icon btn--ghost btn--danger" data-act="del" title="O‘chirish" type="button">${icon('trash')}</button>
@@ -546,6 +632,8 @@
     if (star) { p.featured = !p.featured; renderProducts(); renderSavebar(); return; }
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'edit') openProductEditor(p);
+    if (act === 'positions') { S.tab = 'stock'; S.sfilter = { q: '', cat: '', product: String(p.id), status: '' }; history.replaceState(null, '', '#stock'); renderView(); return; }
+    if (act === 'addpos') { openPositionEditor(null, { productId: p.id }); return; }
     if (act === 'dup') {
       const c = clone(p);
       c.id = Math.max(0, ...S.products.map((x) => x.id)) + 1;
@@ -555,14 +643,16 @@
       openProductEditor(c, { isNew: true });
     }
     if (act === 'del') {
+      const np = posOf(p.id).length;
       const ok = await confirmBox({
         title: `“${p.name}” o‘chirilsinmi?`,
-        text: 'Maslahat: vaqtincha olib tashlash uchun o‘chirish o‘rniga “Saytda ko‘rinsin” tugmasini o‘chiring. O‘chirish faqat “Saqlash”dan keyin kuchga kiradi.',
+        text: 'Maslahat: vaqtincha olib tashlash uchun o‘chirish o‘rniga “Saytda ko‘rinsin” tugmasini o‘chiring. O‘chirish faqat “Saqlash”dan keyin kuchga kiradi.' + (np ? ` Bu modelning ombordagi ${np} ta pozitsiyasi ham o‘chiriladi.` : ''),
         ok: 'O‘chirish',
         danger: true,
       });
       if (!ok) return;
       S.products = S.products.filter((x) => x.id !== p.id);
+      S.stock = S.stock.filter((x) => x.productId !== p.id);
       S.selected.delete(p.id);
       renderProducts();
       renderSavebar();
@@ -581,7 +671,12 @@
       <button class="btn btn--sm" data-bulk="all" type="button">Ro‘yxatdagi hammasini tanlash</button>
       <button class="btn btn--sm" data-bulk="clear" type="button">Bekor</button></div>`);
     const apply = (fn) => { S.products.filter((p) => S.selected.has(p.id)).forEach(fn); renderProducts(); renderSavebar(); };
-    $('[data-bulk="stock"]', box).addEventListener('change', (e) => { if (e.target.value) apply((p) => { p.stock = e.target.value; }); });
+    $('[data-bulk="stock"]', box).addEventListener('change', (e) => {
+      if (!e.target.value) return;
+      const managed = S.products.filter((p) => S.selected.has(p.id) && posOf(p.id).length).length;
+      apply((p) => { if (!posOf(p.id).length) p.stock = e.target.value; });
+      if (managed) toast(`${managed} ta modelning holati Ombor bo‘limidagi pozitsiyalardan olinadi — ular o‘zgartirilmadi.`);
+    });
     $('[data-bulk="show"]', box).addEventListener('click', () => apply((p) => { p.visible = true; }));
     $('[data-bulk="hide"]', box).addEventListener('click', () => apply((p) => { p.visible = false; }));
     $('[data-bulk="all"]', box).addEventListener('click', () => { filteredProducts().forEach((p) => S.selected.add(p.id)); renderProductRows(); });
@@ -645,6 +740,7 @@
           </div></div>`;
       });
       const nV = d.variants.length;
+      const managed = posOf(d.id).length ? effStock(d) : null;
       form.innerHTML = String(html`
       <section class="card sect">
         <h4>Asosiy ma’lumot</h4>
@@ -663,9 +759,10 @@
 
       <section class="card sect">
         <h4>Mavjudlik va narx</h4>
-        <div class="seg">${Object.entries(STOCK).map(([k, v]) => html`<label><input type="radio" name="stock" value="${k}" ${k === d.stock ? 'checked' : ''}><span class="s-${k}">${v}</span></label>`)}</div>
+        ${managed ? html`<div class="infobox">${icon('box')}<div>Bu model holati <b>Ombor</b> bo‘limidagi ${managed.n} ta pozitsiyadan avtomatik olinadi — hozir saytda: <b>${STOCK[managed.stock]}${managed.qty ? ` · ${managed.qty} dona` : ''}</b>. Holat va sonni o‘sha yerda o‘zgartiring.</div></div>` : ''}
+        <div class="seg" ${managed ? 'hidden' : ''}>${Object.entries(STOCK).map(([k, v]) => html`<label><input type="radio" name="stock" value="${k}" ${k === d.stock ? 'checked' : ''}><span class="s-${k}">${v}</span></label>`)}</div>
         <div class="grid2">
-          <label class="label"><span>Omborda soni <small>(ixtiyoriy — “Omborda bor” bo‘lsa, saytda “3 dona” bo‘lib chiqadi)</small></span><input class="input" type="number" min="0" name="qty" value="${d.qty ?? ''}"></label>
+          <label class="label" ${managed ? 'hidden' : ''}><span>Omborda soni <small>(ixtiyoriy — “Omborda bor” bo‘lsa, saytda “3 dona” bo‘lib chiqadi)</small></span><input class="input" type="number" min="0" name="qty" value="${d.qty ?? ''}"></label>
           <label class="label"><span>Narx <small>(bo‘sh bo‘lsa — “Narx so‘rov bo‘yicha”)</small></span>
             <span style="display:flex;gap:8px"><input class="input" type="number" min="0" step="any" name="price" value="${d.price ?? ''}" placeholder="—">
             <select class="select" name="currency" style="width:110px">${['USD', 'UZS'].map((c) => html`<option ${c === d.currency ? 'selected' : ''}>${c}</option>`)}</select></span></label>
@@ -835,6 +932,383 @@
     if (isNew) setTimeout(() => form.elements.name.focus(), 50);
   }
 
+  // ------------------------------------------------------------------ warehouse (Ombor)
+  const prodById = (id) => S.products.find((p) => p.id === id);
+  const posTags = (x) => [x.variant, x.mast && MAST[x.mast], ...(x.options || []).map((k) => OPTS[k]).filter(Boolean), x.year ? `${x.year}-yil` : ''].filter(Boolean);
+  const sumQty = (list) => list.reduce((s, x) => s + (x.qty || 0), 0);
+
+  function filteredStock() {
+    const f = S.sfilter;
+    const q = f.q.trim().toLowerCase();
+    const corder = new Map(S.categories.map((c, i) => [c.id, i]));
+    const porder = new Map(S.products.map((p, i) => [p.id, i]));
+    return S.stock
+      .filter((x) => {
+        const p = prodById(x.productId);
+        if (f.product && String(x.productId) !== f.product) return false;
+        if (f.cat && String(p?.categoryId) !== f.cat) return false;
+        if (f.status === 'empty' ? x.qty > 0 : f.status && x.status !== f.status) return false;
+        if (q && !`${p?.name || ''} ${x.variant || ''}`.toLowerCase().includes(q)) return false;
+        return true;
+      })
+      .sort((a, b) => {
+        const pa = prodById(a.productId), pb = prodById(b.productId);
+        return (corder.get(pa?.categoryId) ?? 99) - (corder.get(pb?.categoryId) ?? 99)
+          || (porder.get(a.productId) ?? 1e6) - (porder.get(b.productId) ?? 1e6)
+          || (a.capacity || 0) - (b.capacity || 0) || (a.liftHeight || 0) - (b.liftHeight || 0) || a.id - b.id;
+      });
+  }
+
+  function renderStock() {
+    const view = $('#view');
+    const f = S.sfilter;
+    const all = S.stock;
+    const by = (st) => all.filter((x) => x.status === st);
+    const stat = (label, n, unit, val, color) => html`<button class="stat ${f.status === val && val ? 'is-active' : ''}" data-sstat="${val}">${color ? raw(`<i style="background:${color}"></i>`) : ''}${label} <b>${n}</b><small>${unit}</small></button>`;
+    const withPos = new Set(all.map((x) => x.productId));
+    view.innerHTML = String(html`
+      <div class="head"><h2>Ombor</h2>
+        <span class="head__btns"><a class="btn" href="/in-stock/" target="_blank" rel="noopener">${icon('ext')}Saytda ko‘rish</a>
+        <button class="btn btn--red" data-act="newpos" type="button">${icon('plus')}Pozitsiya qo‘shish</button></span></div>
+      <p class="hint pagehint">Har bir qator — omborda turgan aniq texnika: model, yuk ko‘tarish, ko‘tarish balandligi, machta va jihozlar (masalan <b>CPD15 · 1,5 t · 3 m</b> va <b>CPD15 · 1,5 t · 4,5 m</b> — ikki xil qator). Saytdagi “Omborda bor” sahifasi va modelning holati shu ro‘yxatdan avtomatik olinadi. Texnika sotilganda <b>−</b> ni bosing.</p>
+      <div class="stats">
+        ${stat('Jami', all.length, 'poz.', '', '')}
+        ${stat('Omborda', sumQty(by('in_stock')), 'dona', 'in_stock', 'var(--green)')}
+        ${stat('Yo‘lda', sumQty(by('arriving')), 'dona', 'arriving', 'var(--blue)')}
+        ${stat('Band qilingan', sumQty(by('reserved')), 'dona', 'reserved', 'var(--violet)')}
+        ${stat('Tugagan', all.filter((x) => !x.qty).length, 'poz.', 'empty', 'var(--grey)')}
+      </div>
+      <div class="filters">
+        <input class="input" type="search" placeholder="Model yoki modifikatsiya bo‘yicha qidirish…" data-sf="q" value="${f.q}">
+        <select class="select" data-sf="cat"><option value="">Barcha turkumlar</option>${S.categories.map((c) => html`<option value="${c.id}" ${String(c.id) === f.cat ? 'selected' : ''}>${c.name.uz}</option>`)}</select>
+        <select class="select" data-sf="product"><option value="">Barcha modellar</option>${S.products.filter((p) => withPos.has(p.id) || String(p.id) === f.product).map((p) => html`<option value="${p.id}" ${String(p.id) === f.product ? 'selected' : ''}>${p.name}</option>`)}</select>
+        <select class="select" data-sf="status"><option value="">Har qanday holat</option>${Object.entries(PSTATUS).map(([k, v]) => html`<option value="${k}" ${k === f.status ? 'selected' : ''}>${v}</option>`)}<option value="empty" ${f.status === 'empty' ? 'selected' : ''}>Tugagan (0 dona)</option></select>
+      </div>
+      <div class="card plist" id="slist"></div>`);
+    renderStockRows();
+
+    view.querySelector('[data-act="newpos"]').addEventListener('click', () => openPositionEditor(null, { productId: f.product ? Number(f.product) : null }));
+    $$('[data-sstat]', view).forEach((b) => b.addEventListener('click', () => {
+      const v = b.dataset.sstat;
+      if (!v) S.sfilter = { q: '', cat: '', product: '', status: '' };
+      else f.status = f.status === v ? '' : v;
+      renderStock();
+    }));
+    $$('[data-sf]', view).forEach((el) => el.addEventListener('input', () => { f[el.dataset.sf] = el.value; renderStockRows(); }));
+  }
+
+  function renderStockRows() {
+    const box = $('#slist');
+    const list = filteredStock();
+    const changed = changedStockIds();
+    let lastCat = null, lastProd = null;
+    const rows = list.map((x) => {
+      const p = prodById(x.productId);
+      const head = [];
+      if (p?.categoryId !== lastCat) { head.push(html`<div class="group-h">${catName(p?.categoryId)}</div>`); lastCat = p?.categoryId; lastProd = null; }
+      if (x.productId !== lastProd) {
+        lastProd = x.productId;
+        const e = p ? effStock(p) : null;
+        head.push(html`<div class="sprod">
+          ${imgTag(p?.images[0], 'sprod__thumb', p?.name || '')}
+          <div class="sprod__name"><b>${p ? p.name : `Model #${x.productId} topilmadi`}</b>
+            <span>${e ? html`saytda: <i class="stock stock--${e.stock}">${STOCK[e.stock]}${e.qty ? ` · ${e.qty} dona` : ''}</i>` : ''}${p && !p.visible ? html` · <span class="prow__warn">model saytda yashirin — bu qatorlar ko‘rinmaydi</span>` : ''}</span></div>
+          <button class="btn btn--sm btn--ghost" data-sact="addfor" data-pid="${x.productId}" type="button">${icon('plus')}Shu modelga qo‘shish</button>
+        </div>`);
+      }
+      const cfg = [fmtKg(x.capacity), fmtMm(x.liftHeight)].filter(Boolean).join(' · ') || 'Konfiguratsiya ko‘rsatilmagan';
+      const extra = [
+        ...posTags(x),
+        x.status === 'arriving' && x.eta ? `kutilmoqda: ${x.eta}` : '',
+        x.price ? `${x.price} ${x.currency === 'UZS' ? 'so‘m' : '$'}` : '',
+        x.image ? 'rasm bor' : '',
+      ].filter(Boolean).join(' · ');
+      return html`${head}<div class="srow ${changed.has(x.id) ? 'is-changed' : ''} ${x.visible === false ? 'is-off' : ''} ${x.qty ? '' : 'is-zero'}" data-id="${x.id}">
+        <div class="srow__cfg" data-sact="edit"><b>${cfg}</b><span>${extra || '—'}${x.qty ? '' : html` · <span class="prow__warn">tugagan — saytda ko‘rinmaydi</span>`}</span></div>
+        <div class="srow__ctrl">
+          <select class="select stock stock--${x.status}" data-pf="status" aria-label="Holat">${Object.entries(PSTATUS).map(([k, v]) => html`<option value="${k}" ${k === x.status ? 'selected' : ''}>${v}</option>`)}</select>
+          <span class="qtybox"><button class="btn btn--icon btn--sm" type="button" data-q="-1" title="Sotildi (−1)">−</button><input class="input qty" type="number" min="0" step="1" data-pf="qty" value="${x.qty}" aria-label="Soni"><button class="btn btn--icon btn--sm" type="button" data-q="1" title="+1">+</button></span>
+          <label class="toggle" title="Saytda ko‘rinsin"><input type="checkbox" data-pf="visible" ${x.visible !== false ? 'checked' : ''}><span class="toggle__ui"></span></label>
+          <span class="prow__actions">
+            <button class="btn btn--icon btn--ghost" data-sact="edit" title="Tahrirlash" type="button">${icon('edit')}</button>
+            <button class="btn btn--icon btn--ghost" data-sact="dup" title="Nusxa — masalan boshqa balandlik uchun" type="button">${icon('copy')}</button>
+            <button class="btn btn--icon btn--ghost btn--danger" data-sact="del" title="O‘chirish" type="button">${icon('trash')}</button>
+          </span>
+        </div>
+      </div>`;
+    });
+    box.innerHTML = list.length
+      ? String(html`${rows}`)
+      : String(html`<div class="empty">${S.stock.length ? 'Hech narsa topilmadi' : raw('Ombor bo‘sh. <b>“Pozitsiya qo‘shish”</b> tugmasini bosing — masalan: HELI CPD15, 1,5 t, 3 m, 2 dona.')}</div>`);
+    box.onchange = onStockChange;
+    box.onclick = onStockClick;
+  }
+
+  function afterStockEdit() {
+    renderStock();
+    renderSavebar();
+    const n = $('[data-stockn]');
+    if (n) n.textContent = unitsOnShelf() || '';
+  }
+
+  function onStockChange(e) {
+    const row = e.target.closest('.srow');
+    if (!row) return;
+    const x = S.stock.find((y) => y.id === Number(row.dataset.id));
+    const el = e.target;
+    const field = el.dataset.pf;
+    if (field === 'status') x.status = el.value;
+    else if (field === 'qty') x.qty = Math.max(0, parseInt(el.value, 10) || 0);
+    else if (field === 'visible') x.visible = el.checked;
+    else return;
+    if (field === 'status' && x.status === 'arriving' && !x.eta) toast('Kutilayotgan sanani “Tahrirlash” orqali kiritsangiz, saytda ko‘rinadi.');
+    afterStockEdit();
+  }
+
+  async function onStockClick(e) {
+    const t = e.target.closest('[data-q], [data-sact]');
+    if (!t) return;
+    if (t.dataset.sact === 'addfor') { openPositionEditor(null, { productId: Number(t.dataset.pid) }); return; }
+    const row = t.closest('.srow');
+    if (!row) return;
+    const x = S.stock.find((y) => y.id === Number(row.dataset.id));
+    if (t.dataset.q) {
+      x.qty = Math.max(0, (x.qty || 0) + Number(t.dataset.q));
+      if (!x.qty) toast('0 dona — bu qator saytda ko‘rinmaydi. Kerak bo‘lmasa o‘chirib qo‘ying.');
+      afterStockEdit();
+      return;
+    }
+    const act = t.dataset.sact;
+    if (act === 'edit') openPositionEditor(x);
+    if (act === 'dup') {
+      const c = clone(x);
+      c.id = Math.max(0, ...S.stock.map((y) => y.id)) + 1;
+      c.qty = 1;
+      c.image = null;
+      openPositionEditor(c, { isNew: true });
+    }
+    if (act === 'del') {
+      if (!(await confirmBox({ title: 'Pozitsiya o‘chirilsinmi?', text: `${posName(x)} — ${x.qty} dona. Sotilgan bo‘lsa, sonini 0 qilish ham mumkin.`, ok: 'O‘chirish', danger: true }))) return;
+      S.stock = S.stock.filter((y) => y.id !== x.id);
+      afterStockEdit();
+    }
+  }
+
+  function blankPosition(productId) {
+    return {
+      id: Math.max(0, ...S.stock.map((x) => x.id)) + 1,
+      productId: productId ?? null,
+      variant: '',
+      capacity: null,
+      liftHeight: null,
+      mast: '',
+      options: [],
+      year: null,
+      qty: 1,
+      status: 'in_stock',
+      eta: null,
+      price: null,
+      currency: 'USD',
+      note: { uz: '', ru: '', en: '' },
+      image: null,
+      visible: true,
+      updatedAt: today(),
+    };
+  }
+  const sameConfig = (a, b) => ['productId', 'variant', 'capacity', 'liftHeight', 'mast', 'status', 'year'].every((k) => (a[k] ?? null) === (b[k] ?? null))
+    && JSON.stringify([...(a.options || [])].sort()) === JSON.stringify([...(b.options || [])].sort());
+
+  function openPositionEditor(pos, { isNew = !pos, productId = null } = {}) {
+    const d = clone(pos || blankPosition(productId));
+    d.note = { uz: '', ru: '', en: '', ...d.note };
+    d.options = d.options || [];
+    const start = JSON.stringify(d);
+    // a new position for a model with a single variant starts with that variant's numbers
+    const prefill = () => {
+      const p = prodById(d.productId);
+      if (!p) return;
+      if (!d.variant && p.variants.length === 1) d.variant = p.variants[0];
+      const i = p.variants.indexOf(d.variant);
+      if (d.capacity == null) d.capacity = specNum(p, 'capacity', i);
+      if (d.liftHeight == null) d.liftHeight = specNum(p, 'liftingHeight', i);
+    };
+    if (isNew && !pos) prefill();
+
+    const dlg = dialog(html`<div class="drawer__head">
+        <h3>${isNew ? 'Yangi pozitsiya' : posName(d)}</h3>
+        <button class="btn btn--icon btn--ghost" data-x type="button" aria-label="Yopish">${icon('x')}</button>
+      </div>
+      <form class="drawer__body" id="pse" novalidate></form>
+      <div class="drawer__foot">
+        <button class="btn" data-x type="button">Bekor qilish</button>
+        <button class="btn btn--dark" data-ok type="button">${icon('check')}Tayyor</button>
+      </div>`, { cls: 'drawer' });
+    const form = $('#pse', dlg);
+    form.addEventListener('submit', (e) => e.preventDefault());
+
+    function render() {
+      const p = prodById(d.productId);
+      const variants = p ? p.variants : [];
+      form.innerHTML = String(html`
+      <section class="card sect">
+        <h4>Model</h4>
+        <div class="grid2">
+          <label class="label span2"><span>Model *</span>
+            <select class="select" name="productId"><option value="">— tanlang —</option>${S.categories.map((c) => html`<optgroup label="${c.name.uz}">${S.products.filter((q) => q.categoryId === c.id).map((q) => html`<option value="${q.id}" ${q.id === d.productId ? 'selected' : ''}>${q.name}${q.visible ? '' : ' (saytda yashirin)'}</option>`)}</optgroup>`)}</select></label>
+          <label class="label"><span>Modifikatsiya <small>— tanlansa, yuk ko‘tarish o‘zi to‘ladi</small></span>
+            <select class="select" name="variant"><option value="">— ko‘rsatilmagan —</option>${variants.map((v) => html`<option ${v === d.variant ? 'selected' : ''}>${v}</option>`)}${d.variant && !variants.includes(d.variant) ? html`<option selected>${d.variant}</option>` : ''}</select></label>
+          <label class="label"><span>Ishlab chiqarilgan yili <small>(ixtiyoriy)</small></span><input class="input" type="number" name="year" min="1990" max="2100" value="${d.year ?? ''}" placeholder="${new Date().getFullYear()}"></label>
+        </div>
+      </section>
+
+      <section class="card sect">
+        <h4>Konfiguratsiya</h4>
+        <div class="grid2">
+          <label class="label"><span>Yuk ko‘tarish, kg <small data-kg>${fmtKg(d.capacity)}</small></span><input class="input" type="number" name="capacity" min="0" step="50" value="${d.capacity ?? ''}" placeholder="1500"></label>
+          <label class="label"><span>Ko‘tarish balandligi, mm <small data-mm>${fmtMm(d.liftHeight)}</small></span><input class="input" type="number" name="liftHeight" min="0" step="100" value="${d.liftHeight ?? ''}" placeholder="3000"></label>
+          <div class="span2 quick"><span class="hint">Tez tanlash:</span>${HEIGHTS.map((h) => html`<button type="button" class="chipbtn ${d.liftHeight === h ? 'is-on' : ''}" data-h="${h}">${fmtMm(h)}</button>`)}</div>
+          <label class="label span2"><span>Machta</span><select class="select" name="mast">${Object.entries(MAST).map(([k, v]) => html`<option value="${k}" ${k === (d.mast || '') ? 'selected' : ''}>${v}</option>`)}</select></label>
+        </div>
+        <div class="opts">${Object.entries(OPTS).map(([k, v]) => html`<label class="optchk"><input type="checkbox" name="opt" value="${k}" ${d.options.includes(k) ? 'checked' : ''}><span>${v}</span></label>`)}</div>
+      </section>
+
+      <section class="card sect">
+        <h4>Ombor va narx</h4>
+        <div class="seg seg--3">${Object.entries(PSTATUS).map(([k, v]) => html`<label><input type="radio" name="status" value="${k}" ${k === d.status ? 'checked' : ''}><span class="s-${k}">${v}</span></label>`)}</div>
+        <div class="grid2">
+          <label class="label"><span>Soni (dona)</span><input class="input" type="number" min="0" step="1" name="qty" value="${d.qty}"></label>
+          <label class="label" data-eta ${d.status === 'arriving' ? '' : 'hidden'}><span>Kutilayotgan sana <small>(saytda ko‘rinadi)</small></span><input class="input" type="date" name="eta" value="${d.eta || ''}"></label>
+          <label class="label"><span>Narx <small>(bo‘sh bo‘lsa — “Narx so‘rov bo‘yicha”)</small></span>
+            <span style="display:flex;gap:8px"><input class="input" type="number" min="0" step="any" name="price" value="${d.price ?? ''}" placeholder="—">
+            <select class="select" name="currency" style="width:110px">${['USD', 'UZS'].map((c) => html`<option ${c === d.currency ? 'selected' : ''}>${c}</option>`)}</select></span></label>
+        </div>
+        <label class="toggle"><input type="checkbox" name="visible" ${d.visible !== false ? 'checked' : ''}><span class="toggle__ui"></span>Saytda ko‘rinsin</label>
+        <p class="hint">“Band qilingan” va 0 donali qatorlar saytda ko‘rinmaydi — mijozga va’da qilingan texnikani “Band qilingan” deb belgilang.</p>
+      </section>
+
+      <section class="card sect">
+        <h4>Izoh <small>— ixtiyoriy, masalan “yangi akkumulyator bilan”</small></h4>
+        ${Object.entries(LANGS).map(([k, v]) => html`<label class="label"><span>Izoh (${v})</span><input class="input" name="note_${k}" maxlength="160" value="${d.note[k] || ''}"></label>`)}
+        <p class="hint">Tarjima bo‘sh bo‘lsa, saytda o‘zbekcha izoh ko‘rinadi.</p>
+      </section>
+
+      <section class="card sect">
+        <h4>Shu texnikaning haqiqiy rasmi <small>— ixtiyoriy; bo‘lmasa model rasmi ishlatiladi</small></h4>
+        ${d.image ? html`<div class="imgs"><div class="imgc">${S.uploads.get(d.image) ? html`<span class="imgc__new">yangi · ${kb(S.uploads.get(d.image).after)}</span>` : ''}${imgTag(d.image, '', '')}<div class="imgc__bar"><span></span><button class="btn btn--icon btn--ghost btn--sm btn--danger" data-delimg type="button" title="Olib tashlash">${icon('trash')}</button></div></div></div>` : ''}
+        <label class="drop" data-drop>${icon('upload')}${d.image ? 'Boshqa rasm tanlash' : 'Rasm tanlash'}<small>Avtomatik siqiladi (WebP) · Ctrl+V bilan ham qo‘yish mumkin</small><input type="file" accept="image/*" hidden data-file></label>
+      </section>`);
+    }
+
+    function sync() {
+      const f = form.elements;
+      const num = (v) => (v === '' ? null : Math.max(0, Number(v)));
+      d.productId = f.productId.value ? Number(f.productId.value) : null;
+      d.variant = f.variant.value;
+      d.year = f.year.value ? parseInt(f.year.value, 10) : null;
+      d.capacity = num(f.capacity.value);
+      d.liftHeight = num(f.liftHeight.value);
+      d.mast = f.mast.value;
+      d.options = $$('input[name=opt]:checked', form).map((x) => x.value);
+      d.status = form.querySelector('input[name=status]:checked')?.value || 'in_stock';
+      d.qty = Math.max(0, parseInt(f.qty.value, 10) || 0);
+      d.eta = d.status === 'arriving' && f.eta.value ? f.eta.value : null;
+      d.price = num(f.price.value);
+      d.currency = f.currency.value;
+      d.visible = f.visible.checked;
+      for (const k of Object.keys(LANGS)) d.note[k] = f['note_' + k].value.trim();
+    }
+
+    async function setImage(file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      sync();
+      const p = prodById(d.productId);
+      const drop = $('[data-drop]', form);
+      drop.innerHTML = '<span class="spin"></span> Rasm tayyorlanmoqda…';
+      try { d.image = await processImage(file, 'stock/' + (slugify(p?.slug || p?.name) || 'unit')); } catch (err) { toast(err.message, 'bad'); }
+      render();
+    }
+
+    form.addEventListener('input', (e) => {
+      const el = e.target;
+      if (el.name === 'capacity') $('[data-kg]', form).textContent = fmtKg(el.value === '' ? '' : Number(el.value));
+      if (el.name === 'liftHeight') {
+        $('[data-mm]', form).textContent = fmtMm(el.value === '' ? '' : Number(el.value));
+        $$('[data-h]', form).forEach((b) => b.classList.toggle('is-on', b.dataset.h === el.value));
+      }
+    });
+    form.addEventListener('change', (e) => {
+      const el = e.target;
+      if (el.matches('[data-file]')) { setImage(el.files[0]); el.value = ''; return; }
+      if (el.name === 'productId') {
+        sync();
+        const p = prodById(d.productId);
+        if (p && !p.variants.includes(d.variant)) d.variant = '';
+        d.capacity = null;
+        d.liftHeight = null;
+        prefill();
+        render();
+      }
+      if (el.name === 'variant') {
+        sync();
+        const p = prodById(d.productId);
+        const i = p ? p.variants.indexOf(d.variant) : -1;
+        const cap = specNum(p, 'capacity', i);
+        if (cap != null) d.capacity = cap;
+        if (d.liftHeight == null) d.liftHeight = specNum(p, 'liftingHeight', i);
+        render();
+      }
+      if (el.name === 'status') $('[data-eta]', form).hidden = el.value !== 'arriving';
+    });
+    form.addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.dataset.h) { sync(); d.liftHeight = Number(b.dataset.h); render(); }
+      if ('delimg' in b.dataset) { sync(); d.image = null; render(); }
+    });
+    form.addEventListener('dragover', (e) => { if (e.target.closest('[data-drop]')) { e.preventDefault(); $('[data-drop]', form).classList.add('is-over'); } });
+    form.addEventListener('dragleave', (e) => { if (e.target.closest('[data-drop]')) $('[data-drop]', form).classList.remove('is-over'); });
+    form.addEventListener('drop', (e) => { if (e.target.closest('[data-drop]')) { e.preventDefault(); setImage(e.dataTransfer.files[0]); } });
+    const onPaste = (e) => {
+      const file = Array.from(e.clipboardData?.files || [])[0];
+      if (file) { e.preventDefault(); setImage(file); }
+    };
+    document.addEventListener('paste', onPaste);
+    dlg.addEventListener('close', () => document.removeEventListener('paste', onPaste));
+
+    async function askClose() {
+      sync();
+      if (JSON.stringify(d) !== start && !(await confirmBox({ title: 'Kiritilgan ma’lumotlar qo‘llanmaydi', text: 'Oynani yopsangiz, bu pozitsiyadagi tahrirlar bekor bo‘ladi.', ok: 'Yopish', danger: true }))) return;
+      dlg.close();
+    }
+    dlg.addEventListener('cancel', (e) => { e.preventDefault(); askClose(); });
+    $$('[data-x]', dlg).forEach((b) => b.addEventListener('click', askClose));
+    $('[data-ok]', dlg).addEventListener('click', async () => {
+      sync();
+      if (!d.productId) return toast('Modelni tanlang', 'bad');
+      if (d.capacity == null && d.liftHeight == null) return toast('Kamida yuk ko‘tarish yoki ko‘tarish balandligini kiriting', 'bad');
+      const idx = S.stock.findIndex((x) => x.id === d.id);
+      if (idx < 0) {
+        const twin = S.stock.find((x) => sameConfig(x, d));
+        if (twin && await confirmBox({ title: 'Bunday pozitsiya allaqachon bor', text: `${posName(twin)} — ${twin.qty} dona. Yangi qator ochish o‘rniga sonini ${twin.qty + d.qty} ga oshiraymi?`, ok: 'Sonini oshirish' })) {
+          twin.qty += d.qty;
+          dlg.close();
+          afterStockEdit();
+          toast('Soni oshirildi — “Saqlash”ni unutmang');
+          return;
+        }
+        S.stock.push(d);
+      } else {
+        S.stock[idx] = d;
+      }
+      dlg.close();
+      if (S.tab === 'stock') afterStockEdit(); else renderView();
+      toast(isNew ? 'Pozitsiya qo‘shildi — endi “Saqlash”ni bosing' : 'O‘zgarishlar qo‘llandi — “Saqlash”ni unutmang');
+    });
+
+    render();
+    if (isNew) setTimeout(() => form.elements.productId[d.productId ? 'blur' : 'focus'](), 50);
+  }
+
   // ------------------------------------------------------------------ categories
   function renderCategories() {
     const view = $('#view');
@@ -974,8 +1448,9 @@
   }
 
   // ------------------------------------------------------------------ save (one commit)
-  function referencedUploads(products, categories) {
+  function referencedUploads(products, categories, stock) {
     const set = new Set();
+    stock.forEach((x) => x.image && x.image.startsWith('assets/uploads/') && set.add(x.image));
     products.forEach((p) => p.images.forEach((x) => x.startsWith('assets/uploads/') && set.add(x)));
     categories.forEach((c) => c.image && c.image.startsWith('assets/uploads/') && set.add(c.image));
     return set;
@@ -991,14 +1466,17 @@
     // stamp the date on edited products
     const changedIds = changedProductIds();
     S.products.forEach((p) => { if (changedIds.has(p.id)) p.updatedAt = today(); });
+    const changedPos = changedStockIds();
+    S.stock.forEach((x) => { if (changedPos.has(x.id)) x.updatedAt = today(); });
 
     const files = {
       products: serialize(S.products),
+      stock: serialize(S.stock),
       categories: serialize(S.categories),
       site: serialize(S.site),
     };
-    const nowRefs = referencedUploads(S.products, S.categories);
-    const wasRefs = referencedUploads(JSON.parse(S.original.products), JSON.parse(S.original.categories));
+    const nowRefs = referencedUploads(S.products, S.categories, S.stock);
+    const wasRefs = referencedUploads(JSON.parse(S.original.products), JSON.parse(S.original.categories), JSON.parse(S.original.stock));
     const newUploads = [...nowRefs].filter((p) => S.uploads.has(p));
     const removed = [...wasRefs].filter((p) => !nowRefs.has(p));
 
@@ -1038,7 +1516,7 @@
       // someone else committed meanwhile — make sure they did not change the same data
       for (const [k, path] of Object.entries(CONFIG.files)) {
         if (files[k] === S.original[k]) continue;
-        const remote = await readFileAt(path, head);
+        const remote = await readData(k, path, head);
         if (remote !== S.original[k]) {
           const e = new Error('Ma’lumotlar boshqa joyda (boshqa qurilma yoki odam) o‘zgartirilgan. Sahifani yangilab, qaytadan kiriting.');
           e.conflict = true;

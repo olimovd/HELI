@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGS } from './lib/i18n.mjs';
+import { applyPositions } from './lib/stock.mjs';
 import { url, hash, writeFile, copyDir, esc } from './lib/util.mjs';
 import {
   homePage, inStockPage, catalogPage, categoryPage, productPage, servicePage, automationPage, aboutPage, contactPage, notFoundPage,
@@ -18,6 +19,7 @@ const t0 = Date.now();
 const site = readJson('data/site.json');
 const allCategories = readJson('data/categories.json');
 const allProducts = readJson('data/products.json');
+const positions = fs.existsSync(path.join(ROOT, 'data/stock.json')) ? readJson('data/stock.json') : [];
 
 // ---------- validate & select what is public ----------
 const problems = [];
@@ -36,6 +38,10 @@ for (const p of allProducts) {
   p.drive = p.drive || 'electric';
   p.stock = ['in_stock', 'arriving', 'on_order', 'out_of_stock'].includes(p.stock) ? p.stock : 'on_order';
 }
+for (const x of positions) {
+  if (x.image && !fs.existsSync(path.join(ROOT, x.image))) { console.warn(`  ! stock ${x.id}: image not found, skipped: ${x.image}`); x.image = null; }
+}
+for (const w of applyPositions(allProducts, positions)) console.warn('  ! ' + w);
 if (problems.length) {
   console.error('Data errors:\n  ' + problems.join('\n  '));
   process.exit(1);

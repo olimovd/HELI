@@ -1,6 +1,7 @@
 import { LANGS, LOCALES, t } from './i18n.mjs';
 import { esc, url, loc, imageSize, capacityRange, formatCapacity, liftRange, formatLift, formatPrice } from './util.mjs';
 import { icon } from './icons.mjs';
+import { unitsInStock } from './stock.mjs';
 
 export const STOCKS = ['in_stock', 'arriving', 'on_order', 'out_of_stock'];
 export const SCHEMA_AVAIL = {
@@ -130,7 +131,7 @@ export { contactButtons, tel };
 
 function header(ctx, path) {
   const { lang, site } = ctx;
-  const nInStock = ctx.products.filter((p) => p.stock === 'in_stock').length;
+  const nInStock = unitsInStock(ctx.products);
   const nav = [
     ['/catalog/', 'nav_catalog'],
     ['/in-stock/', 'nav_instock', nInStock],

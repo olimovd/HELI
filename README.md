@@ -34,6 +34,18 @@ Admin panelda:
 - yangi mahsulot qo‘shish, nusxa olish, o‘chirish; rasmlar (drag & drop, Ctrl+V, tartiblash);
 - turkumlar, telefon/manzil/ijtimoiy tarmoqlar, saytning tepasidagi e’lon.
 
+### Ombor (pozitsiyalar)
+
+Admin → **Ombor**: omborda turgan har bir aniq texnika alohida qator — model, modifikatsiya,
+yuk ko‘tarish (kg), ko‘tarish balandligi (mm), machta, jihozlar (side shift, litiy batareya …),
+soni, holati (**Omborda / Yo‘lda + kutilgan sana / Band qilingan**), ixtiyoriy narx, izoh va haqiqiy rasm.
+Ma’lumot `data/stock.json` da saqlanadi.
+
+- Saytdagi **“Omborda bor”** sahifasi (`/in-stock/`) va mahsulot sahifasidagi “Omborda mavjud
+  konfiguratsiyalar” jadvali shu ro‘yxatdan yig‘iladi; “Narx so‘rash” formaga aniq konfiguratsiya yoziladi.
+- Pozitsiyasi bor modelning holati va soni avtomatik hisoblanadi (mahsulotdagi qo‘lda holat e’tiborga olinmaydi).
+- “Band qilingan” va 0 donali qatorlar saytda ko‘rinmaydi. Sotilganda “−” ni bosing.
+
 ## Lokal ishlatish
 
 ```bash
