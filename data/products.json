@@ -706,7 +706,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd40-50-g3.webp"
+      "assets/uploads/products/heli-cpd40-50-g3-mxeb9z7dqx3.webp",
+      "assets/uploads/products/heli-cpd40-50-g3-mxeb9z8qcqg.webp",
+      "assets/uploads/products/heli-cpd40-50-g3-mxeb9zhuetq.webp",
+      "assets/uploads/products/heli-cpd40-50-g3-mxeb9zr6ed4.webp",
+      "assets/uploads/products/heli-cpd40-50-g3-mxeba00gc2l.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD40/45/50 G3 seriyali",
@@ -796,7 +800,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-08"
   },
   {
     "id": 108,
