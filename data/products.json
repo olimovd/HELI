@@ -496,7 +496,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd25-35-g3.webp"
+      "assets/uploads/products/heli-cpd25-35-g3-mxe9atyl733.webp",
+      "assets/uploads/products/heli-cpd25-35-g3-mxe9au7w6yd.webp",
+      "assets/uploads/products/heli-cpd25-35-g3-mxe9augnvmw.webp",
+      "assets/uploads/products/heli-cpd25-35-g3-mxe9aupao4c.webp",
+      "assets/uploads/products/heli-cpd25-35-g3-mxe9auykwo0.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD25/30/35 G3 seriyali",
@@ -578,7 +582,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-08"
   },
   {
     "id": 106,
