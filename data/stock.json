@@ -201,5 +201,30 @@
     "image": "assets/uploads/stock/heli-cbd15j-20j-li3-mxg0if4wx59.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 9,
+    "productId": 202,
+    "variant": "CPCD20",
+    "capacity": 2000,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg0ph6j5yj.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
