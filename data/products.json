@@ -924,7 +924,11 @@
     "featured": true,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpcd10-18-k2.webp"
+      "assets/uploads/products/heli-cpcd10-18-k2-mxfnfoh33ef.webp",
+      "assets/uploads/products/heli-cpcd10-18-k2-mxfnfopem08.webp",
+      "assets/uploads/products/heli-cpcd10-18-k2-mxfnfoybjh7.webp",
+      "assets/uploads/products/heli-cpcd10-18-k2-mxfnfp6py1t.webp",
+      "assets/uploads/products/heli-cpcd10-18-k2-mxfnfpezl0s.webp"
     ],
     "shortDesc": {
       "uz": "Dizelli vilkali yuklovchilar HELI CPCD10/15/18 K2 seriyali",
@@ -1006,7 +1010,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": 202,
