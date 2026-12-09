@@ -815,7 +815,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpd60-100-g3.webp"
+      "assets/uploads/products/heli-cpd60-100-g3-mxfndrtwxsj.webp",
+      "assets/uploads/products/heli-cpd60-100-g3-mxfnds1u6zj.webp",
+      "assets/uploads/products/heli-cpd60-100-g3-mxfndsa0fhx.webp",
+      "assets/uploads/products/heli-cpd60-100-g3-mxfndsi10b7.webp",
+      "assets/uploads/products/heli-cpd60-100-g3-mxfndsq7pgi.webp"
     ],
     "shortDesc": {
       "uz": "Elektr vilkali yuklovchilar HELI CPD60/70/85/100 G3 seriyali",
@@ -905,7 +909,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": 201,
