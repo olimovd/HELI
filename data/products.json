@@ -1251,7 +1251,11 @@
     "featured": true,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpcd50-100-k2.webp"
+      "assets/uploads/products/heli-cpcd50-100-k2-mxfoe2kfyu7.webp",
+      "assets/uploads/products/heli-cpcd50-100-k2-mxfoe2tagj0.webp",
+      "assets/uploads/products/heli-cpcd50-100-k2-mxfoe30zhg0.webp",
+      "assets/uploads/products/heli-cpcd50-100-k2-mxfoe39jnex.webp",
+      "assets/uploads/products/heli-cpcd50-100-k2-mxfoe3hync5.webp"
     ],
     "shortDesc": {
       "uz": "Dizelli vilkali yuklovchilar HELI CPCD60/70/80/90/100 K2 seriyali",
@@ -1279,15 +1283,13 @@
           "6000",
           "7000",
           "8000",
-          "9000",
-          "10000"
+          "9000"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
           "500",
           "500",
           "500",
@@ -1303,7 +1305,6 @@
           "3000",
           "3000",
           "3000",
-          "3000",
           "3000"
         ]
       },
@@ -1315,8 +1316,7 @@
           "3630",
           "3670",
           "3800",
-          "3960",
-          "4220"
+          "3960"
         ]
       },
       {
@@ -1327,7 +1327,6 @@
           "2044",
           "2044",
           "2124",
-          "2164",
           "2164"
         ]
       },
@@ -1339,7 +1338,6 @@
           "2450",
           "2450",
           "2510",
-          "2560",
           "2560"
         ]
       },
@@ -1351,12 +1349,11 @@
           "Pneumatic tyres",
           "Pneumatic tyres",
           "Pneumatic tyres",
-          "Pneumatic tyres",
           "Pneumatic tyres"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": 205,
