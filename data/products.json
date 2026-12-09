@@ -4962,5 +4962,160 @@
       }
     ],
     "updatedAt": "2026-12-07"
+  },
+  {
+    "id": 1204,
+    "slug": "heli-cbd15j-20j-li3",
+    "categoryId": 8,
+    "name": "HELI CBD15J-20J LI3",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": 0,
+    "price": null,
+    "currency": "USD",
+    "featured": true,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cbd15j-20j-li3-mxfzqipgmr9.webp",
+      "assets/uploads/products/heli-cbd15j-20j-li3-mxfzqlsktge.webp",
+      "assets/uploads/products/heli-cbd15j-20j-li3-mxfzqo68jfi.webp",
+      "assets/uploads/products/heli-cbd15j-20j-li3-mxfzqt02le4.webp",
+      "assets/uploads/products/heli-cbd15j-20j-li3-mxfzqul8unu.webp"
+    ],
+    "shortDesc": {
+      "uz": "Elektr pallet tashuvchilar HELI CBD15J/18J/20J-LI3",
+      "ru": "Электрические тележки HELI CBD15J/18J/20J-LI3",
+      "en": "HELI CBD15J/18J/20J-LI3 Electric Pallet Trucks"
+    },
+    "fullDesc": {
+      "uz": "1. Butun transport vositasi sodda konstruksiyaga ega, ixcham, ishonchli va boshqarish uchun qulay. Kichik burilish radiusi va ixcham o‘lchamlari tufayli tor joylarda ishlash uchun juda mos keladi.\n\n2. Mustahkam va ishonchli konstruksiyaga ega bo‘lib, to‘liq metall himoya korpusi bilan jihozlangan.\n\n3. Ko‘chma litiy-ion batareya bloki bilan jihozlangan. Batareya qopqog‘ini oson ochish va batareyani tez almashtirish imkoniyati mavjud.\n\n4. Xavfsiz foydalanishni ta’minlash maqsadida standart komplektatsiyada favqulodda to‘xtatish tugmasi va favqulodda orqaga harakatlanish moslamasi mavjud.\n\n5. Elektr ta’minoti uzilganda avtomatik tormozlash funksiyasiga ega. Boshqaruv dastagi qo‘yib yuborilganda yoki uning pastki qismi bosilganda, transport vositasining elektr ta’minoti uziladi va tormoz tizimi darhol ishga tushadi.\n\n6. Harakatlanish xavfsizligini ta’minlash uchun elektromagnit tormoz va dvigatel orqali tormozlash tizimlarining ikki tomonlama himoyasi qo‘llanilgan.",
+      "ru": "1. Вся конструкция транспортного средства отличается простотой, компактностью, надёжностью и удобством управления. Благодаря небольшому радиусу поворота и компактным габаритам техника идеально подходит для работы в ограниченном пространстве.\n\n2. Прочная и надёжная конструкция оснащена полноценным защитным металлическим корпусом.\n\n3. Оснащён съёмным литий-ионным аккумуляторным блоком, который позволяет легко открывать крышку и быстро заменять аккумулятор.\n\n4. В стандартную комплектацию входят кнопка аварийной остановки и устройство аварийного реверса для обеспечения безопасной эксплуатации.\n\n5. Предусмотрена функция автоматического торможения при отключении питания. При отпускании рукоятки управления или нажатии на её нижнюю часть электропитание немедленно отключается, и тормозная система автоматически срабатывает.\n\n6. Для обеспечения максимальной безопасности движения используется двойная система торможения: электромагнитное торможение и торможение с помощью электродвигателя",
+      "en": "1. The entire vehicle features a simple, compact and reliable design, offering easy and convenient operation. Its small turning radius and compact dimensions make it ideal for working in narrow and confined spaces.\n\n2. The vehicle features a robust and reliable structure equipped with a fully enclosed protective metal housing.\n\n3. Equipped with a portable lithium-ion battery pack, allowing easy cover opening and quick battery replacement.\n\n4. Standard safety features include an emergency stop switch and an emergency reverse device to ensure safe operation.\n\n5. Equipped with an automatic power-off braking function. When the control handle is released or its lower section is pressed, the vehicle immediately cuts off power and activates the braking system.\n\n6. For enhanced driving safety, the vehicle features a dual braking system combining electromagnetic braking and motor braking."
+    },
+    "variants": [
+      "CBD15J-LI3",
+      "CBD18J-LI3",
+      "CBD20J-LI3"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "1500",
+          "1800",
+          "2000"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "200",
+          "200",
+          "200"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600",
+          "600"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "1550",
+          "1550",
+          "1550"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "550",
+          "550",
+          "550"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1145",
+          "1145",
+          "1145"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1345",
+          "1345",
+          "1345"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "0.75/0.8",
+          "0.75/0.8",
+          "0.75/0.8"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "48/20",
+          "48/20",
+          "48/20"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.2/4.5",
+          "4.2/4.5",
+          "4.2/4.5"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "5/10",
+          "5/10",
+          "5/10"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "1150",
+          "1150"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-09"
   }
 ]
