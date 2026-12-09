@@ -50,5 +50,31 @@
     "image": "assets/uploads/stock/heli-cpd15-38-h4-mxfws8h6nlc.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 3,
+    "productId": 102,
+    "variant": "",
+    "capacity": null,
+    "liftHeight": 4500,
+    "mast": "triplex",
+    "options": [
+      "sideshift",
+      "lithium"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpd15-38-h4-mxfwv2fz8wk.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
