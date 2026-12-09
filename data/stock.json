@@ -376,5 +376,30 @@
     "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg4id1ju88.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 16,
+    "productId": 202,
+    "variant": "CPCD35",
+    "capacity": 3500,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 4,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg4roz6q7r.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
