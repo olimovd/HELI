@@ -101,5 +101,30 @@
     "image": "assets/uploads/stock/heli-cpcd10-18-k2-mxfy850xcdz.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 5,
+    "productId": 201,
+    "variant": "CPCD15",
+    "capacity": 1500,
+    "liftHeight": 4500,
+    "mast": "triplex",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd10-18-k2-mxfy9jxs2gm.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
