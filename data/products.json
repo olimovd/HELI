@@ -1368,7 +1368,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpcd60x-100x-k2.webp"
+      "assets/uploads/products/heli-cpcd60x-100x-k2-mxfp2amjjo4.webp",
+      "assets/uploads/products/heli-cpcd60x-100x-k2-mxfp2auuzv6.webp",
+      "assets/uploads/products/heli-cpcd60x-100x-k2-mxfp2b3b7ka.webp",
+      "assets/uploads/products/heli-cpcd60x-100x-k2-mxfp2bbm1e9.webp",
+      "assets/uploads/products/heli-cpcd60x-100x-k2-mxfp2bjljv0.webp"
     ],
     "shortDesc": {
       "uz": "Dizelli vilkali yuklovchilar HELI CPCD60/70/80/100 konteyner ichida ishlash uchun K2 seriyali",
@@ -1458,7 +1462,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": 206,
