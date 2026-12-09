@@ -426,5 +426,30 @@
     "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg4stn4trj.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 18,
+    "productId": 202,
+    "variant": "CPCD38",
+    "capacity": 3800,
+    "liftHeight": 3000,
+    "mast": "duplex_ffl",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg4tf7738b.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
