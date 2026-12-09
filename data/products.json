@@ -1142,7 +1142,11 @@
     "featured": true,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpcd40-55-k2.webp"
+      "assets/uploads/products/heli-cpcd40-55-k2-mxfo34qyy52.webp",
+      "assets/uploads/products/heli-cpcd40-55-k2-mxfo34yv5m8.webp",
+      "assets/uploads/products/heli-cpcd40-55-k2-mxfo3569jcf.webp",
+      "assets/uploads/products/heli-cpcd40-55-k2-mxfo35e4thg.webp",
+      "assets/uploads/products/heli-cpcd40-55-k2-mxfo35m7gp2.webp"
     ],
     "shortDesc": {
       "uz": "Dizelli vilkali yuklovchilar HELI CPCD40/45/50/55 K2 seriyali",
@@ -1232,7 +1236,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": 204,
