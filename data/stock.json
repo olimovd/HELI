@@ -24,5 +24,31 @@
     "image": "assets/uploads/stock/heli-cpd15-38-h4-mxfwqmzyd3p.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 2,
+    "productId": 102,
+    "variant": "CPD15 H4",
+    "capacity": 1500,
+    "liftHeight": 3000,
+    "mast": "duplex_ffl",
+    "options": [
+      "sideshift",
+      "lithium"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpd15-38-h4-mxfws8h6nlc.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
