@@ -126,5 +126,30 @@
     "image": "assets/uploads/stock/heli-cpcd10-18-k2-mxfy9jxs2gm.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 6,
+    "productId": 201,
+    "variant": "CPCD18",
+    "capacity": 1800,
+    "liftHeight": 3000,
+    "mast": "duplex_ffl",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd10-18-k2-mxfyastbrou.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
