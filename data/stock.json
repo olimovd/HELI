@@ -476,5 +476,55 @@
     "image": "assets/uploads/stock/heli-cpcd20-38-k2-mxg4tx9x99b.webp",
     "visible": true,
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 20,
+    "productId": 203,
+    "variant": "CPCD50",
+    "capacity": 5000,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd40-55-k2-mxg4zbiz2jd.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 21,
+    "productId": 203,
+    "variant": "CPCD50",
+    "capacity": 5000,
+    "liftHeight": 4500,
+    "mast": "triplex",
+    "options": [
+      "sideshift"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cpcd40-55-k2-mxg4zpic2li.webp",
+    "visible": true,
+    "updatedAt": "2026-12-09"
   }
 ]
