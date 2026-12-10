@@ -572,5 +572,30 @@
     "image": "assets/uploads/stock/heli-cbs10-20j-mxh2i3wm9z2.webp",
     "visible": true,
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": 24,
+    "productId": 403,
+    "variant": "CDD12J",
+    "capacity": 1200,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 4,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd12j-mxh2rg6gxxw.webp",
+    "visible": true,
+    "updatedAt": "2026-12-10"
   }
 ]

@@ -2246,76 +2246,109 @@
       "en": "The 1.2 t electric pallet stacker HELI CDD12J is designed for efficient, convenient, and safe material handling in warehouses and industrial environments. A high-power lifting pump ensures high working efficiency. The side driving design provides a smaller turning radius and a wide field of view, making operation in narrow spaces easier. The drive system with a permanent magnet motor features a compact structure, light weight, and low energy consumption. The German-made waterproof inching switch meets the requirements of harsh working conditions such as cold, humidity, and dusty environments. A four-color LED battery indicator clearly and easily displays the battery status. The external charger offers improved cooling performance. Operator comfort is enhanced by an extra-long ergonomic handle that integrates the lifting button, key switch, and battery indicator. The turtle speed switch allows precise speed control, while high-quality gas springs ensure durability and smooth, automatic handle return. A high-density steel protection guard provides strong and reliable protection. The stacker is equipped with a maintenance-free battery."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CDD12J"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "1200"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "600"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "1600/2000/2500/3000/3500"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1755"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "795"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2014/1495/1745/1995/2245"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1405"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "0.75/2.2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "12/60"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.0/4.2"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "92/136"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "3/10"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 404,
