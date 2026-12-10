@@ -2122,58 +2122,103 @@
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "450",
+          "450",
+          "450"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "1600/2000/2500/3000/3500",
+          "1600/2000/2500/3000/3500",
+          "1600/2000"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1800",
+          "1800",
+          "1800"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "760",
+          "760",
+          "760"
         ]
       },
       {
-        "key": "turnRadius",
+        "key": "height",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "2077/1577/1827/2077/2327",
+          "2077/1577/1827/2077/2327",
+          "2077/1577"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane",
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1350",
+          "1350",
+          "1350"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "1.5",
+          "1.5",
+          "1.5"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "12/120",
+          "12/120",
+          "12/120"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "76/143",
+          "76/143",
+          "76/143"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1100",
+          "1100",
+          "1100"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 402,
