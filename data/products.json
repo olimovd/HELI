@@ -2058,7 +2058,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cqd16-20-hd-g2.webp"
+      "assets/uploads/products/heli-cqd16-20-hd-g2-mxhbque15pw.webp",
+      "assets/uploads/products/heli-cqd16-20-hd-g2-mxhbqulopxu.webp",
+      "assets/uploads/products/heli-cqd16-20-hd-g2-mxhbquqk9zd.webp",
+      "assets/uploads/products/heli-cqd16-20-hd-g2-mxhbquyz4t8.webp",
+      "assets/uploads/products/heli-cqd16-20-hd-g2-mxhbqv6k229.webp"
     ],
     "shortDesc": {
       "uz": "Elektr Reach trucklar HELI CQD16/20 G2 seriyali (og‘ir yuklar uchun)",
@@ -2071,76 +2075,124 @@
       "en": "The 1.6–2.0 t G2 Series lithium battery powered reach trucks (sit-down type, heavy-duty) are designed for demanding applications and intensive operating conditions. Lifting speed is increased by 10%, allowing more goods to be handled under the same conditions. High travel and lifting speeds significantly improve overall productivity. The truck is equipped with a ZAPI dual-core (Dual CPU) controller compliant with the latest EU standards. The latest ZAPI display supports a height preset function, enabling one-key access to the required lifting height. A small turning radius ensures flexible and easy operation in confined spaces. The intelligent stabilization system automatically adjusts mast operation and travel speed according to lifting height and load condition, improving high-level stacking safety. Intelligent speed limitation, limit buffering, a complete OPS system, and automatic deceleration during steering provide enhanced safety. Advanced EPS electric power steering supports real-time switching between 180° and 360° steering modes. The newly designed hydraulic system features a high-power lifting motor, MOSFET-based control, and a low-noise gear pump, ensuring stable and efficient performance. Ergonomic design with thumb-operated controls and clear operating elements delivers maximum operator comfort."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CQD16 GB2HDLI",
+      "CQD20 GB2HDLI"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "1600",
+          "2000"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "600",
+          "600"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "8500/9000/9500/10000/10500/11000",
+          "8500/9000/9500/10000/10500/11000/11500/12000"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1872",
+          "2096"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "1270",
+          "1270"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2215",
+          "2215"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1689",
+          "1901"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "8/15.5",
+          "8/15.5"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/202",
+          "80/280"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "13/14",
+          "13/14"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "480/700",
+          "350/550"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "10/15",
+          "10/15"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "1150"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 401,
