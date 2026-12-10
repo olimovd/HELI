@@ -2226,8 +2226,8 @@
     "categoryId": 4,
     "name": "HELI CBS05J",
     "drive": "electric",
-    "stock": "on_order",
-    "qty": null,
+    "stock": "in_stock",
+    "qty": 0,
     "price": null,
     "currency": "USD",
     "featured": true,
@@ -2246,72 +2246,84 @@
       "en": "The 0.5 t semi-electric stacker HELI CBS05J is designed for efficient and safe handling of small loads in warehouses and industrial facilities. A high-quality hydraulic cylinder and optimized hydraulic circuit system ensure stable and reliable operation. The emergency power-off button immediately cuts off the power supply in emergency situations, ensuring operator safety. The externally positioned charger offers better cooling performance and, compared with an internally positioned charger, helps prevent damage caused by vibration during operation. Featuring a simple and agile design, light weight, and easy operation, this stacker is a practical solution for daily material handling tasks."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CBS05J"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "500"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "400"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "900/1100/1300/1500"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1555"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "790"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1217/1417/1617/1817"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1120"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Nylon/PU"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "12/33"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "70/100"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
         ]
       }
     ],
