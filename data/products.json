@@ -2230,7 +2230,7 @@
     "qty": null,
     "price": null,
     "currency": "USD",
-    "featured": false,
+    "featured": true,
     "visible": true,
     "images": [
       "assets/img/products/heli-cbs05j.webp"
@@ -2315,7 +2315,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 403,
@@ -2424,7 +2424,7 @@
     "qty": null,
     "price": null,
     "currency": "USD",
-    "featured": false,
+    "featured": true,
     "visible": true,
     "images": [
       "assets/img/products/heli-cdd15j.webp"
@@ -2509,7 +2509,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 405,
