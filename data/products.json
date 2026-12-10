@@ -1477,7 +1477,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cpcd20-35-g3.webp"
+      "assets/uploads/products/heli-cpcd20-35-g3-mxh4jw06ig4.webp",
+      "assets/uploads/products/heli-cpcd20-35-g3-mxh4jw90259.webp",
+      "assets/uploads/products/heli-cpcd20-35-g3-mxh4jwh3yg8.webp",
+      "assets/uploads/products/heli-cpcd20-35-g3-mxh4jwp2wzj.webp",
+      "assets/uploads/products/heli-cpcd20-35-g3-mxh4jwwykgv.webp"
     ],
     "shortDesc": {
       "uz": "Dizelli vilkali yuklovchilar HELI CPCD20/25/30/35 G3 seriyali",
@@ -1567,7 +1571,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "id": 207,
