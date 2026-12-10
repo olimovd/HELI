@@ -2104,9 +2104,9 @@
       "en": "The 1.0–2.0 t semi-electric pallet stackers are designed for efficient and safe material handling in warehouses and industrial facilities. The hydraulic power unit features a compact structure with sensitive and fast response, and its key components are mainly sourced from globally renowned suppliers. The imported motor relay provides quick response, excellent contact performance, and a long service life. High-quality hydraulic cylinders and an optimized hydraulic circuit system ensure stable and reliable operation. The external charger offers improved cooling performance and helps prevent damage caused by vibration during operation. An aviation plug is used to connect the charger and battery, providing convenient operation, high safety, and durability. An emergency stop button can immediately cut off the power supply in emergency situations, ensuring operator safety."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CBS10",
+      "CBS15",
+      "CBS20"
     ],
     "specs": [
       {
@@ -2115,7 +2115,7 @@
         "values": [
           "1000",
           "1500",
-          "1800"
+          "2000"
         ]
       },
       {
