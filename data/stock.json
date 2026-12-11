@@ -795,5 +795,28 @@
     "image": "assets/uploads/stock/heli-cdd16-20-tf-mxj0xdu0aa6.webp",
     "visible": true,
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 33,
+    "productId": 1211,
+    "variant": "CBS05J-D-S",
+    "capacity": 500,
+    "liftHeight": 1500,
+    "mast": "",
+    "options": [],
+    "year": null,
+    "qty": 2,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cbs05j-mxja1siwy7q.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
   }
 ]
