@@ -4960,5 +4960,154 @@
       }
     ],
     "updatedAt": "2026-12-09"
+  },
+  {
+    "id": 1205,
+    "slug": "heli-cqd15-18-a2rlig2",
+    "categoryId": 3,
+    "name": "HELI CQD15-18 A2RLIG2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cqd15-18-a2rlig2-mxivx13a5d2.webp",
+      "assets/uploads/products/heli-cqd15-18-a2rlig2-mxivx19suhp.webp",
+      "assets/uploads/products/heli-cqd15-18-a2rlig2-mxivx1dq2d2.webp",
+      "assets/uploads/products/heli-cqd15-18-a2rlig2-mxivx1kc3ox.webp",
+      "assets/uploads/products/heli-cqd15-18-a2rlig2-mxivx1r8wec.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali 1.5-1.8 tonna tik turib boshqariladigan Reach truck",
+      "ru": "СЕРИЯ G2 — РИЧТРАК С ПЛАТФОРМОЙ ДЛЯ ОПЕРАТОРА (STAND-ON TYPE REACH TRUCK)",
+      "en": "G2 SERIES – STAND-ON TYPE REACH TRUCK"
+    },
+    "fullDesc": {
+      "uz": "G2 SERIYASI – OPERATOR TIK TURGAN HOLDA BOSHQARILADIGAN REACH TRUCK\n\nTakomillashtirilgan modelning asosiy xususiyatlari\n\n1. Uch fazali AC elektr dvigatel texnologiyasi\n\n- Harakatlanish, yuk ko‘tarish va rul boshqaruvi uch fazali AC elektr dvigatellari orqali amalga oshiriladi.\n- Tez va ravon tezlanish imkoniyati.\n- Harakat yo‘nalishini o‘zgartirishda tezkor va sezgir javob reaksiyasi.\n- Ko‘mir cho‘tkalarisiz (Carbon Brush) ishlaydigan, texnik xizmat talab qilmaydigan elektr dvigatel.\n- Dvigatelning xizmat muddati uzoq va texnik xizmat xarajatlari kam.\n- Sekinlashish vaqtida energiyani qayta tiklash (regenerativ tormozlash) orqali batareyaning ishlash vaqtini uzaytiradi.\n\n2. Yangi konstruksiyadagi gidravlik tizim\n\n- Ish samaradorligi yuqori bo‘lgan yangi gidravlik tizim.\n- Yuqori quvvatli yuk ko‘tarish elektr dvigateli.\n- Yuk ko‘tarish tezligini boshqaruvchi MOSFET turidagi elektron kontroller.\n- Shovqin darajasi past, samaradorligi yuqori va xizmat muddati uzoq bo‘lgan yangi avlod tishli gidravlik nasosi.\n- Yuksiz holatda maksimal yuk ko‘tarish tezligi 22% ga oshirilgan.\n- Yuk bilan ishlashda maksimal yuk ko‘tarish tezligi 19% ga oshirilgan.\n\n3. Optimallashtirilgan aqlli boshqaruv tizimi\n\n- CAN-bus kommunikatsiya texnologiyasi.\n- Nishab joylarda to‘xtab turish tormozi (Parking Brake on Slope).\n- Boshqaruv ketma-ketligini nazorat qilish va noto‘g‘ri operatsiyalardan himoyalash.\n- Harakatlanish tezligini boshqarish.\n- Yuk ko‘tarish tezligini boshqarish.\n- Elektron kontrollerning o‘zini himoya qilish funksiyasi.\n- Operator oyoq pedalini bosib turmaganda harakatlanishni bloklovchi xavfsizlik tizimi (Dead-man Footswitch Traction Interlock).\n\n4. Ilg‘or EPS elektr rul boshqaruvi\n\n- EPS (Electric Power Steering) elektr rul boshqaruvi operatorga yengil, qulay, moslashuvchan, samarali va shovqinsiz boshqaruv imkonini beradi.\n- Rul boshqaruvi elektr dvigateli uchun alohida kontroller.\n- Rulni avtomatik ravishda markaziy holatga qaytarish funksiyasi.\n- Burilish vaqtida harakatlanish tezligi va tezlanishni avtomatik cheklash funksiyasi.",
+      "ru": "СЕРИЯ G2 — РИЧТРАК С ПЛАТФОРМОЙ ДЛЯ ОПЕРАТОРА (STAND-ON TYPE REACH TRUCK)\n\nОсновные особенности усовершенствованной модели\n\n1. Технология трёхфазных электродвигателей переменного тока (AC)\n\n- Трёхфазные электродвигатели переменного тока используются для передвижения, подъёма груза и рулевого управления.\n- Быстрое и плавное ускорение.\n- Быстрая и чувствительная реакция при переключении направления движения.\n- Электродвигатели без угольных щёток (Carbon Brush), не требующие технического обслуживания, с длительным сроком службы и низкими эксплуатационными расходами.\n- Рекуперация энергии при замедлении движения позволяет увеличить продолжительность работы техники от аккумуляторной батареи.\n\n2. Новая конструкция гидравлической системы\n\n- Новая гидравлическая система с повышенной эффективностью работы.\n- Высокомощный электродвигатель подъёма.\n- Электронный контроллер подъёма типа MOSFET для регулирования скорости подъёма груза.\n- Новое поколение шестерёнчатого гидравлического насоса с низким уровнем шума, высокой производительностью и длительным сроком службы.\n- Максимальная скорость подъёма без груза увеличена на 22%.\n- Максимальная скорость подъёма с грузом увеличена на 19%.\n\n3. Оптимизированная интеллектуальная система управления\n\n- Технология обмена данными CAN Bus.\n- Функция удержания машины на наклонной поверхности (Parking Brake on Slope).\n- Защита от неправильной последовательности выполнения операций.\n- Регулировка скорости передвижения.\n- Регулировка скорости подъёма груза.\n- Функция самозащиты электронного контроллера.\n- Система блокировки движения при отсутствии нажатия оператором на педаль безопасности (Dead-man Footswitch Traction Interlock).\n\n4. Современная электрическая система рулевого управления EPS\n\n- Электрическое рулевое управление EPS (Electric Power Steering) обеспечивает лёгкое, гибкое, эффективное и бесшумное управление техникой.\n- Отдельный контроллер электродвигателя рулевого управления.\n- Функция автоматического возврата рулевого управления в центральное положение.\n- Автоматическое ограничение скорости движения и ускорения при повороте.",
+      "en": "G2 SERIES – STAND-ON TYPE REACH TRUCK\n\nKey Features of the Upgraded Model\n\n1. Three-Phase AC Motor Technology\n\n- Three-phase AC motors are used for travelling, lifting and steering operations.\n- Smooth and rapid acceleration.\n- Fast and sensitive response when changing the travel direction.\n- Brushless motors (without carbon brushes) require no regular maintenance, offer a long service life and reduce maintenance costs.\n- Energy regeneration during deceleration extends the battery operating time.\n\n2. Newly Designed Hydraulic System\n\n- Newly developed hydraulic system with high working efficiency.\n- High-power lifting motor.\n- MOSFET electronic controller for precise lifting speed regulation.\n- New-generation gear pump with low noise, high efficiency and long service life.\n- Maximum lifting speed without load increased by 22%.\n- Maximum lifting speed with load increased by 19%.\n\n3. Optimized Intelligent Control System\n\n- CAN Bus communication technology.\n- Parking brake function on slopes.\n- Operation sequence protection to prevent incorrect operation.\n- Travel speed control.\n- Lifting speed control.\n- Electric controller self-protection function.\n- Dead-man footswitch traction interlock system, which prevents the truck from moving when the operator is not pressing the safety footswitch.\n\n4. Advanced EPS Electric Power Steering\n\n- EPS (Electric Power Steering) provides easy, flexible, efficient and quiet steering operation.\n- Dedicated steering motor controller.\n- Automatic steering centering function.\n- Automatic limitation of travel speed and acceleration during steering."
+    },
+    "variants": [
+      "CQD15 A2RLIG2",
+      "CQD18 A2RLIG2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "1500",
+          "1800"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "4600/5400/6000/6500/7000",
+          "4600/5400/6000/6500/7000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "500",
+          "500"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "1729",
+          "1879"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1090",
+          "1090"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2200",
+          "2200"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1590",
+          "1730"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "6/12",
+          "6/12"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/150",
+          "80/150"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "10/10.5",
+          "10/10.5"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "0.32/0.56",
+          "0.32/0.56"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "15/28",
+          "15/28"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "920",
+          "920"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
