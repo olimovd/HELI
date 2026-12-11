@@ -697,5 +697,28 @@
     "image": "assets/uploads/stock/heli-cdd15j-re-mxiixk6gxbf.webp",
     "visible": true,
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 29,
+    "productId": 1206,
+    "variant": "CBD20J-B",
+    "capacity": 2000,
+    "liftHeight": 200,
+    "mast": "",
+    "options": [],
+    "year": null,
+    "qty": 5,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cbd20j-b-mxizec3q2h9.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
   }
 ]
