@@ -5552,5 +5552,132 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1210,
+    "slug": "heli-cbd20-30-j1r",
+    "categoryId": 8,
+    "name": "HELI CBD20-30 J1R",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [],
+    "shortDesc": {
+      "uz": "Elektr pallet tashuvchilar HELI CBD20/30-J1R",
+      "ru": "Электрические тележки HELI CBD20/30-J1R",
+      "en": "HELI CBD20/30-J1R Electric Pallet Trucks"
+    },
+    "fullDesc": {
+      "uz": "XUSUSIYATLARI:\n\n• Elektron boshqaruvli rul tizimi — boshqarish oson va qulay.\n\n• O‘zgaruvchan tokda ishlaydigan (AC) yuritma motori. Ko‘mir cho‘tkalari mavjud emas, texnik xizmat ko‘rsatishni talab qilmaydi.\n\n• Curtis AC kontrolleri bir nechta himoya funksiyalari bilan jihozlangan.\n\n• Harakatlanish tezligi 12 km/soatgacha bo‘lib, yuqori ish unumdorligini ta’minlaydi.\n\n• Operatorning tik turib ishlash joyi yarim yopiq konstruksiyada ishlab chiqilgan bo‘lib, boshqarish qulayligi va ish jarayonidagi komfortni oshiradi.",
+      "ru": "ХАРАКТЕРИСТИКИ:\n\n• Электронное рулевое управление обеспечивает лёгкость и удобство управления.\n\n• Асинхронный приводной двигатель переменного тока (AC). Отсутствие угольных щёток исключает необходимость технического обслуживания двигателя.\n\n• Контроллер Curtis AC обеспечивает многоуровневую защиту.\n\n• Скорость передвижения достигает 12 км/ч, что обеспечивает высокую производительность работы.\n\n• Рабочее место оператора, предназначенное для управления стоя, имеет полуограждённую конструкцию, обеспечивающую более комфортные условия и удобство эксплуатации.",
+      "en": "CHARACTERISTICS:\n\n• Electronic power steering, easy to operate.\n\n• AC drive motor, no carbon brush, maintenance-free.\n\n• Curtis AC controller provides multiple protection.\n\n• Up to 12km/h running speed, higher working efficiency.\n\n• The standing position adopt semi-enclosed design gives the operator a better operation experience."
+    },
+    "variants": [
+      "CDB20-J1R",
+      "CBD30-J1R"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "2000",
+          "3000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "120",
+          "120"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2400",
+          "2400"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "808",
+          "808"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1170",
+          "1170"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "2.5/0.8",
+          "2.5/2.2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/210",
+          "24/210"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "10/12",
+          "9/12"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "10/15",
+          "8/15"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "1150"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
