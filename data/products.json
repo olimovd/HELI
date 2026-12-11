@@ -1961,7 +1961,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cqd16-20-cs-g2.webp"
+      "assets/uploads/products/heli-cqd16-20-cs-g2-mxii8a2sogv.webp",
+      "assets/uploads/products/heli-cqd16-20-cs-g2-mxii8adu1u5.webp",
+      "assets/uploads/products/heli-cqd16-20-cs-g2-mxii8ajmbbu.webp",
+      "assets/uploads/products/heli-cqd16-20-cs-g2-mxii8aqgqjl.webp",
+      "assets/uploads/products/heli-cqd16-20-cs-g2-mxii8awvylh.webp"
     ],
     "shortDesc": {
       "uz": "Elektr Reach trucklar HELI CQD16/20 G2 seriyali (sovutgichli omborlar uchun)",
@@ -1974,76 +1978,124 @@
       "en": "The 1.6–2.0 t G2 Series lithium battery powered reach trucks (sit-on type) are professional solutions specially designed for low-temperature cold storage environments. The entire truck is engineered for cold conditions, featuring a waterproof structure, excellent low-temperature resistance, and strong corrosion protection. A special lithium battery for cold storage is used, which is waterproof, resistant to low temperatures, and equipped with an electric heating function. Special motors and electronic control systems ensure stable performance in cold environments, while anti-skid and corrosion-resistant drive wheels guarantee safe operation. The whole truck is treated with anti-corrosion coating, key components are secured with stainless steel bolts, lifting cylinder piston rods feature double-layer chromium plating, and chains are protected using the Dacromet process. Special low-temperature lubricants, transmission oil, and hydraulic oil are applied. The truck is environmentally friendly, offering zero emissions, low noise levels, no heavy metals, and no acid mist. It is maintenance-free, requiring no daily servicing. More than 75% battery capacity is retained after 4,000 shifts, with a 5-year or 10,000-hour warranty on the high-performance lithium battery. High efficiency allows 6–8 hours of operation after just 1–2 hours of charging. Comprehensive safety design, including multi-node closed-loop protection, charging lock confirmation, and a whole-system emergency stop button, ensures maximum operational safety."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CQD16 GB2SLLI",
+      "CQD20 GB2SLLI"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "1600",
+          "2000"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "600",
+          "600"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "5400/7000/8000/9000/9500",
+          "5400/7000/8000/9000/9500"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1840",
+          "1942"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "1270",
+          "1270"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2215",
+          "2215"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1689",
+          "1751"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "7/12.5",
+          "8/15.5"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/202",
+          "80/280"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "14/14",
+          "14/14"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "0.4/0/6",
+          "0.4/0/6"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "10/15",
+          "10/15"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "1150"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 303,
