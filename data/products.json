@@ -5417,5 +5417,140 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1209,
+    "slug": "heli-cbd15-20-alih",
+    "categoryId": 8,
+    "name": "HELI CBD15-20 ALIH",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [],
+    "shortDesc": {
+      "uz": "Elektr pallet tashuvchilar HELI CBD15/20 ALIH",
+      "ru": "Электрические тележки HELI CBD15/20 ALIH",
+      "en": "HELI CBD15/20 ALIH"
+    },
+    "fullDesc": {
+      "uz": "XUSUSIYATLARI:\n\n• Qurilma sodda, ishonchli va boshqarish uchun qulay. Standart komplektatsiyada tik turib boshqarish funksiyasi mavjud bo‘lib, tor joylarda ishlash uchun juda mos keladi.\n\n• Qurilma to‘liq sinovlardan o‘tkazilgan, ishonchli va uzoq muddat foydalanishga chidamli.\n\n• Elektromagnit tormozni favqulodda bo‘shatish mexanizmi mavjud. Bu qurilma nosozlikka uchragan holatda uni harakatlantirib, kerakli joyga olib chiqish imkonini beradi.\n\n• Himoya qoplamalari mahkamlash boltlarining to‘qnashuv va zarbalardan himoyalanishi uchun ichki tomondan o‘rnatilgan. Batareyani yechib olish va texnik xizmat ko‘rsatish oson.\n\n• Standart komplektatsiyada o‘rnatilgan zaryadlash qurilmasi mavjud bo‘lib, batareyani zaryadlash mijozlar uchun qulay.\n\n• To‘liq metall korpus konstruksiyasi, yangi PI shaklidagi zamonaviy dizayn, o‘ziga xos tashqi ko‘rinish, yuqori ishonchlilik va chidamlilik.\n\n• Yaxlit boshqaruv dastagi bilan jihozlangan. Litiy-ionli versiyasida aqlli boshqaruv dastagi mavjud. Unda nosozlik kodlarini real vaqt rejimida ko‘rsatish, kodli qulf, motosoat hisoblagichi, CAN interfeysi va boshqa funksiyalar mavjud. Boshqarish sodda va qulay.\n\n• Katta sig‘imli batareya uzoq muddat ishlash imkonini beradi.\n\n• Litiy-ionli versiyasida ko‘chma litiy batareya bloki qo‘llaniladi. Batareyani almashtirish oson va qulay.\n\n• Foydalanish xavfsizligini ta’minlash uchun standart komplektatsiyada favqulodda to‘xtatish tugmasi va favqulodda orqaga harakatlanish funksiyasi mavjud.\n\n• Avtomatik tormozlash funksiyasi: boshqaruv dastagi qo‘yib yuborilganda yoki eng pastki holatga bosilganda, qurilma avtomatik ravishda elektr ta’minotini uzadi va tormozlanadi.\n\n• Harakatlanish xavfsizligini ta’minlash uchun elektromagnit tormoz va motor tormozidan iborat ikki tomonlama tormozlash tizimi qo‘llanilgan.\n\n• Qurilma turli konfiguratsiyalarda taklif etiladi. Vilkalar uzunligi va kengligini mijoz talabiga muvofiq tanlash mumkin.\n\n• Qurilma barqarorligini oshirish uchun qo‘shimcha tayanch g‘ildiraklarini o‘rnatish imkoniyati mavjud.\n\n• Ish jarayonida xavfsizlikni oshirish uchun burilish tezligini cheklash funksiyasi qo‘shimcha opsiya sifatida taklif etiladi.",
+      "ru": "ХАРАКТЕРИСТИКИ:\n\n• Простая и надёжная конструкция, удобство в эксплуатации. В стандартную комплектацию входит функция управления в положении стоя, что делает технику подходящей для работы в узких пространствах.\n\n• Техника прошла полный комплекс испытаний, отличается надёжностью и долговечностью.\n\n• Предусмотрено устройство аварийного разблокирования электромагнитного тормоза, позволяющее перемещать технику в случае её неисправности.\n\n• Защитные панели закреплены изнутри, что предотвращает столкновение с крепёжными болтами. Аккумулятор легко снимается, что упрощает его обслуживание.\n\n• Встроенное зарядное устройство входит в стандартную комплектацию, обеспечивая удобство зарядки для пользователей.\n\n• Полностью металлический корпус, новый дизайн PI, современный внешний вид, высокая надёжность и долговечность.\n\n• Интегрированная рукоятка управления. Литиевая версия оснащается интеллектуальной рукояткой, которая отображает коды неисправностей в режиме реального времени, поддерживает кодовый замок, счётчик моточасов, интерфейс CAN и другие функции. Управление простое и комфортное.\n\n• Аккумулятор большой ёмкости обеспечивает длительную автономную работу.\n\n• В литиевой версии используется съёмный литиевый аккумуляторный блок, который легко и удобно заменять.\n\n• В стандартную комплектацию входят кнопка аварийной остановки и устройство аварийного реверса для обеспечения безопасности эксплуатации.\n\n• Функция автоматического торможения при отключении питания: при отпускании рукоятки или её опускании в крайнее нижнее положение питание техники автоматически отключается и срабатывает тормоз.\n\n• Для обеспечения безопасности движения используется двойная система торможения: электромагнитный тормоз и торможение электродвигателем.\n\n• Широкие возможности комплектации: по желанию заказчика можно выбрать длину и ширину вил и другие параметры.\n\n• Опциональные опорные колёса для повышения устойчивости техники.\n\n• Опциональное ограничение скорости при повороте для повышения безопасности эксплуатации.",
+      "en": "CHARACTERISTICS:\n\n• The vehicle is simple and reliable, easy to operate. It is standard with upright walking function, suitable for narrow space operation.\n\n• Full experimental verification of the vehicle, reliable and durable;\n\n• Electromagnetic brake unlocking device reversed to ensure that vehicles can be removed in case of the vehicle fails.\n\n• The covering parts are fixed internally to prevent collisions with fastening bolts. The battery is easily to remove and maintain;\n\n• Standard the internal charger, convenient for customers to charge.\n\n• All metal body design, new PI shape, novel appearance, reliable and durable;\n\n• Integrated handle, the lithium type is equipped with a smart handle, (Display the fault code in real time, coded lock, hour meter, CAN etc.), operation is simple and comfortable;\n\n• Large battery capacity, strong endurance;\n\n• The lithium type uses a portable lithium battery package, the battery replacement is easy and convenient;\n\n• Standard the emergency stop switch and emergency reverse device to ensure the safety of use;\n\n• With the power-off automatic brake function, the handle is loosen or pressed to the bottom, and the vehicle immediately powered off and braked;\n\n• Driving braking uses the dual guarantee of electromagnetic braking and motor brake to ensure driving safety;\n\n• The sufficient configuration of the vehicle, optional fork length, optional fork width, etc.\n\n• Optional balance wheels to improve body stability;\n\n• Optional turning speed limit to improve operational safety."
+    },
+    "variants": [
+      "#1",
+      "#2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "CBD15 ALIH",
+          "CBD20 ALIH"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "200",
+          "200"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "1603",
+          "1603"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "562",
+          "562"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1182",
+          "1182"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1370",
+          "1370"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "0.75/0.8",
+          "1/0.8"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/40",
+          "48/20"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.5/5",
+          "4.5/5"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "6/16",
+          "6/16"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1200",
+          "1200"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
