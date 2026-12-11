@@ -2674,76 +2674,109 @@
       "en": "About Electric Pallet Stacker With Platform (economical) CDD15J-RE: The truck has a compact structure and is strong and durable, suitable for long-distance handling operations. Mature drive and hydraulic power unit, reliable connectors and electrical design ensure high efficiency and stability. When the truck is lifted to a certain height, the driving speed automatically switches to slow mode to ensure safe operation. The lifting electronic limit function ensures stable operation, energy saving and high efficiency. Maintenance-free battery and built-in charger make the truck easy to use."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CDD15J RE"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "1500"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "600"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "1600/2000/2500/3000/3500/4000"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1930"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "808"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2077/1577/1827/2027/2236/2486"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1570"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "0.75/2.2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/100"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.2/4.5"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "85/140"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "3/6"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 406,
