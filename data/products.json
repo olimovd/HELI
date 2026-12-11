@@ -2259,7 +2259,11 @@
     "featured": true,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cbs10-20j.webp"
+      "assets/uploads/products/heli-cbs10-20j-mxiisquiuep.webp",
+      "assets/uploads/products/heli-cbs10-20j-mxiisr0wevt.webp",
+      "assets/uploads/products/heli-cbs10-20j-mxiisudlg00.webp",
+      "assets/uploads/products/heli-cbs10-20j-mxiisulaevm.webp",
+      "assets/uploads/products/heli-cbs10-20j-mxiisurhsb2.webp"
     ],
     "shortDesc": {
       "uz": "Yarim elektr pallet stacker HELI CBS10J/15J/20J",
@@ -2386,7 +2390,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 403,
