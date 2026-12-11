@@ -5692,7 +5692,9 @@
     "currency": "USD",
     "featured": false,
     "visible": true,
-    "images": [],
+    "images": [
+      "assets/uploads/products/heli-cbs05j-mxj9zbw8yp9.webp"
+    ],
     "shortDesc": {
       "uz": "Yarim elektr shtabeler HELI CBS05J",
       "ru": "Полуэлектрический штабелер HELI CBS05J",
