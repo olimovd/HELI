@@ -5679,5 +5679,119 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1211,
+    "slug": "heli-cbs05j",
+    "categoryId": 4,
+    "name": "HELI CBS05J",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [],
+    "shortDesc": {
+      "uz": "Yarim elektr shtabeler HELI CBS05J",
+      "ru": "Полуэлектрический штабелер HELI CBS05J",
+      "en": "Semi-electric pallet stacker HELI CBS05J"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari:\n• Yuqori sifatli gidravlik moy silindri va kontur tizimi barqaror va ishonchli ishlashni ta'minlaydi.\n• Favqulodda o'chirish tugmasi favqulodda vaziyatlarda quvvatni darhol uzadi.\n• Tashqi tomonda joylashgan zaryadlovchi qurilma yaxshiroq sovutish samaradorligiga ega bo'lib, ichki o'rnatilgan qurilmalarda texnika ishlashi paytida tebranish (vibratsiya) tufayli yuzaga keladigan shikastlanishlarning oldini oladi.\n• Texnika sodda va chaqqon, vazni esa yengil. Uni boshqarish juda oson.",
+      "ru": "Характеристики:\n• Высококачественный гидравлический масляный цилиндр и система контура обеспечивают стабильную и надежную работу.\n• Кнопка аварийного отключения питания отключает подачу энергии в экстренных ситуациях.\n• Внешнее зарядное устройство обладает лучшим охлаждением и предотвращает повреждения, вызванные вибрацией при работе техники, в отличие от встроенного зарядного устройства.\n• Техника проста и маневренна, имеет небольшой вес. Она легка в управлении.",
+      "en": "Characteristics:\n• High quality hydraulic oil cylinder and circuit system ensures stable and reliable operation.\n• Emergency power-off button cuts off the power in case of emergency.\n• External positioned charger has better cooling performance and avoids the damage caused by the vibration when operating the truck with internal positioned one.\n• The truck is simple and dexterous, with small weight. It is easy to operate."
+    },
+    "variants": [
+      "CBS05J-D-S"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "500"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "400"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "900/1100/1300/1500"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "1555"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "790"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1217/1417/1617/1817"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1120"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Nylon/PU"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "12/0.8"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "12/33"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "70/100"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
