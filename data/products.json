@@ -5272,5 +5272,150 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1208,
+    "slug": "heli-cdd16-20-tf",
+    "categoryId": 4,
+    "name": "HELI CDD16-20 TF",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cdd16-20-tf-mxj0aj6lxc0.webp"
+    ],
+    "shortDesc": {
+      "uz": "Elektr pallet stacker HELI CDD16/20-TF",
+      "ru": "Электрический паллетный штабелёр HELI CDD16/20-TF",
+      "en": "Electric pallet stacker HELI CDD16/20-TF"
+    },
+    "fullDesc": {
+      "uz": "XUSUSIYATLARI:\n\n1. Yuqori mustahkamlikka ega yuk ko‘tarish vilkalari.\n2. C-tipidagi va H-tipidagi po‘lat profillardan tayyorlangan machtasi yuqori mustahkamlikka ega, pishiq va uzoq muddat foydalanishga mo‘ljallangan. Deformatsiyaga chidamli.\n3. Machtaga standart ravishda yuqori tezlikni cheklovchi datchik o‘rnatilgan. Macha balandligi 1,5 metrdan oshganda, harakatlanish tezligi avtomatik ravishda pasayadi. Bu ish jarayonida xavfsizlikni ta’minlaydi.\n4. Yukni ko‘tarishning avtomatik yuqori chegarasi mavjud. Uzoq xizmat muddatiga ega cheklovchi datchik bilan jihozlangan. Standart ko‘tarish chegarasi — 1,8 metr.\n5. O‘rnatilgan zaryadlash qurilmasi va texnik xizmat ko‘rsatishni talab qilmaydigan akkumulyator bilan jihozlangan. Zaryadlash qulay va oson.\n6. Machtada standart metall himoya panjarasi mavjud bo‘lib, operator xavfsizligini ta’minlaydi.\n7. 48V kuchlanishli doimiy magnitli cho‘tkasiz elektr yuritish motori bilan jihozlangan. Motor texnik xizmat ko‘rsatishni talab qilmaydi va yuqori samaradorlikka ega.\n8. Favqulodda vaziyatlarda elektr ta’minotini darhol uzish imkonini beruvchi avariyaviy to‘xtatish tugmasi mavjud.\n9. Boshqaruv dastagida favqulodda orqaga harakatlanish xavfsizlik tizimi mavjud. Bu operatorni qurilma bilan to‘siq orasida qisilib qolish va jarohatlanishdan himoya qiladi.\n10. Standart boshqaruv dastagi oddiy kodli blokirovka funksiyasi bilan jihozlangan.\n11. Markaziy joylashtirilgan mexanik boshqaruv tizimi, himoya qo‘llari va buklanadigan platforma bilan jihozlangan. Boshqarish qulay va foydalanish oson.",
+      "ru": "ХАРАКТЕРИСТИКИ:\n\n1. Вилы повышенной прочности.\n2. Грузоподъёмная мачта изготовлена из стальных профилей C-типа и H-типа. Обладает высокой прочностью, надёжностью и устойчивостью к деформации.\n3. Мачта стандартно оснащена датчиком ограничения скорости. При подъёме мачты выше 1,5 м скорость движения автоматически снижается, обеспечивая безопасность эксплуатации.\n4. Автоматическое ограничение максимальной высоты подъёма. Оснащена долговечным концевым выключателем. Стандартная высота ограничения — 1,8 м.\n5. Встроенное зарядное устройство и необслуживаемая аккумуляторная батарея обеспечивают удобство зарядки.\n6. Стандартная металлическая защитная решётка на мачте обеспечивает безопасность оператора.\n7. Оснащён бесщёточным тяговым электродвигателем с постоянными магнитами напряжением 48 В. Двигатель не требует технического обслуживания и отличается высокой эффективностью.\n8. Оснащён аварийным выключателем для мгновенного отключения электропитания в случае чрезвычайной ситуации.\n9. Рукоятка управления оснащена системой аварийного реверса, предотвращающей защемление и травмирование оператора при движении.\n10. Стандартная рукоятка управления оснащена простой функцией блокировки с помощью кодового замка.\n11. Центральное механическое рулевое управление, стандартные защитные поручни и складная платформа обеспечивают удобство и простоту эксплуатации.",
+      "en": "CHARACTERISTICS:\n\n1. High-strength load forks.\n2. The mast is constructed from C-type and H-type steel channels, providing high strength, durability, and excellent resistance to deformation.\n3. The mast is equipped with a standard high-speed limit switch. When the mast height exceeds 1.5 m, the travel speed is automatically reduced to ensure operational safety.\n4. Automatic lifting height limit function, equipped with a long-life limit switch. Standard lifting limit: 1.8 m.\n5. Built-in charger and maintenance-free battery provide convenient and easy charging.\n6. The standard metal mesh guard on the mast ensures operator safety.\n7. Equipped with a 48V permanent magnet brushless drive motor, which is maintenance-free and highly efficient.\n8. An emergency stop switch allows the power supply to be immediately disconnected in case of an emergency.\n9. The control handle is equipped with an emergency reverse safety device to prevent the operator from being trapped or injured during operation.\n10. The standard control handle features a simple password lock function.\n11. Centrally mounted mechanical steering system, equipped with standard protective arms and a foldable standing platform for easy and convenient operation."
+    },
+    "variants": [
+      "CDD16-TF",
+      "CDD20-TF"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "1600",
+          "2000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "1600/2000/2500/3000/3500/4000",
+          "1600/2000/2500/3000/3500/4000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2214/1812",
+          "2214/1812"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "780",
+          "780"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1312/1512/1762/2012/2262/2512",
+          "1312/1512/1762/2012/2262/2512"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1393",
+          "1393"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "1.0/2.2",
+          "1.0/2.2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "48/60",
+          "48/60"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.2/5",
+          "4.2/5"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "85/155",
+          "105/175"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "6/10",
+          "6/10"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "1150"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]

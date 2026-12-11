@@ -720,5 +720,80 @@
     "image": "assets/uploads/stock/heli-cbd20j-b-mxizec3q2h9.webp",
     "visible": true,
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 30,
+    "productId": 1208,
+    "variant": "CDD20-TF",
+    "capacity": 2000,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd16-20-tf-mxj0w29ql2p.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 31,
+    "productId": 1208,
+    "variant": "CDD20-TF",
+    "capacity": 2000,
+    "liftHeight": 3500,
+    "mast": "duplex",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd16-20-tf-mxj0woum4ex.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 32,
+    "productId": 1208,
+    "variant": "CDD20-TF",
+    "capacity": 2000,
+    "liftHeight": 4000,
+    "mast": "",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 1,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd16-20-tf-mxj0xdu0aa6.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
   }
 ]
