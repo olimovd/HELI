@@ -5109,5 +5109,128 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1206,
+    "slug": "heli-cbd20j-b",
+    "categoryId": 8,
+    "name": "HELI CBD20J-B",
+    "drive": "electric",
+    "stock": "in_stock",
+    "qty": 2,
+    "price": null,
+    "currency": "USD",
+    "featured": true,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cbd20j-b-mxiynjeuasp.webp"
+    ],
+    "shortDesc": {
+      "uz": "Elektr pallet tashuvchilar CBD20J-B",
+      "ru": "Электрические тележки HELI CBD20J-B",
+      "en": "HELI CBD20J-B Electric Pallet Trucks"
+    },
+    "fullDesc": {
+      "uz": "ASOSIY XUSUSIYATLARI\n\n1. Yuk tashuvchi qurilma sodda va ixcham konstruksiyaga ega bo‘lib, kichik burilish radiusi va yengil vazni bilan ajralib turadi. Juda tor ombor yo‘laklarida ishlash uchun juda mos keladi.\n\n2. Qurilma ixcham va ishonchli konstruksiyaga ega. Gidravlik quvurlar va elektr simlari korpus ichiga joylashtirilgan bo‘lib, bu xavfsizlikni, tashqi ko‘rinishning estetikligini va texnik xizmat ko‘rsatish qulayligini ta’minlaydi.\n\n3. Kalitli ishga tushirish tugmasi va elektron displeyni o‘zida birlashtirgan yaxlit boshqaruv dastagi bilan jihozlangan. Bu boshqaruvni sodda va qulay qiladi.\n\n4. Old himoya paneli va akkumulyator batareyasini qismlarga ajratish hamda almashtirish oson.\n\n5. Standart komplektatsiyada favqulodda to‘xtatish tugmasi va favqulodda orqaga harakatlanish moslamasi mavjud bo‘lib, ular operator xavfsizligini ta’minlaydi.\n\n6. Qurilma elektr quvvati uzilganda avtomatik tormozlanish funksiyasi bilan jihozlangan. Boshqaruv dastagi qo‘yib yuborilganda yoki oxirgi holatiga bosilganda tormoz avtomatik ishga tushadi.\n\n7. Harakatlanish xavfsizligini ta’minlash uchun elektromagnit tormozlash va dvigatel orqali tormozlash tizimlari qo‘llanilgan.\n\n8. Standart komplektatsiyaga o‘rnatilgan ichki zaryadlash qurilmasi (Built-in Charger) kiradi. Bu akkumulyator batareyasini qulay zaryadlash imkonini beradi.",
+      "ru": "ОСНОВНЫЕ ХАРАКТЕРИСТИКИ\n\n1. Простая и компактная конструкция, небольшой радиус поворота и малый собственный вес. Погрузчик идеально подходит для работы в сверхузких складских проходах.\n\n2. Компактная и надёжная конструкция. Гидравлические трубопроводы и электрические кабели размещены внутри корпуса, что обеспечивает безопасность, эстетичный внешний вид и удобство технического обслуживания.\n\n3. Интегрированная конструкция рукоятки управления, объединяющая замок зажигания и электронный дисплей. Обеспечивает простое и комфортное управление техникой.\n\n4. Передняя защитная панель и аккумуляторная батарея легко снимаются и заменяются.\n\n5. В стандартную комплектацию входят кнопка аварийной остановки и устройство аварийного реверса, обеспечивающие безопасность эксплуатации.\n\n6. Погрузчик оснащён функцией автоматического торможения при отключении питания. При отпускании рукоятки управления или её нажатии до крайнего нижнего положения тормоз автоматически активируется.\n\n7. Для обеспечения безопасности движения используются электромагнитная и моторная системы торможения.\n\n8. В стандартную комплектацию входит встроенное зарядное устройство (Built-in Charger), обеспечивающее удобную и простую зарядку аккумуляторной батареи.",
+      "en": "MAIN FEATURES\n\n1. The truck features a simple and compact design, a small turning radius and lightweight construction. It is ideal for operation in ultra-narrow warehouse aisles.\n\n2. The truck has a compact and reliable structure. Hydraulic pipelines and electrical wiring are neatly enclosed inside the truck body, ensuring safety, an attractive appearance and convenient maintenance.\n\n3. The integrated control handle combines the key switch and electronic display, providing simple, convenient and comfortable operation.\n\n4. The front protective panel and battery are easy to remove and replace.\n\n5. The standard configuration includes an emergency stop switch and an emergency reverse device to ensure operational safety.\n\n6. The truck is equipped with an automatic power-off braking function. The brake is automatically activated when the control handle is released or pushed to its lowest position.\n\n7. Electromagnetic braking and motor braking systems are used to ensure safe driving and reliable braking performance.\n\n8. A built-in charger is included as standard, making battery charging simple and convenient."
+    },
+    "variants": [
+      "CBD20J-B"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "2000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "200"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "1620"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "550"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1090"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1415"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "0.75"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/32"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.2/4.5"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "3/10"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
