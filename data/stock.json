@@ -536,7 +536,7 @@
     "mast": "duplex",
     "options": [],
     "year": null,
-    "qty": 0,
+    "qty": 5,
     "status": "in_stock",
     "eta": null,
     "price": null,
@@ -548,7 +548,7 @@
     },
     "image": "assets/uploads/stock/heli-cbs10-20j-mxh2h8v2qs8.webp",
     "visible": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 23,
@@ -634,7 +634,7 @@
       "lithium"
     ],
     "year": null,
-    "qty": 1,
+    "qty": 4,
     "status": "in_stock",
     "eta": null,
     "price": null,
@@ -646,7 +646,7 @@
     },
     "image": "assets/uploads/stock/heli-cdd15j-mxh4c167d92.webp",
     "visible": true,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 27,
@@ -659,7 +659,7 @@
       "lithium"
     ],
     "year": null,
-    "qty": 0,
+    "qty": 4,
     "status": "in_stock",
     "eta": null,
     "price": null,
