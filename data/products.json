@@ -2802,7 +2802,7 @@
       "assets/img/products/heli-cdd20j.webp"
     ],
     "shortDesc": {
-      "uz": "Elektr pallet stacker HELI CDD20J",
+      "uz": "Elektr shtabelyor HELI CDD20J",
       "ru": "Электрический паллетный штабелёр HELI CDD20J",
       "en": "Electric pallet stacker HELI CDD20J"
     },
@@ -2812,173 +2812,109 @@
       "en": "About Electric Pallet Stacker HELI CDD20J: AC drive system is carbon-brush free and maintenance free. ZF transmission box delivers excellent performance with high working efficiency and energy efficiency. The truck adopts side operation mode, features small turning radius and wide view. Imported waterproof inching switch is suitable for harsh environments such as cold, humidity and dust. Four-color LED electricity meter is easy to read. Externally placed charger provides better cooling performance. Over-length operation handle integrates lifting buttons, key switch and electricity meter, meets ergonomic requirements and makes operation easier; low speed switch enables more precise speed control; air pressure return mechanism resets automatically and smoothly and is durable. High-density protection guard is solid, durable and ensures reliable protection of the equipment."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "CDD20J"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
+          "2000"
         ]
       },
       {
         "key": "loadCenter",
         "unit": "mm",
         "values": [
-          "500",
-          "500",
-          "500"
+          "600"
         ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
         "values": [
-          "3000",
-          "3000",
-          "3000"
+          "1600/2000/2500/3000/3500"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "2022"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "795"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1990/1491/1741/1991/2241"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1550"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "1.5/3"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/210"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "4.0/4.2"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "80/210"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "4/10"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
-  },
-  {
-    "id": 407,
-    "slug": "heli-cqdm20j",
-    "categoryId": 4,
-    "name": "HELI CQDM20J",
-    "drive": "electric",
-    "stock": "on_order",
-    "qty": null,
-    "price": null,
-    "currency": "USD",
-    "featured": false,
-    "visible": true,
-    "images": [
-      "assets/img/products/heli-cqdm20j.webp"
-    ],
-    "shortDesc": {
-      "uz": "Elektr reach truck HELI CQDM20J",
-      "ru": "Электрический ричтрак HELI CQDM20J",
-      "en": "Electric reach truck HELI CQDM20J"
-    },
-    "fullDesc": {
-      "uz": "HELI CQDM20J modeli haqida: Vertikal joylashtirilgan AC yurish tizimi kuchli quvvatga ega bo‘lib, uzluksiz va yuqori intensivlikdagi ishlarga mos keladi. Suzuvchi kronshteyn va kuchaytiruvchi gidrotsilindr og‘ir yuk ostida sirpanishni oldini oladi, zarbani kamaytiradi va yuqori tezlikdagi burilishda og‘ishni cheklaydi. Elektron kuchaytirgichli rul boshqaruvi (EPS) boshqaruvni yengil va qulay qiladi. Ko‘tarish uchun elektron cheklov funksiyasi barqaror ishlash, energiya tejamkorlik va yuqori samaradorlikni ta’minlaydi. Favqulodda to‘xtatish tugmasi, favqulodda orqaga yurish tugmasi va elektromagnit tormoz tizimi yuqori darajada xavfsizlikni ta’minlaydi. Yuk yuqoriga ko‘tarilganda tezlikni avtomatik pasaytiruvchi tizim mavjud bo‘lib, mast balandligiga qarab harakat tezligini kamaytiradi. To‘liq erkin ko‘tarish (Full Free Lift) konfiguratsiyasi ixtiyoriy bo‘lib, konteynerlar va ship balandligi cheklangan joylarda ishlash uchun mos.",
-      "ru": "Электрический ричтрак HELI CQDM20J: Вертикально расположенная AC-приводная система обладает высокой мощностью и подходит для непрерывной работы высокой интенсивности. Плавающий кронштейн с гидроцилиндром усиления предотвращает пробуксовку под большой нагрузкой, снижает ударное воздействие на поверхность и исключает наклон при поворотах на высокой скорости. Оснащён системой электронного усилителя рулевого управления (EPS), что обеспечивает лёгкое и комфортное управление. Электронная система ограничения подъёма обеспечивает стабильную работу техники, энергосбережение и высокую эффективность. Наличие кнопки аварийной остановки, аварийного реверса и электромагнитной тормозной системы обеспечивает максимальную безопасность эксплуатации. Система автоматического снижения скорости при подъёме груза на большую высоту уменьшает скорость движения в зависимости от высоты мачты для безопасной работы. Конфигурация полного свободного подъёма (Full Free Lift) доступна опционально и подходит для контейнеров и помещений с ограниченной высотой потолка.",
-      "en": "About Electric Reach Truck HELI CQDM20J: The vertical AC drive system provides strong power and is suitable for continuous high-intensity operation. A floating bracket integrated into the drive system with a supercharging hydraulic cylinder effectively prevents slipping under heavy loads, reduces ground impact, and avoids tilting during high-speed turning. Equipped with an electronic power steering (EPS) system for light and comfortable steering. The electronic lifting limit function ensures stable operation, energy saving, and high efficiency. Equipped with an emergency stop switch, emergency reverse switch, and electromagnetic braking system to maximize safety. A speed deceleration device automatically reduces travel speed according to mast height when the load is lifted high to ensure safe operation. The optional Full Free Lift configuration allows operation inside containers or other areas with limited ceiling height."
-    },
-    "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
-    ],
-    "specs": [
-      {
-        "key": "capacity",
-        "unit": "kg",
-        "values": [
-          "1000",
-          "1500",
-          "1800"
-        ]
-      },
-      {
-        "key": "loadCenter",
-        "unit": "mm",
-        "values": [
-          "500",
-          "500",
-          "500"
-        ]
-      },
-      {
-        "key": "liftingHeight",
-        "unit": "mm",
-        "values": [
-          "3000",
-          "3000",
-          "3000"
-        ]
-      },
-      {
-        "key": "length",
-        "unit": "mm",
-        "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
-        ]
-      },
-      {
-        "key": "width",
-        "unit": "mm",
-        "values": [
-          "1070",
-          "1070",
-          "1070"
-        ]
-      },
-      {
-        "key": "turnRadius",
-        "unit": "mm",
-        "values": [
-          "1875",
-          "1910",
-          "1930"
-        ]
-      },
-      {
-        "key": "tires",
-        "unit": "",
-        "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
-        ]
-      }
-    ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": 408,
