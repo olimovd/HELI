@@ -647,5 +647,55 @@
     "image": "assets/uploads/stock/heli-cdd15j-mxh4c167d92.webp",
     "visible": true,
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": 27,
+    "productId": 405,
+    "variant": "CDD15J RE",
+    "capacity": 1500,
+    "liftHeight": 3000,
+    "mast": "duplex",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 0,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd15j-re-mxiivml1yoc.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 28,
+    "productId": 405,
+    "variant": "CDD15J RE",
+    "capacity": 1500,
+    "liftHeight": 3500,
+    "mast": "",
+    "options": [
+      "lithium"
+    ],
+    "year": null,
+    "qty": 9,
+    "status": "in_stock",
+    "eta": null,
+    "price": null,
+    "currency": "USD",
+    "note": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "image": "assets/uploads/stock/heli-cdd15j-re-mxiixk6gxbf.webp",
+    "visible": true,
+    "updatedAt": "2026-12-11"
   }
 ]
