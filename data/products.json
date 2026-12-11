@@ -5232,5 +5232,45 @@
       }
     ],
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": 1207,
+    "slug": "heli-cdd20-30j-rli",
+    "categoryId": 8,
+    "name": "HELI CDD20-30J-RLI",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cdd20-30j-rli-mxiz1rwt3wn.webp"
+    ],
+    "shortDesc": {
+      "uz": "Elektr pallet tashuvchilar HELI CBD20J/25J/30J-RLI",
+      "ru": "Электрические тележки HELI CBD20J/25J/30J-RLI",
+      "en": "HELI CBD20J/25J/30J-RLI Electric Pallet Trucks"
+    },
+    "fullDesc": {
+      "uz": "ASOSIY XUSUSIYATLARI\n\n1. Vertikal AC elektr yuritma tizimi yuqori quvvatga ega bo‘lib, uzoq vaqt davomida yuqori intensivlikdagi uzluksiz ishlash talablariga javob beradi.\n\n2. Yuritma tizimida suzuvchi tayanch (Floating Bracket) o‘rnatilgan bo‘lib, u qo‘shimcha bosim silindri bilan jihozlangan. Ushbu konstruksiya og‘ir yuk ostida sirpanishning oldini olish, yer yuzasiga tushadigan zarbalarni kamaytirish va yuqori tezlikda burilish vaqtida texnikaning yon tomonga og‘ish xavfini kamaytirishga yordam beradi.\n\n3. Elektr kuchaytirgichli rul boshqaruvi (EPS) tizimi bilan jihozlangan. Bu rulni yengil, qulay va oson boshqarish imkonini beradi.\n\n4. Yuk ko‘tarish tizimida elektron cheklash funksiyasi mavjud. Bu texnikaning barqaror ishlashini ta’minlaydi, energiya sarfini kamaytiradi va ish samaradorligini oshiradi.\n\n5. Xavfsizlikni ta’minlash maqsadida favqulodda to‘xtatish tugmasi, favqulodda orqaga harakatlanish tugmasi va elektromagnit tormozlash tizimi bilan jihozlangan.\n\n6. Texnikaning asosiy korpusi yuqori qismida buyumlarni saqlash uchun maxsus bo‘lim mavjud. U qulay, amaliy va tashqi ko‘rinish jihatidan ixcham dizaynga ega.\n\n7. Akkumulyator batareyasini yon tomondan chiqarib olish konstruksiyasi batareyani almashtirish jarayonini yanada qulay va oson qiladi.",
+      "ru": "ОСНОВНЫЕ ХАРАКТЕРИСТИКИ\n\n1. Вертикальная система электрического привода переменного тока (AC) обладает высокой мощностью и обеспечивает надёжную работу при длительных и интенсивных нагрузках.\n\n2. В приводной системе предусмотрен плавающий кронштейн (Floating Bracket), оснащённый дополнительным гидравлическим цилиндром наддува. Такая конструкция эффективно предотвращает проскальзывание при работе с тяжёлыми грузами, снижает ударные нагрузки на поверхность пола и уменьшает риск опрокидывания погрузчика при поворотах на высокой скорости.\n\n3. Погрузчик оснащён электрической системой рулевого управления с усилителем (EPS), обеспечивающей лёгкое, плавное и комфортное управление.\n\n4. Электронная система ограничения подъёма груза обеспечивает стабильную работу погрузчика, снижает энергопотребление и повышает эффективность эксплуатации.\n\n5. Для обеспечения безопасности погрузчик оснащён кнопкой аварийной остановки, кнопкой аварийного реверса и электромагнитной тормозной системой.\n\n6. В верхней части основного корпуса погрузчика предусмотрен специальный отсек для хранения принадлежностей, который сочетает практичность и эстетичный дизайн.\n\n7. Боковая конструкция извлечения аккумуляторной батареи обеспечивает удобство и простоту её замены.",
+      "en": "MAIN FEATURES\n\n1. The vertical AC drive system delivers powerful performance and supports continuous operation under high-intensity working conditions.\n\n2. The drive system features a floating bracket equipped with a booster hydraulic cylinder. This design effectively prevents slipping under heavy loads, reduces ground impact and minimizes the risk of truck tilting during high-speed turns.\n\n3. Equipped with an Electric Power Steering (EPS) system, providing light, smooth and comfortable steering.\n\n4. The electronic lifting limit function ensures stable truck operation, reduces energy consumption and improves working efficiency.\n\n5. For enhanced safety, the truck is equipped with an emergency stop switch, an emergency reverse switch and an electromagnetic braking system.\n\n6. A practical storage compartment is integrated into the upper part of the main truck body, combining functionality with an attractive design.\n\n7. The side-pull battery design makes battery removal and replacement easier and more convenient."
+    },
+    "variants": [],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": []
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": []
+      }
+    ],
+    "updatedAt": "2026-12-11"
   }
 ]
