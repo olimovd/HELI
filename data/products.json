@@ -5878,25 +5878,140 @@
     ],
     "shortDesc": {
       "uz": "Tor yo‘lakli uch tomonlama shtabeler (VNA) HELI OPDS15",
-      "ru": "",
-      "en": ""
+      "ru": "Узкопроходный трехсторонний штабелер (VNA) HELI OPDS15",
+      "en": "VNA Three-Way Stacker HELI OPDS15"
     },
     "fullDesc": {
-      "uz": "",
-      "ru": "",
-      "en": ""
+      "uz": "Xususiyatlari\n\n1. Texnika past og‘irlik markazi, yuqori boshqaruv barqarorligi va kichik burilish radiusini ta'minlaydigan uch nuqtali tayanch konstruksiyasiga ega.\n\n2. Energiyani tejash va sarfni kamaytirish uchun ikkita mustaqil energiya rekuperatsiyasi (qayta tiklash) tizimi qo‘llanilgan.\n\n3. Yuqori mustahkamlikka ega machta katta balandlikda ham barqarorlikni va yuqori yuk ko‘tarish qobiliyatini saqlaydi.\n\n4. To‘liq o‘zgaruvchan tok (AC) boshqaruv texnologiyasi yuqori quvvat va samaradorlikni ta'minlaydi.\n\n5. Aqlli boshqaruv tizimi va CAN-bus shina tizimi barcha turdagi talablarga javob berib, texnikaning xavfsiz va ishonchli ishlashini kafolatlaydi.\n\n6. Ko‘p o‘qli boshqaruv texnologiyasi ish unumdorligini oshiradi.\n\n7. O‘z-o‘zini muvozanatlash (self-balancing) boshqaruv texnologiyasi tufayli texnika yuqori barqarorlikka ega.\n\n8. Harakatlanish vaqtida texnikaning dinamik barqarorligini ta'minlash uchun ko‘tarish balandligi va tezlikni o‘zaro blokirovka qiluvchi (interlock) boshqaruv tizimi joriy etilgan.\n\n9. Ko‘p darajali xavfsizlik ogohlantirish tizimi xodimlar va texnika xavfsizligini ta'minlash uchun to‘qnashuvga qarshi lazer sensori, favqulodda tormozlash hamda ovozli va yorug‘lik signallarini o‘z ichiga oladi.\n\n10. Ergonomik boshqaruv dastagi ishlatish uchun juda qulay, ko‘p funksiyali LCD displey esa texnikaning joriy holatini aks ettiradi.\n\n11. Og‘ish burchagi va balandligi sozlanadigan boshqaruv paneli o‘rnatilgan. Shuningdek, oldinga va orqaga suriladigan o‘rindiq orqali operator uchun eng qulay o‘tirish holatini sozlash mumkin.\n\n12. Import qilingan yetakchi g‘ildirak, elektromagnit (solenoid) boshqaruv klapani, kontroller, kontaktor va rul potentsiometri o‘rnatilgan.\n\n13. Turli ish sharoitlariga qarab sekin, o‘rta yoki tez harakatlanish rejimlarini tanlash mumkin.\n\n14. Bort diagnostika tizimi texnik xizmat ko‘rsatish va ta'mirlash ishlarini o‘z vaqtida amalga oshirishni ta'minlaydi.",
+      "ru": "Характеристики\n\n1. Техника имеет трехопорную конструкцию, обеспечивающую низкий центр тяжести, хорошую курсовую устойчивость и малый радиус разворота.\n\n2. Применены две независимые системы рекуперации энергии для энергосбережения и снижения энергопотребления.\n\n3. Высокопрочная мачта обладает высокой устойчивостью и большой остаточной грузоподъемностью на максимальной высоте.\n\n4. Технология полного управления приводом переменного тока (AC) обеспечивает повышенную мощность и эффективность.\n\n5. Интеллектуальная система управления и шина CAN-bus отвечают самым высоким требованиям, делая работу техники безопасной и надежной.\n\n6. Технология многоосевого управления повышает эффективность работы.\n\n7. Благодаря технологии самобалансирующегося управления техника отличается превосходной устойчивостью.\n\n8. Для обеспечения динамической устойчивости при движении применяется система взаимной блокировки (interlock) высоты подъема и скорости передвижения.\n\n9. Многоуровневая система аварийной сигнализации включает лазерный датчик предотвращения столкновений, экстренное торможение, а также звуковую и световую сигнализацию для обеспечения безопасности персонала и техники.\n\n10. Эргономичная рукоятка управления проста в использовании, а многофункциональный ЖК-дисплей (LCD) отображает рабочее состояние техники.\n\n11. Установлена приборная панель с регулировкой угла наклона и высоты. Идеальная посадка оператора также обеспечивается за счет регулировки сиденья вперед и назад.\n\n12. Используются импортные комплектующие: ведущее колесо, электромагнитный (соленоидный) клапан управления, контроллер, контактор и потенциометр рулевого управления.\n\n13. В зависимости от условий работы можно выбрать медленный, средний или быстрый скоростной режим.\n\n14. Бортовая система диагностики обеспечивает своевременное проведение технического обслуживания и ремонта.",
+      "en": "Characteristics\n\n1. The truck adopts a three-point support structure featuring a low center of gravity, strong steering stability, and a small turning radius.\n\n2. Two sets of independent energy-saving and consumption-reducing energy regeneration systems are adopted.\n\n3. The high-strength mast maintains stability and high load-bearing capacity even at elevated positions.\n\n4. Full AC drive control technology delivers higher power and efficiency.\n\n5. The smart management system and CAN-bus system meet diverse operational requirements, making the truck safe and reliable.\n\n6. Multi-axis control technology improves overall work efficiency.\n\n7. Equipped with self-balancing control technology, the truck offers superior stability.\n\n8. Interlock control is adopted between lifting height and travel speed during driving to ensure the dynamic stability of the truck.\n\n9. The multi-level safety alarm system includes a laser anti-collision sensor, emergency braking, and audible and visual alarms to ensure personnel and vehicle safety.\n\n10. The ergonomic control handle is easy to operate, and the multi-functional LCD instrument panel clearly displays truck status.\n\n11. A tilt-angle and height-adjustable dashboard is adopted, and the operator's ideal sitting posture can be achieved via the fore-and-aft adjustable seat.\n\n12. Imported drive wheel, solenoid control valve, controller, contactor, and steering potentiometer are utilized for maximum reliability.\n\n13. Slow, medium, or fast speed modes can be selected according to different working conditions.\n\n14. The on-board diagnostic system ensures timely maintenance and repair."
     },
-    "variants": [],
+    "variants": [
+      "OPDS15 6.5m",
+      "OPDS15 8m",
+      "OPDS15 9.2m",
+      "OPDS15 10.5m"
+    ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
-        "values": []
+        "values": [
+          "1500",
+          "1500",
+          "1500",
+          "1500"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600",
+          "600",
+          "600"
+        ]
       },
       {
         "key": "liftingHeight",
         "unit": "mm",
-        "values": []
+        "values": [
+          "6500",
+          "8000",
+          "9200",
+          "10500"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "3825",
+          "3825",
+          "3825",
+          "3825"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1630",
+          "1630",
+          "1630",
+          "1630"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "3765",
+          "4518",
+          "5108",
+          "5768"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane",
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "7.5/20",
+          "7.5/20",
+          "7.5/20",
+          "7.5/20"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/560",
+          "80/560",
+          "80/560",
+          "80/560"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "10/10",
+          "10/10",
+          "10/10",
+          "10/10"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "280/300",
+          "280/300",
+          "280/300",
+          "280/300"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "950",
+          "950",
+          "950",
+          "950"
+        ]
       }
     ],
     "updatedAt": "2026-12-12"
