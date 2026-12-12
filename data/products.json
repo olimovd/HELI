@@ -3030,7 +3030,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cdd16-20-a2lih.webp"
+      "assets/uploads/products/heli-cdd16-20-a2lih-mxk06lygsvz.webp",
+      "assets/uploads/products/heli-cdd16-20-a2lih-mxk06m5ddsv.webp",
+      "assets/uploads/products/heli-cdd16-20-a2lih-mxk06mcbg87.webp",
+      "assets/uploads/products/heli-cdd16-20-a2lih-mxk06mj4kz9.webp",
+      "assets/uploads/products/heli-cdd16-20-a2lih-mxk06mpyicp.webp"
     ],
     "shortDesc": {
       "uz": "HELI CDD16–20 A2LiH elektr pallet stacker (piyoda boshqaruv)",
@@ -3112,7 +3116,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": 410,
