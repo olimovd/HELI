@@ -3316,101 +3316,6 @@
     "updatedAt": "2026-12-12"
   },
   {
-    "id": 501,
-    "slug": "heli-csd12n",
-    "categoryId": 5,
-    "name": "HELI CSD12N",
-    "drive": "electric",
-    "stock": "on_order",
-    "qty": null,
-    "price": null,
-    "currency": "USD",
-    "featured": false,
-    "visible": false,
-    "images": [],
-    "shortDesc": {
-      "uz": "1.2t tor yo'lak stacker.",
-      "ru": "Штабелер 1.2т узкопроходный.",
-      "en": "1.2t narrow aisle stacker."
-    },
-    "fullDesc": {
-      "uz": "Энг тор омборларда ҳам ишлайди.",
-      "ru": "Работает в узких проходах.",
-      "en": "Works efficiently in very narrow aisles."
-    },
-    "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
-    ],
-    "specs": [
-      {
-        "key": "capacity",
-        "unit": "kg",
-        "values": [
-          "1000",
-          "1500",
-          "1800"
-        ]
-      },
-      {
-        "key": "loadCenter",
-        "unit": "mm",
-        "values": [
-          "500",
-          "500",
-          "500"
-        ]
-      },
-      {
-        "key": "liftingHeight",
-        "unit": "mm",
-        "values": [
-          "3000",
-          "3000",
-          "3000"
-        ]
-      },
-      {
-        "key": "length",
-        "unit": "mm",
-        "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
-        ]
-      },
-      {
-        "key": "width",
-        "unit": "mm",
-        "values": [
-          "1070",
-          "1070",
-          "1070"
-        ]
-      },
-      {
-        "key": "turnRadius",
-        "unit": "mm",
-        "values": [
-          "1875",
-          "1910",
-          "1930"
-        ]
-      },
-      {
-        "key": "tires",
-        "unit": "",
-        "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
-        ]
-      }
-    ],
-    "updatedAt": "2026-12-06"
-  },
-  {
     "id": 502,
     "slug": "heli-csd15n",
     "categoryId": 5,
@@ -5918,6 +5823,133 @@
         "values": [
           "1150",
           "2400"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": 1214,
+    "slug": "heli-tsd16-a1s",
+    "categoryId": 5,
+    "name": "HELI TSD16-A1S",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-tds16-a1s-mxkavra0m65.webp",
+      "assets/uploads/products/heli-tds16-a1s-mxkavrh1ckt.webp",
+      "assets/uploads/products/heli-tds16-a1s-mxkavrny6ek.webp",
+      "assets/uploads/products/heli-tds16-a1s-mxkavru8q93.webp",
+      "assets/uploads/products/heli-tds16-a1s-mxkavs0ztk2.webp"
+    ],
+    "shortDesc": {
+      "uz": "Tor yo‘lakli uch tomonlama shtabeler (VNA) HELI TSD16-A1S",
+      "ru": "Узкопроходный трехсторонний штабелер HELI TSD16-A1S",
+      "en": "VNA Three-Way Stacker HELI TSD16-A1S"
+    },
+    "fullDesc": {
+      "uz": "XUSUSIYATLARI:\n\nTexnika korpusini burmasdan turib, yuklarni uchta holatda — chap, o‘ng va old tomondan aylantirish, yon tomonga siljitish, ortish, tushirish, taxlash (shtabellash) va omborga joylashtirish ishlarini bajara oladi. Minimal ishchi yo‘lak kengligi atigi 1600 mm ni tashkil etadi, bu esa ombor maydonini tejaydi va saqlash sig‘imini sezilarli darajada oshiradi. Texnika kamera, elektron ko‘rsatkichlar, ish vaqti hisoblagichi (taymer), nosozliklarni ko‘rsatish funksiyasi hamda yuqori sifatli raqamli uzatish tizimiga ega katta ekranli yuqori aniqlikdagi (HD) displey bilan jihozlangan. Qo‘shimcha (opsional) funksiyalar qatoriga magnitli navigatsiya, xochsimon lazer ko‘rsatkich (cross cursor), bir tugma bilan balandlikni sozlash, lazerli to‘siqlarni chetlab o‘tish tizimi va boshqalar kiradi.",
+      "ru": "ХАРАКТЕРИСТИКИ:\n\nБез разворота корпуса машины техника способна выполнять поворот, боковое смещение, погрузку, разгрузку, штабелирование и размещение грузов в трех положениях: слева, справа и спереди. Минимальная ширина рабочего прохода составляет всего 1600 мм, что экономит пространство и значительно увеличивает вместимость склада. Техника оснащена широкоформатным дисплеем высокого разрешения (HD) с камерой, электронной индикацией, счетчиком моточасов, отображением кодов неисправностей и высококачественной цифровой передачей данных. Опциональные функции включают магнитную навигацию, перекрестный лазерный указатель (курсор), настройку высоты нажатием одной кнопки, лазерную систему предотвращения столкновений с препятствиями и др.",
+      "en": "CHARACTERISTICS:\n\nWithout turning the vehicle body, it can perform rotation, side-shifting, loading, unloading, stacking, and storage of goods in three positions: left, right, and front. The minimum working aisle requires only 1600 mm, saving space and greatly increasing warehouse storage capacity. It is equipped with a large-screen, high-definition (HD) display featuring a camera, electronic indicators, operating hour timer, fault diagnostics display, and high-precision digital transmission. Optional functions include magnetic navigation, a cross-line laser cursor, one-button height pre-selection, laser obstacle avoidance, and more."
+    },
+    "variants": [
+      "TSD16-A1S"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "1600"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "6000/7000/8000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "3350"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1550"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "3290/3540/3790"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "2075"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "8/15"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "48/400"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "8/7"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "0.30/0.26"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1200"
         ]
       }
     ],
