@@ -5859,5 +5859,46 @@
       }
     ],
     "updatedAt": "2026-12-12"
+  },
+  {
+    "id": 1215,
+    "slug": "heli-opds15",
+    "categoryId": 5,
+    "name": "HELI OPDS15",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-opds15-mxkbzlho9u9.webp",
+      "assets/uploads/products/heli-opds15-mxkbzunq6ph.webp"
+    ],
+    "shortDesc": {
+      "uz": "Tor yo‘lakli uch tomonlama shtabeler (VNA) HELI OPDS15",
+      "ru": "",
+      "en": ""
+    },
+    "fullDesc": {
+      "uz": "",
+      "ru": "",
+      "en": ""
+    },
+    "variants": [],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": []
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": []
+      }
+    ],
+    "updatedAt": "2026-12-12"
   }
 ]
