@@ -5370,7 +5370,13 @@
     "currency": "USD",
     "featured": false,
     "visible": true,
-    "images": [],
+    "images": [
+      "assets/uploads/products/heli-cbd15-20-alih-mxjxm03sjh3.webp",
+      "assets/uploads/products/heli-cbd15-20-alih-mxjxm09utfy.webp",
+      "assets/uploads/products/heli-cbd15-20-alih-mxjxm0geb48.webp",
+      "assets/uploads/products/heli-cbd15-20-alih-mxjxm0nyivn.webp",
+      "assets/uploads/products/heli-cbd15-20-alih-mxjxm0vchnf.webp"
+    ],
     "shortDesc": {
       "uz": "Elektr pallet tashuvchilar HELI CBD15/20 ALIH",
       "ru": "Электрические тележки HELI CBD15/20 ALIH",
@@ -5491,7 +5497,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": 1210,
