@@ -3328,7 +3328,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-qyd30s-50s.webp"
+      "assets/uploads/products/heli-qyd30s-50s-mxkgu6qwvt0.webp",
+      "assets/uploads/products/heli-qyd30s-50s-mxkgu6zc6ig.webp",
+      "assets/uploads/products/heli-qyd30s-50s-mxkgu77q31q.webp",
+      "assets/uploads/products/heli-qyd30s-50s-mxkgu7ft49e.webp",
+      "assets/uploads/products/heli-qyd30s-50s-mxkgu7ohcf4.webp"
     ],
     "shortDesc": {
       "uz": "Platformali elektr pallet truck HELI CDD16–20 A2FLiH",
@@ -3341,76 +3345,103 @@
       "en": "About the platform electric pallet truck HELI CDD16–20 A2FLiH: Performance — the 24V AC platform combined with proportional control ensures high efficiency, smooth operation and greater productivity. Appearance — the truck features smooth and robust exterior lines, and ergonomic principles in the industrial design provide more comfortable and user-friendly operation for the operator. Reliability — a strong chassis and H-beam steel mast guarantee excellent stability; branded components ensure consistent quality and fully meet CE/UKCA requirements; the side charging port allows convenient charging without disconnecting the entire unit. Technical advantages — a single working shift of 7.6 hours fully meets the requirements of an 8-hour schedule; the battery is equipped with an electric heating function for reliable operation in cold environments; a fast charger is supplied as standard; the battery is designed for easy lifting and replacement, simplifying maintenance."
     },
     "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
+      "QYD30S-L2G2LI",
+      "QYD45S-L2G2LI",
+      "QYD50S-L2G2LI"
     ],
     "specs": [
       {
         "key": "capacity",
         "unit": "kg",
         "values": [
-          "1000",
-          "1500",
-          "1800"
-        ]
-      },
-      {
-        "key": "loadCenter",
-        "unit": "mm",
-        "values": [
-          "500",
-          "500",
-          "500"
-        ]
-      },
-      {
-        "key": "liftingHeight",
-        "unit": "mm",
-        "values": [
           "3000",
-          "3000",
-          "3000"
+          "4500",
+          "5000"
         ]
       },
       {
         "key": "length",
         "unit": "mm",
         "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
+          "1595",
+          "1595",
+          "1595"
         ]
       },
       {
         "key": "width",
         "unit": "mm",
         "values": [
-          "1070",
-          "1070",
-          "1070"
+          "754",
+          "754",
+          "754"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1352",
+          "1352",
+          "1352"
         ]
       },
       {
         "key": "turnRadius",
         "unit": "mm",
         "values": [
-          "1875",
-          "1910",
-          "1930"
+          "1350",
+          "1350",
+          "1350"
         ]
       },
       {
         "key": "tires",
         "unit": "",
         "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
+          "Polyurethane",
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "3",
+          "3",
+          "3"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "48/125",
+          "48/125",
+          "48/125"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "7/8",
+          "6/8",
+          "6/8"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "5/10",
+          "4/10",
+          "4/10"
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": 702,
