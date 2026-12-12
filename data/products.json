@@ -5511,7 +5511,13 @@
     "currency": "USD",
     "featured": false,
     "visible": true,
-    "images": [],
+    "images": [
+      "assets/uploads/products/heli-cbd20-30-j1r-mxjzs0mf9hs.webp",
+      "assets/uploads/products/heli-cbd20-30-j1r-mxjzs0xdps2.webp",
+      "assets/uploads/products/heli-cbd20-30-j1r-mxjzs19blm2.webp",
+      "assets/uploads/products/heli-cbd20-30-j1r-mxjzs1hq6xe.webp",
+      "assets/uploads/products/heli-cbd20-30-j1r-mxjzs1q26bo.webp"
+    ],
     "shortDesc": {
       "uz": "Elektr pallet tashuvchilar HELI CBD20/30-J1R",
       "ru": "Электрические тележки HELI CBD20/30-J1R",
@@ -5624,7 +5630,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": 1211,
