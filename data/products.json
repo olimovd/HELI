@@ -3506,101 +3506,6 @@
     "updatedAt": "2026-12-06"
   },
   {
-    "id": 601,
-    "slug": "heli-oph20",
-    "categoryId": 6,
-    "name": "HELI OPH20",
-    "drive": "electric",
-    "stock": "on_order",
-    "qty": null,
-    "price": null,
-    "currency": "USD",
-    "featured": false,
-    "visible": false,
-    "images": [],
-    "shortDesc": {
-      "uz": "Yuqori darajali buyurtma yig'uvchi.",
-      "ru": "Высотный комиссионер.",
-      "en": "High-level order picker."
-    },
-    "fullDesc": {
-      "uz": "Юқори рафларда ишлаш учун идеал.",
-      "ru": "Идеален для работы на большом уровне.",
-      "en": "Ideal for picking at high rack levels."
-    },
-    "variants": [
-      "CPCD10",
-      "CPCD15",
-      "CPCD18"
-    ],
-    "specs": [
-      {
-        "key": "capacity",
-        "unit": "kg",
-        "values": [
-          "1000",
-          "1500",
-          "1800"
-        ]
-      },
-      {
-        "key": "loadCenter",
-        "unit": "mm",
-        "values": [
-          "500",
-          "500",
-          "500"
-        ]
-      },
-      {
-        "key": "liftingHeight",
-        "unit": "mm",
-        "values": [
-          "3000",
-          "3000",
-          "3000"
-        ]
-      },
-      {
-        "key": "length",
-        "unit": "mm",
-        "values": [
-          "3197/2277",
-          "3201/2281",
-          "3219/2299"
-        ]
-      },
-      {
-        "key": "width",
-        "unit": "mm",
-        "values": [
-          "1070",
-          "1070",
-          "1070"
-        ]
-      },
-      {
-        "key": "turnRadius",
-        "unit": "mm",
-        "values": [
-          "1875",
-          "1910",
-          "1930"
-        ]
-      },
-      {
-        "key": "tires",
-        "unit": "",
-        "values": [
-          "Pneumatic",
-          "Pneumatic",
-          "Pneumatic"
-        ]
-      }
-    ],
-    "updatedAt": "2026-12-06"
-  },
-  {
     "id": 701,
     "slug": "heli-qyd30s-50s",
     "categoryId": 7,
@@ -5872,6 +5777,147 @@
         "unit": "%",
         "values": [
           "5"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": 1213,
+    "slug": "heli-opd20-25l-a2lih",
+    "categoryId": 6,
+    "name": "HELI OPD20/25L A2LIH",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-opd20-25l-a2lih-mxk49qrx7hr.webp",
+      "assets/uploads/products/heli-opd20-25l-a2lih-mxk49qzw0c5.webp",
+      "assets/uploads/products/heli-opd20-25l-a2lih-mxk49r7kcrx.webp",
+      "assets/uploads/products/heli-opd20-25l-a2lih-mxk49rf49w2.webp",
+      "assets/uploads/products/heli-opd20-25l-a2lih-mxk49rmp3am.webp"
+    ],
+    "shortDesc": {
+      "uz": "Buyurtma yig'uvchi HELI OPD20-25L A2LIH",
+      "ru": "Комплектовщик заказов HELI OPD20-25L A2LIH",
+      "en": "Order pickers HELI OPD20-25L A2LIH"
+    },
+    "fullDesc": {
+      "uz": "HELI OPDL20/25L A2LIH\nH seriyali 2–2,5 tonnalik gorizontal buyurtma yig'uvchi (order picker)\n\nTashqi ko'rinishi: Texnikaning tashqi dizayni zamonaviy sanoat dizayni konsepsiyalarini o'zida mujassam etgan bo'lib, ravon chiziqlarga ega va operator ishlashi uchun yanada qulay boshqaruv interfeysini ta'minlaydi.\n\nUnumdorlik: 24V o'zgaruvchan tok (AC) platformasi bilan jihozlangan bo'lib, yuqori unumdorlik va boy komplektatsiyaga ega — bu buyurtmalarni yig'ish jarayoni samaradorligini sezilarli darajada oshiradi.\n\nIshonchlilik: Mustahkam va uzoq muddat xizmat qiladi, Yevropa (CE) standartlari talablariga to'liq javob beradi.\n\nUchta asosiy elektr tizimi\n1. Kontroller: Yevropa Ittifoqining (EU) eng so'nggi standartlariga javob beruvchi ikki protsessorli (dual-CPU) ZAPI kontrolleri bilan jihozlangan bo'lib, boshqaruv aniqligini yanada oshiradi.\n2. Dvigatel: Yuqori unumdorlikka ega 24V uch fazali o'zgaruvchan tok (AC) dvigateli (tortish va manyovr qilish uchun) kuchli harakatlantiruvchi quvvatni ta'minlaydi.\n3. Batareya: Katta sig'imli litiy batareyalardan foydalanish bir martalik quvvatlash bilan uzoq vaqt davomida uzluksiz ishlash talabini qondiradi. O'rnatilgan elektr isitish tizimi hisobiga sovuq omborxona (cold storage) rejimida ishlash imkoniyati mavjud.",
+      "ru": "HELI OPDL20/25L A2LIH\nГоризонтальный комплектовщик заказов серии H грузоподъемностью 2–2,5 т\n\nВнешний вид: Экстерьер машины сочетает в себе концепции промышленного дизайна с плавными линиями, обеспечивая более комфортный человеко-машинный интерфейс для работы оператора.\n\nПроизводительность: Оснащен платформой переменного тока (AC) 24 В, обладает превосходной производительностью и богатой комплектацией, что значительно повышает эффективность операций по подбору заказов.\n\nНадежность: Прочная и долговечная конструкция, полностью соответствующая требованиям европейских стандартов CE.\n\nТри ключевые электрические системы\n1. Контроллер: Оснащен двухпроцессорным (dual-CPU) контроллером ZAPI, соответствующим новейшим стандартам ЕС, что обеспечивает еще более высокую точность управления.\n2. Двигатель: Высокопроизводительный трехфазный электродвигатель переменного тока (AC) 24 В (для тяги и маневрирования) с мощным тяговым усилием.\n3. Аккумулятор: Использование литиевых батарей большой емкости позволяет обеспечивать длительную автономную работу на одном заряде. Встроенный электрический подогрев дает возможность эксплуатации техники в режиме холодильного склада.",
+      "en": "HELI OPDL20/25L A2LIH\nH Series 2–2.5t Horizontal Order Picker\n\nAppearance: The exterior design of the entire vehicle integrates modern industrial design concepts, featuring smooth lines and providing a more comfortable human-machine interface for operation.\n\nPerformance: Equipped with a 24V AC platform, it boasts superior performance and rich configuration, significantly enhancing the efficiency of order-picking operations.\n\nReliability: Robust and durable, fully meeting CE requirements.\n\nThree Core Electric Systems\n1. Controller: Equipped with a ZAPI dual-CPU controller that complies with the latest EU standards, delivering even higher control accuracy.\n2. Motor: High-performance 24V three-phase AC motor (for traction and shunting) providing powerful driving force.\n3. Battery: Utilizing large-capacity lithium batteries, it meets the demand for long-lasting power supply on a single charge. Equipped with built-in electric heating, it offers the option of operating in cold storage mode."
+    },
+    "variants": [
+      "OPD20L-A2LIH",
+      "OPD25L-A2LIH"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "2000",
+          "2500"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "1200"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "125",
+          "125"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2450",
+          "3700"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "810",
+          "810"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1435",
+          "1435"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "2230",
+          "2970"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "3/3",
+          "3/3"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "24/404",
+          "24/404"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "9.5/12.5",
+          "9.5/12.5"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "5/15",
+          "5/15"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1150",
+          "2400"
         ]
       }
     ],
