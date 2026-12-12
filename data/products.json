@@ -2929,7 +2929,11 @@
     "featured": false,
     "visible": true,
     "images": [
-      "assets/img/products/heli-cdd16-d930-950-350.webp"
+      "assets/uploads/products/heli-cdd16-d930-950-350-mxjx5acryrd.webp",
+      "assets/uploads/products/heli-cdd16-d930-950-350-mxjx5alywnk.webp",
+      "assets/uploads/products/heli-cdd16-d930-950-350-mxjx5aswkqy.webp",
+      "assets/uploads/products/heli-cdd16-d930-950-350-mxjx5azwgbw.webp",
+      "assets/uploads/products/heli-cdd16-d930-950-350-mxjx5b5xae5.webp"
     ],
     "shortDesc": {
       "uz": "1.6 tonnalik elektr pallet stacker HELI",
@@ -3011,7 +3015,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": 409,
