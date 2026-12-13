@@ -6174,5 +6174,144 @@
       }
     ],
     "updatedAt": "2026-12-12"
+  },
+  {
+    "id": 1216,
+    "slug": "heli-qyd80-150-a2lig2",
+    "categoryId": 1,
+    "name": "HELI QYD80-150 A2LIG2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-qyd80-150-a2lig2-mxlg9o1p9q0.webp",
+      "assets/uploads/products/heli-qyd80-150-a2lig2-mxlg9oa7yvv.webp",
+      "assets/uploads/products/heli-qyd80-150-a2lig2-mxlg9oielyh.webp",
+      "assets/uploads/products/heli-qyd80-150-a2lig2-mxlg9oq9dfg.webp",
+      "assets/uploads/products/heli-qyd80-150-a2lig2-mxlg9oxs2l5.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali litiy batareyali shatakchi (tractor) 8–15 t",
+      "ru": "Тягач с литиевой батареей серии G2, 8–15 т",
+      "en": "G2 Series Lithium Battery Tow Tractor 8–15 t"
+    },
+    "fullDesc": {
+      "uz": "Texnika xususiyatlari\n\n• Import qilingan o‘zgaruvchan tok (AC) boshqaruv tizimi, CAN-bus boshqaruv texnologiyasi, ko‘p darajali himoya — xavfsiz va ishonchli.\n\n• Sekinlashish va tormozlanish vaqtida energiyani qayta tiklash (rekuperatsiya) texnologiyasi texnikaning bir quvvatlashdagi yurish masofasini oshiradi.\n\n• Elektr zanjirini tezkor uzishni ta'minlaydigan favqulodda quvvatni o‘chirish tugmasi bilan jihozlangan.\n\n• Boshqaruv tizimi haddan tashqari kuchlanish, past kuchlanish, ortiqcha tok va qisqa tutashuvdan o‘z-o‘zini himoya qilish funksiyalariga ega.\n\n• Ish parametrlarini sozlash, ishga tushirish va ish vaqtini qayd etish imkoniyati; operator bilan interaktiv muloqot qiluvchi kombinatsiyalangan asboblar paneli batareya quvvati monitoringi, harakat tezligi va nosozlik kodlarini ko‘rsatish funksiyalarini o‘z ichiga oladi.\n\n• Ixcham texnika tuzilishi, sodda va zamonaviy dizayn, ko‘rkam hamda salobatli tashqi ko‘rinish.\n\n• Rul boshqaruvi tizimida ko‘ndalang gidrosilindr va gidravlik kuchaytirgich texnologiyasi qo‘llanilgan bo‘lib, turli foydalanuvchilar va ish sharoitlari talablariga javob beradi. Kichik burilish radiusi va to‘g‘ri burchak ostida a'lo darajada o‘tish qobiliyatiga ega.\n\n• Maxsus yetakchi ko‘prik: katta uzatish nisbati, yuqori quvvat va tejamkorlikni ta'minlaydi, shuningdek, katta klirens (yerdan balandlik) hisobiga texnikaning notekis joylardan o‘tish qobiliyatini kafolatlaydi.\n\n• Yetakchi ko‘prik konstruksiyasi qismlarga ajratish va sozlash uchun qulay bo‘lib, texnik xizmat ko‘rsatishni osonlashtiradi.\n\n• G‘ildirak yonidagi gidravlik tormozlash, mexanik to‘xtash (qo‘l) tormozi va o‘zgaruvchan tok (AC) elektromexanik tormozlash — uchta mustaqil tormoz tizimi butun texnikaning xavfsiz va ishonchli ishlashini ta'minlaydi.",
+      "ru": "Характеристики техники\n\n• Импортная система управления переменного тока (AC), технология управления CAN-bus, многоуровневая защита — безопасность и надежность.\n\n• Технология рекуперации энергии при замедлении и торможении увеличивает запас хода техники.\n\n• Оснащен аварийным выключателем питания для быстрого размыкания электрической цепи.\n\n• Система управления имеет встроенную самозащиту от перенапряжения, пониженного напряжения, перегрузки по току и короткого замыкания.\n\n• Возможность настройки рабочих параметров и учет времени наработки; интерактивная комбинированная приборная панель поддерживает функции мониторинга заряда батареи, отображения скорости движения, кодов неисправностей и др.\n\n• Компактная компоновка техники, лаконичный стиль дизайна, эстетичный и солидный внешний вид.\n\n• В системе рулевого управления применяется поперечный гидроцилиндр и технология гидравлического усилителя руля, что отвечает потребностям различных пользователей и условий эксплуатации. Малый радиус разворота и отличная проходимость в поворотах под прямым углом.\n\n• Специальный ведущий мост: большое передаточное число, высокая мощность и экономичность, а также увеличенный дорожный просвет (клиренс), обеспечивающий хорошую проходимость техники.\n\n• Конструкция ведущего моста удобна для разборки и регулировки, что обеспечивает высокую ремонтопригодность.\n\n• Колесная гидравлическая тормозная система, стояночный механический тормоз и электромеханическое торможение переменного тока (AC) — три независимые тормозные системы гарантируют безопасную и надежную работу всей машины.",
+      "en": "Vehicle Characteristics\n\n• Imported AC control system and CAN-bus control technology with multiple protections for safe and reliable operation.\n\n• Deceleration and braking energy recovery technology increases vehicle mileage on a single charge.\n\n• Equipped with an emergency power-off switch to realize rapid cut-off of the electrical circuit.\n\n• The control system features self-protection against overvoltage, undervoltage, overcurrent, and short circuits.\n\n• Supports adjustment of operating parameters and startup working time logging; the human-machine interactive combination instrument panel includes battery power monitoring, travel speed display, fault code display, and more.\n\n• Compact vehicle layout with a clean, modern design that is both attractive and robust.\n\n• The steering system adopts a transverse hydraulic cylinder and hydraulic power steering technology to meet the needs of diverse users and applications, offering a small turning radius and excellent right-angle maneuverability.\n\n• Specialized drive axle: features a large transmission ratio, strong power, and high economy, along with high ground clearance to ensure strong passability.\n\n• The drive axle structure allows convenient disassembly and adjustment, ensuring high maintainability.\n\n• Three independent braking systems—wheel-side hydraulic braking, mechanical parking braking, and AC electromechanical braking—ensure the safe and reliable operation of the entire vehicle."
+    },
+    "variants": [
+      "QYD80-A2LIG2",
+      "QYD100-A2LIG2",
+      "QYD120-A2LIG2",
+      "QYD150-A2LIG2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "8000",
+          "10000",
+          "12000",
+          "15000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2125/2300",
+          "2125/2300",
+          "2125/2300",
+          "2125/2300"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1070",
+          "1070",
+          "1070",
+          "1070"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1330/2045",
+          "1330/2045",
+          "1330/2045",
+          "1330/2045"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1900",
+          "1900",
+          "1900",
+          "1900"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "8.2",
+          "8.2",
+          "8.2",
+          "12"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/202",
+          "80/202",
+          "80/202",
+          "80/271"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "12/16",
+          "11/16",
+          "10/16",
+          "10/16"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "6/20",
+          "5/20",
+          "4/20",
+          "4/20"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
