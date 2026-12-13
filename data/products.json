@@ -6890,5 +6890,118 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1223,
+    "slug": "heli-cpd250ec7-8-a18jlig2",
+    "categoryId": 9,
+    "name": "HELI CPD250EC7/8-A18JLIG2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cpd250ec7-8-a18jlig2-mxlj9813wf7.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali 25 tonnalik bo‘sh konteyner yuklagich (Empty Container Handler)",
+      "ru": "Погрузчик порожних контейнеров серии G2, 25 т",
+      "en": "G2 Series 25t Empty Container Handler"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Batareyaning uzoq muddatli avtonom ishlashi: Ikkita pistolet (dual-gun) orqali tezkor quvvatlash hamda tormozlanish va yukni tushirish vaqtida energiyani qayta tiklash (rekuperatsiya) tizimi qo‘llanilgan; standart batareya normal ish sharoitida 8 soatdan ortiq uzluksiz ishlashni ta'minlaydi;\n\n• Sinovdan o‘tgan yetuk platforma: Mahsulotning uzoq muddat xizmat qilishini va yuqori ishonchliligini ta'minlaydi;\n\n• Intellektual xavfsizlik: Ko‘p darajali xavfsizlik himoya tizimlari bilan ta'minlangan;\n\n• Qulay va ekologik toza: Mijozlarga yengil va qulay boshqaruv tajribasini taqdim etadi;\n\n• Iqtisodiy tejamkorlik: 8 soatlik ish kuniga asoslangan holda, elektr texnikaning yillik umumiy ekspluatatsiya xarajatlari ichki yonuv dvigatelli (dizel) texnikalarnikiga nisbatan atigi 16,5% ni tashkil etadi, bu esa 5 yil ichida 1,24 million yuan miqdorida mablag‘ni tejash imkonini beradi.",
+      "ru": "Особенности\n\n• Продолжительная автономная работа батареи: Применяется зарядка двумя зарядными пистолетами (dual-gun), а также система рекуперации энергии при торможении и опускании груза; стандартная батарея обеспечивает более 8 часов работы в обычных условиях эксплуатации;\n\n• Проверенная зрелая платформа: Гарантирует долговечность и надежность техники;\n\n• Интеллектуальная безопасность: Обеспечена многоуровневая система защиты безопасности;\n\n• Комфорт и экологичность: Обеспечивает операторам легкое и комфортное управление;\n\n• Экономическая выгода: Исходя из 8-часового рабочего дня, годовые совокупные эксплуатационные расходы электрической техники составляют всего 16,5% от затрат на технику с двигателем внутреннего сгорания (ДВС), что позволяет сэкономить 1,24 млн юаней за 5 лет.",
+      "en": "Features\n\n• Long battery endurance: Adopts dual-gun fast charging as well as braking and lowering energy recovery; the standard battery supports over 8 hours of operation under normal working conditions;\n\n• Mature platform: Ensures product durability and reliability;\n\n• Intelligent safety: Provides multiple layers of safety protection;\n\n• Comfortable and environmentally friendly: Delivers an effortless and comfortable driving experience for operators;\n\n• Economic savings: Based on an 8-hour workday, the annual comprehensive operating cost of the electric model is only 16.5% of that of internal combustion models, saving 1.24 million RMB in operating costs over 5 years."
+    },
+    "variants": [
+      "CPD250EC7-A18JLIG2",
+      "CPD250EC8-A18JLIG2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "9000",
+          "9000"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "7 layers with 40HC",
+          "8 layers with 40GC"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "6828",
+          "6828"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "2800/4150",
+          "2800/4150"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "10370",
+          "10370"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "6500",
+          "6500"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic",
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "30/31",
+          "30/31"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "550/600",
+          "550/600"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "25/30",
+          "25/30"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
