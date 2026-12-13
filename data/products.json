@@ -6530,5 +6530,210 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1221,
+    "slug": "heli-cpd200-350-a19llig2-12",
+    "categoryId": 9,
+    "name": "HELI CPD200-350 A19LLIG2-12",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cpd200-350-a19llig2-12-mxlijbbcyr8.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali 20–35 tonnalik elektr avtoyuklagich",
+      "ru": "Электрический вилочный погрузчик серии G2, 20–35 т",
+      "en": "G2 Series 20–35t Electric Forklift Truck"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Yanada yuqori ishonchlilik;\n\n• Kuchli unumdorlik: Doimiy magnitli sinxron dvigatel (PMSM) qo‘llanilgan bo‘lib, dvigatel va elektron boshqaruv tizimi suyuqlik (suv) bilan sovutiladi; og‘ir yuk ko‘taruvchi avtoyuklagich yuqori tezlikdagi yetakchi ko‘prik va samarali gidravlik tizim bilan jihozlangan;\n\n• Uzoq muddatli avtonom ishlash: Qo‘shimcha (opsional) ravishda 315 kVt·soatgacha sig‘imli litiy batareyasini tanlash mumkin, u ikkita quvvatlash pistoleti (dual-gun) orqali 1–1,5 soatda to‘liq quvvatlanadi va normal ish sharoitida taxminan 10 soat davomida uzluksiz ishlay oladi;\n\n• Intellektual xavfsizlik: Ko‘p darajali xavfsizlik himoya tizimlari bilan ta'minlangan.",
+      "ru": "Особенности\n\n• Повышенная надежность;\n\n• Высокая производительность: Применен синхронный двигатель на постоянных магнитах (PMSM), двигатель и электронный блок управления оснащены жидкостным (водяным) охлаждением, а сам погрузчик большой грузоподъемности оборудован скоростным ведущим мостом и высокоэффективной гидравлической системой;\n\n• Продолжительная автономная работа: Опционально доступна литиевая батарея емкостью до 315 кВт·ч, которая заряжается двумя зарядными пистолетами (dual-gun) за 1–1,5 часа и обеспечивает около 10 часов работы в стандартных условиях эксплуатации;\n\n• Интеллектуальная безопасность: Обеспечена многоуровневая система защиты безопасности.",
+      "en": "Features\n\n• Enhanced reliability;\n\n• Strong performance: Adopts a permanent magnet synchronous motor (PMSM), with both the motor and electronic control system cooled by water cooling; the heavy-duty forklift is equipped with a high-speed drive axle and a high-efficiency hydraulic system;\n\n• Worry-free battery life: An optional lithium battery of up to 315 kWh can be selected, supporting dual-gun fast charging in 1–1.5 hours and providing approximately 10 hours of operation under normal working conditions;\n\n• Intelligent safety: Provides multiple layers of safety protection."
+    },
+    "variants": [
+      "CPD200-A19LLIG2-12",
+      "CPD250-A19LLIG2-12",
+      "CPD280-A19LLIG2-12",
+      "CPD300-A19LLIG2-12",
+      "CPD320-A19LLIG2-12",
+      "CPD350-A19LLIG2-12"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "20000",
+          "25000",
+          "28000",
+          "30000",
+          "32000",
+          "35000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "1200",
+          "1200",
+          "1200",
+          "1200",
+          "1200",
+          "1200"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "3000",
+          "3000",
+          "3000",
+          "3000",
+          "3000",
+          "3000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "6342.5",
+          "6342.5",
+          "6802",
+          "6802",
+          "6802",
+          "6802"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "3080",
+          "3080",
+          "3480",
+          "3480",
+          "3480",
+          "3480"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "3995",
+          "3995",
+          "4120",
+          "4120",
+          "4120",
+          "4120"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "5920",
+          "5920",
+          "6400",
+          "6400",
+          "6400",
+          "6400"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "171/90x2",
+          "171/90x2",
+          "171/90x2",
+          "171/90x2",
+          "171/90x2",
+          "171/90x2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "608/345 (608/518 option)",
+          "608/345 (608/518 option)",
+          "608/345 (608/518 option)",
+          "608/345 (608/518 option)",
+          "608/345 (608/518 option)",
+          "608/345 (608/518 option)"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "24/26",
+          "24/26",
+          "24/25",
+          "24/25",
+          "24/25",
+          "24/25"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "380/400",
+          "380/400",
+          "330/350",
+          "330/350",
+          "330/350",
+          "290/300"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "20/25",
+          "20/25",
+          "15/25",
+          "15/25",
+          "15/25",
+          "15/25"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "2440",
+          "2440",
+          "2440",
+          "2440",
+          "2440",
+          "2440"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
