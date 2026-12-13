@@ -6340,5 +6340,195 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1220,
+    "slug": "heli-cpd120-180-a20rlig-09-06",
+    "categoryId": 9,
+    "name": "HELI CPD120-180 A20RLIG-09(06)",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cpd120-180-a20rlig-09-06-mxli5nf0nao.webp"
+    ],
+    "shortDesc": {
+      "uz": "G seriyali 12–18 tonnalik elektr avtoyuklagich",
+      "ru": "Электрический вилочный погрузчик серии G, 12–18 т",
+      "en": "G Series 12–18t Electric Forklift Truck"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Gidravlik tizim 60 kVt quvvatli dvigatelning to‘g‘ridan-to‘g‘ri uzatmasidan foydalanadi, bu esa keng diapazondagi ko‘tarish tezligini ta'minlaydi;\n\n• Quvvat tizimi eng yuqori tortish unumdorligiga erishish uchun 120 kVt quvvatli bitta dvigatelli uzatma sxemasidan foydalanadi;\n\n• Standart Rexroth yuqori kuchlanishli elektron boshqaruv tizimi bilan jihozlangan;\n\n• Integratsiyalashgan elektron sovutish tizimi yanada samarali sovutishni ta'minlaydi;\n\n• Litiy-temir-fosfat (LFP) batareyasi bilan jihozlangan: 5 yil yoki 10 000 moto-soat davomida litiy batareya blokining sig‘imni saqlab qolish darajasi kamida 75% ni tashkil etadi.",
+      "ru": "Особенности\n\n• В гидравлической системе применяется прямой привод от двигателя мощностью 60 кВт, что обеспечивает широкий диапазон скоростей подъема;\n\n• Силовая установка использует схему привода с одним электродвигателем мощностью 120 кВт для достижения наилучших тягово-динамических показателей;\n\n• Оснащен стандартной высоковольтной электронной системой управления Rexroth;\n\n• Интегрированная электронная система охлаждения обеспечивает более эффективный отвод тепла;\n\n• Оснащен литий-железо-фосфатной (LFP) аккумуляторной батареей: в течение 5 лет или 10 000 моточасов коэффициент сохранения емкости аккумуляторного блока составляет не менее 75%.",
+      "en": "Features\n\n• The hydraulic system adopts a 60 kW motor direct drive, delivering a wide range of lifting speeds;\n\n• The powertrain system utilizes a 120 kW single-motor drive configuration to achieve optimal power performance;\n\n• Equipped with a standard Rexroth high-voltage electronic control system;\n\n• Integrated electronic cooling system provides superior cooling efficiency;\n\n• Equipped with a lithium iron phosphate (LFP) battery pack: over 5 years or 10,000 operating hours, the battery capacity retention rate is no less than 75%."
+    },
+    "variants": [
+      "CPD120-A20RLIG-09",
+      "CPD135-A20RLIG-06",
+      "CPD150-A20RLIG-06",
+      "CPD160-A20RLIG-06",
+      "CPD180-A20RLIG-06"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "12000",
+          "13500",
+          "15000",
+          "16000",
+          "18000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "900",
+          "900",
+          "900",
+          "900",
+          "900"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "3000",
+          "3000",
+          "3000",
+          "3000",
+          "3000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "4895",
+          "4895",
+          "4895",
+          "4895",
+          "4895"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "2560",
+          "2560",
+          "2560",
+          "2560",
+          "2560"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "3400",
+          "3400",
+          "3400",
+          "3400",
+          "3400"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "4500",
+          "4500",
+          "4500",
+          "4500",
+          "4500"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic",
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "120/60",
+          "120/60",
+          "120/60",
+          "120/60",
+          "120/60"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "618.24/228 (579.6/302 option)",
+          "618.24/228 (579.6/302 option)",
+          "618.24/228 (579.6/302 option)",
+          "618.24/228 (579.6/302 option)",
+          "618.24/228 (579.6/302 option)"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "22/23",
+          "22/23",
+          "22/23",
+          "22/23",
+          "22/23"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "425/450",
+          "425/450",
+          "425/450",
+          "425/450",
+          "425/450"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "18",
+          "18",
+          "18",
+          "18",
+          "18"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1820",
+          "1820",
+          "1820",
+          "1820",
+          "1820"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
