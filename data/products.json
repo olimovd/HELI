@@ -6590,5 +6590,135 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1219,
+    "slug": "heli-cpd120-gb7li-06",
+    "categoryId": 9,
+    "name": "HELI CPD120-GB7LI-06",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-cpd120-gb7li-06-mxlhu15glc1.webp"
+    ],
+    "shortDesc": {
+      "uz": "G seriyali 12 tonnalik elektr avtoyuklagich",
+      "ru": "Электрический вилочный погрузчик серии G, 12 т",
+      "en": "G Series 12t Electric Forklift Truck"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Yanada yuqori ishonchlilik;\n\n• Kuchli unumdorlik: Doimiy magnitli sinxron dvigatel (PMSM), yuqori samarali gidravlik tizim va yuqori tezlikdagi yetakchi ko‘prik qo‘llanilgan;\n\n• Intellektual xavfsizlik: Ko‘p darajali xavfsizlik himoya tizimlari bilan ta'minlangan;\n\n• Texnik xizmat ko‘rsatish qulayligi: Umumiy ekspluatatsiya xarajatlari ichki yonuv dvigatelli (dizel/benzinli) avtoyuklagichlarnikiga nisbatan atigi 23% ni tashkil etadi.",
+      "ru": "Особенности\n\n• Повышенная надежность;\n\n• Высокая производительность: Применены синхронный двигатель на постоянных магнитах (PMSM), высокоэффективная гидравлическая система и скоростной ведущий мост;\n\n• Интеллектуальная безопасность: Обеспечена многоуровневая система защиты безопасности;\n\n• Удобство технического обслуживания: Совокупные эксплуатационные расходы составляют всего 23% от затрат на погрузчики с двигателем внутреннего сгорания (ДВС).",
+      "en": "Features\n\n• Enhanced reliability;\n\n• Strong performance: Adopts a permanent magnet synchronous motor (PMSM), a high-performance hydraulic system, and a high-speed drive axle;\n\n• Intelligent safety: Provides multiple layers of safety protection;\n\n• Convenient maintenance: Comprehensive operating and usage costs are only 23% of those of internal combustion (IC) forklifts."
+    },
+    "variants": [
+      "CPD120-GB7LI-06"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "12000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "3000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "4450"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "2350"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "3165"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "4300"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "90/90"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "609/173"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "24/25"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "390/420"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "20"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1370"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
