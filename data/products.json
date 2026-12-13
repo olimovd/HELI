@@ -7003,5 +7003,126 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1224,
+    "slug": "heli-rshd4527-4531-a19llig2",
+    "categoryId": 12,
+    "name": "HELI RSHD4527/4531-A19LLIG2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-rshd4527-4531-a19llig2-mxlo5lekas4.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali 45 tonnalik elektr richstaker (Reach Stacker)",
+      "ru": "Электрический ричстакер серии G2, 45 т",
+      "en": "G2 Series 45t Electric Reach Stacker"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Batareyaning uzoq muddatli avtonom ishlashi: Ikkita pistolet (dual-gun) orqali tezkor quvvatlash hamda tormozlanish va yukni tushirish vaqtida energiyani qayta tiklash (rekuperatsiya) tizimi qo‘llanilgan; standart batareya normal ish sharoitida 8 soatdan ortiq uzluksiz ishlashni ta'minlaydi;\n\n• Sinovdan o‘tgan yetuk platforma: Mahsulotning uzoq muddat xizmat qilishini va yuqori ishonchliligini ta'minlaydi;\n\n• Intellektual xavfsizlik: Ko‘p darajali xavfsizlik himoya tizimlari bilan ta'minlangan;\n\n• Qulay va ekologik toza: Mijozlarga yengil va qulay boshqaruv tajribasini taqdim etadi;\n\n• Iqtisodiy tejamkorlik: 8 soatlik ish kuniga asoslangan holda, elektr texnikaning yillik umumiy ekspluatatsiya xarajatlari ichki yonuv dvigatelli (dizel) texnikalarnikiga nisbatan atigi 17,5% ni tashkil etadi, bu esa 5 yil ichida 2,23 million yuan miqdorida mablag‘ni tejash imkonini beradi.",
+      "ru": "Особенности\n\n• Продолжительная автономная работа батареи: Применяется зарядка двумя зарядными пистолетами (dual-gun), а также система рекуперации энергии при торможении и опускании груза; стандартная батарея обеспечивает более 8 часов работы в обычных условиях эксплуатации;\n\n• Проверенная зрелая платформа: Гарантирует долговечность и надежность техники;\n\n• Интеллектуальная безопасность: Обеспечена многоуровневая система защиты безопасности;\n\n• Комфорт и экологичность: Обеспечивает операторам легкое и комфортное управление;\n\n• Экономическая выгода: Исходя из 8-часового рабочего дня, годовые совокупные эксплуатационные расходы электрической техники составляют всего 17,5% от затрат на технику с двигателем внутреннего сгорания (ДВС), что позволяет сэкономить 2,23 млн юаней за 5 лет.",
+      "en": "Features\n\n• Long battery endurance: Adopts dual-gun fast charging as well as braking and lowering energy recovery; the standard battery supports over 8 hours of operation under normal working conditions;\n\n• Mature platform: Ensures product durability and reliability;\n\n• Intelligent safety: Provides multiple layers of safety protection;\n\n• Comfortable and environmentally friendly: Delivers an effortless and comfortable driving experience for operators;\n\n• Economic savings: Based on an 8-hour workday, the annual comprehensive operating cost of the electric model is only 17.5% of that of internal combustion models, saving 2.23 million RMB in operating costs over 5 years."
+    },
+    "variants": [
+      "RSHD4527-A19LLIG2",
+      "RSHD4531-A19LLIG2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "45000/27000/13000",
+          "45000/31000/15000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "1965/3850/6400",
+          "1965/3850/6400"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "15100",
+          "15100"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "11300",
+          "11300"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "4148",
+          "4148"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "4754",
+          "4754"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "7990",
+          "7990"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic",
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "21/19",
+          "21/19"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "420/280",
+          "420/280"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "15",
+          "15"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
