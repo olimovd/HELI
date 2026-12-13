@@ -6313,5 +6313,133 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1217,
+    "slug": "heli-bd150-300-a2lig2",
+    "categoryId": 7,
+    "name": "HELI BD150-300 A2LIG2",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-bd150-300-a2lig2-mxlgmpa89bb.webp",
+      "assets/uploads/products/heli-bd150-300-a2lig2-mxlgmpi7le1.webp",
+      "assets/uploads/products/heli-bd150-300-a2lig2-mxlgmpr13kk.webp",
+      "assets/uploads/products/heli-bd150-300-a2lig2-mxlgmpznc8p.webp",
+      "assets/uploads/products/heli-bd150-300-a2lig2-mxlgmq8drgd.webp"
+    ],
+    "shortDesc": {
+      "uz": "G2 seriyali litiy batareyali platformali yuk tashuvchi 15–30 t",
+      "ru": "Платформенная тележка с литиевой батареей серии G2, 15–30 т",
+      "en": "G2 Series Lithium Battery Platform Truck 15–30 t"
+    },
+    "fullDesc": {
+      "uz": "Qisqacha tanishtiruv\n\nYangi ishlab chiqilgan ekologik toza shatakchi-yuk tashuvchi texnika sifatida HELI G2 seriyali 15–30 tonnalik litiy batareyali platformali yuk mashinasi operator qulayligi, boshqarish osonligi va texnik xizmat ko‘rsatish qulayligini ta'minlaydigan o‘ziga xos shakl, ergonomika va estetik falsafa uyg‘unligiga ega.\n\nUshbu texnika litiy batareyasi bilan ishlaydi hamda pog‘onasiz (ravon) tezlanish, yuqori samaradorlik, ishonchli sifat, qulay boshqaruv va kuchli tortish quvvatini ta'minlaydigan o‘zgaruvchan tok (AC) boshqaruv tizimi bilan jihozlangan.",
+      "ru": "Краткое описание\n\nЯвляясь новой экологически чистой тягово-транспортной машиной, платформенная тележка HELI серии G2 с литиевой батареей грузоподъемностью 15–30 тонн сочетает в себе уникальный профиль, эргономику и эстетику, обеспечивая комфорт оператора, простоту в эксплуатации и удобство технического обслуживания.\n\nМашина оснащена литиевой батареей и системой управления переменного тока (AC), что гарантирует бесступенчатое плавное ускорение, высокую эффективность, надежное качество, комфортное управление и высокую мощность.",
+      "en": "Brief Introduction\n\nAs a newly designed, environmentally friendly tow/platform vehicle, the HELI G2 Series 15–30 ton Lithium Battery Platform Truck combines unique profiling with ergonomic and aesthetic design philosophy to deliver operator comfort, ease of use, and maintenance convenience.\n\nPowered by a lithium battery and equipped with an AC control system, this machine provides stepless acceleration, high efficiency, reliable quality, comfortable operation, and strong driving power."
+    },
+    "variants": [
+      "BD150-A2LIG2",
+      "BD200-A2LIG2",
+      "BD300-A2LIG2"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "15000",
+          "20000",
+          "30000"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "5520",
+          "5665",
+          "6315"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "2050",
+          "2400",
+          "2400"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "1500/2170",
+          "1685/2310",
+          "1685/2310"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "5300",
+          "6200",
+          "6200"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Solid",
+          "Solid",
+          "Solid"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "20",
+          "16.6x2",
+          "16.6x2"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/302",
+          "80/456",
+          "80/604"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "10/15",
+          "5/10",
+          "5/10"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "8",
+          "6",
+          "5"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
