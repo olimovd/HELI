@@ -6441,5 +6441,154 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1218,
+    "slug": "heli-opd10-14-a3rlig",
+    "categoryId": 5,
+    "name": "HELI OPD10/14 A3RLIG",
+    "drive": "electric",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-opd10-14-a3rlig-mxlh2bx93fg.webp",
+      "assets/uploads/products/heli-opd10-14-a3rlig-mxlh2efks0y.webp",
+      "assets/uploads/products/heli-opd10-14-a3rlig-mxlh2g2v634.webp",
+      "assets/uploads/products/heli-opd10-14-a3rlig-mxlh2hf3uqd.webp",
+      "assets/uploads/products/heli-opd10-14-a3rlig-mxlh2inxt8v.webp"
+    ],
+    "shortDesc": {
+      "uz": "G seriyali o‘rta va yuqori darajali litiy batareyali buyurtma yig‘uvchi (order picker)",
+      "ru": "Средне- и высокоуровневый комплектовщик заказов с литиевой батареей серии G",
+      "en": "G Series Medium- and High-Level Lithium Battery Order Picker"
+    },
+    "fullDesc": {
+      "uz": "Unumdorlik\nKichik umumiy o‘lchamlari texnikani tor joylarda buyurtmalarni yig‘ish operatsiyalari uchun yanada moslashtiradi. Harakatlanish tezligi va ko‘tarish tezligi sohadagi eng yuqori (birinchi toifali) darajaga yetadi.\n\nTashqi ko‘rinishi\nButun texnika brendning o‘ziga xos oilaviy dizayn konsepsiyasini o‘zida mujassam etgan bo‘lib, silliq (aerodinamik) konturga ega; korpus bo‘ylab o‘tuvchi uzluksiz to‘g‘ri va ravon chiziqlar dinamika hamda estetikani uyg‘unlashtirib, texnikaning tanib olinishini yanada oshiradi.\n\nXavfsizlik\nMustaqil ravishda ishlab chiqilgan \"HELI Active Safety Control System\" (HELI faol xavfsizlikni boshqarish tizimi) foydalanuvchilar va butun texnika uchun har tomonlama xavfsizlik himoyasini ta'minlaydi.\n\nIshonchlilik\nA'lo darajadagi ergonomikaga ega mustahkam va uzoq muddat xizmat qiluvchi texnika konstruksiyasi. Asosiy butlovchi qismlar mustaqil ravishda ishlab chiqilgan. Butun texnika ham, uning tarkibiy qismlari ham qat'iy mustahkamlik sinovlaridan muvaffaqiyatli o‘tgan.",
+      "ru": "Производительность\nКомпактные габаритные размеры делают машину максимально подходящей для операций по подбору заказов в узких пространствах. Скорость передвижения и скорость подъема достигают передового (первоклассного) уровня в отрасли.\n\nВнешний вид\nЭкстерьер машины воплощает фирменную семейную концепцию дизайна, имеет обтекаемый силуэт, а непрерывные прямые и плавные линии, проходящие через весь корпус, сочетают в себе динамику и эстетику, повышая узнаваемость техники.\n\nБезопасность\nСамостоятельно разработанная система «HELI Active Safety Control System» (Система активного контроля безопасности HELI) обеспечивает комплексную защиту оператора и всей машины.\n\nНадежность\nПрочная и долговечная конструкция машины с превосходной эргономикой. Ключевые компоненты разработаны самостоятельно. Как машина в целом, так и ее отдельные узлы прошли строгие испытания на прочность.",
+      "en": "Performance\nCompact overall dimensions make the vehicle ideally suited for order-picking operations in narrow spaces. Both travel speed and lifting speed reach first-class levels in the industry.\n\nAppearance\nThe entire vehicle incorporates a unified family-style design concept, adopting a streamlined outline with continuous straight lines and curves running through the body—combining dynamics and aesthetics for higher brand recognition.\n\nSafety\nThe independently developed \"HELI Active Safety Control System\" provides comprehensive safety protection for both operators and the entire vehicle.\n\nReliability\nSolid and durable vehicle structure with excellent ergonomics. Key components are independently developed, and both the complete vehicle and its individual components have passed strict strength testing."
+    },
+    "variants": [
+      "OPD10-A3RLIG",
+      "OPD14-A3RLIG"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "1000",
+          "1400"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "600",
+          "600"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "4000/5000/6000/7000/8000/9000/9300",
+          "4000/5000/6000/7000/8000/9000/9300"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "2000",
+          "2000"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "1220/1525",
+          ""
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2215",
+          "2215"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "1750",
+          "1750"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Polyurethane",
+          "Polyurethane"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "6/18",
+          "6/18"
+        ]
+      },
+      {
+        "key": "battery",
+        "unit": "V/Ah",
+        "values": [
+          "80/202",
+          "80/250"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "12",
+          "12"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "m/s",
+        "values": [
+          "0.38/0.51",
+          "0.38/0.51"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "5/5",
+          "5/5"
+        ]
+      },
+      {
+        "key": "forkLength",
+        "unit": "mm",
+        "values": [
+          "1220",
+          "1220"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-13"
   }
 ]
