@@ -6919,7 +6919,7 @@
     "qty": null,
     "price": null,
     "currency": "USD",
-    "featured": false,
+    "featured": true,
     "visible": true,
     "images": [
       "assets/uploads/products/heli-rshd4527-4531-a19llig2-mxlo5lekas4.webp"
