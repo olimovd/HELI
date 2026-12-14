@@ -7029,5 +7029,106 @@
       }
     ],
     "updatedAt": "2026-12-13"
+  },
+  {
+    "id": 1225,
+    "slug": "heli-35thcj-50thcj",
+    "categoryId": 11,
+    "name": "HELI 35THCJ-50THCJ",
+    "drive": "diesel",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-35thcj-50thcj-mxmrkzbmw1y.webp",
+      "assets/uploads/products/heli-35thcj-50thcj-mxmrkzk13hm.webp",
+      "assets/uploads/products/heli-35thcj-50thcj-mxmrkzs489n.webp",
+      "assets/uploads/products/heli-35thcj-50thcj-mxmrl00uupu.webp",
+      "assets/uploads/products/heli-35thcj-50thcj-mxmrl08io0g.webp"
+    ],
+    "shortDesc": {
+      "uz": "H seriyali teleskopik yuklagichlar (Yo‘ltanlamas o‘zgaruvchan uzatmali yuklagich)",
+      "ru": "Телескопические погрузчики серии H (Внедорожный погрузчик с телескопической стрелой)",
+      "en": "H Series Telescopic Handlers (Rough-Terrain Variable Reach Truck)"
+    },
+    "fullDesc": {
+      "uz": "• Gidrostatik transmissiya tizimi, to‘liq uzatma (4WD), yuqori tortish kuchi va samaradorlik; avtomatik harakatlanish va dvigatelning o‘chib qolishiga qarshi boshqaruv (DA control) tizimi quvvatni ishchi jihozlar va transmissiya tizimi o‘rtasida optimal taqsimlaydi.\n\n• Oqimni taqsimlovchi (LUDV) ishchi jihozlarni boshqarish tizimi, parallel harakatlanish va elektro-proporsional boshqaruv tufayli texnikaning barqaror va ravon ishlashi ta'minlanadi.\n\n• Ko‘p funksiyali joystik texnikaning harakatlanishini, yukni ortish/tushirishni va vilkalarni tekislashni bitta nuqtadan boshqarish imkonini beradi.\n\n• Qo‘shimcha (opsional) dvigatel: QUANCHAI dvigateli (National III / IV ekologik standartlari).\n\n• Uchta rul boshqaruvi rejimi:\n  – 2WS: ikki g‘ildirakli burilish;\n  – 4WS-A: to‘rt g‘ildirakli burilish (kichik radiusli aylanma burilish);\n  – 4WS-B: to‘rt g‘ildirakli burilish («qisqichbaqa» / yonlama yurish rejimi).\n\n• Yuk og‘irligi va aylantiruvchi momentni real vaqt rejimida ko‘rsatish funksiyasi.\n\n• Haddan tashqari yuklanish (peregruzka) yuzaga kelganda avtomatik favqulodda to‘xtash tizimi.\n\n• Vilkalarni avtomatik gorizontal tekislash funksiyasi.\n\n• Operator mavjudligini aniqlovchi xavfsizlik funksiyasi (operator o‘rindiqda bo‘lmaganda harakatni bloklash).\n\n• FOPS va ROPS xavfsizlik standartlariga javob beruvchi mustahkam himoya kabinasi.",
+      "ru": "• Гидростатическая трансмиссия, полный привод (4WD), высокое тяговое усилие и эффективность; система автоматического управления приводом и защиты от остановки двигателя (DA control) оптимально распределяет мощность между рабочим оборудованием и трансмиссией.\n\n• Система управления рабочим оборудованием с распределением потока (LUDV), параллельное перемещение и электропропорциональное управление обеспечивают плавную и стабильную работу.\n\n• Многофункциональный джойстик, позволяющий управлять движением машины, погрузкой/разгрузкой и выравниванием вил.\n\n• Опциональный двигатель: двигатель QUANCHAI (экологический стандарт National III / IV).\n\n• Три режима рулевого управления:\n  – 2WS: поворот двумя колесами;\n  – 4WS-A: поворот четырьмя колесами (координированный разворот);\n  – 4WS-B: поворот четырьмя колесами («крабовый» ход).\n\n• Отображение нагрузки и крутящего момента в режиме реального времени.\n\n• Автоматическая аварийная остановка при перегрузке.\n\n• Автоматическое выравнивание вил.\n\n• Функция безопасности обнаружения присутствия оператора.\n\n• Кабина усиленной конструкции, соответствующая стандартам безопасности FOPS и ROPS.",
+      "en": "• Hydrostatic drivetrain system, 4WD, high traction and efficiency; automatic drive and anti-stall control (DA control) optimally distributes power between the working implement and the drivetrain system.\n\n• Flow-sharing (LUDV) implement control system, parallel movement, and electro-proportional control ensure smooth and stable operation.\n\n• Multifunctional joystick that controls vehicle driving, cargo loading/unloading, and fork leveling.\n\n• Optional engine: QUANCHAI engine (National III / IV emission standards).\n\n• Three steering modes:\n  – 2WS: Two-wheel steering;\n  – 4WS-A: Four-wheel steering (coordinated turn);\n  – 4WS-B: Four-wheel steering (crab steer).\n\n• Real-time display of load and torque.\n\n• Automatic emergency stop upon overload.\n\n• Automatic fork leveling.\n\n• Operator presence-detecting safety function.\n\n• FOPS and ROPS certified protective cab structure."
+    },
+    "variants": [
+      "35THCJ",
+      "40THCJ",
+      "50THCJ"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "3500",
+          "4000",
+          "5000"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "5.1/8.7/8.8/13",
+          "5.1/8.7/8.8/13",
+          "5.1/8.7/8.8/13"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "6285/6435/6535",
+          "6285/6435/6535",
+          "6285/6435/6535"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "2400",
+          "2400",
+          "2400"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "2660",
+          "2660",
+          "2660"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "4532",
+          "4532",
+          "4532"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic/Solid",
+          "Pneumatic/Solid",
+          "Pneumatic/Solid"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-14"
   }
 ]
