@@ -6940,5 +6940,128 @@
       }
     ],
     "updatedAt": "2026-12-14"
+  },
+  {
+    "id": 1226,
+    "slug": "heli-rsh4531-27-v05",
+    "categoryId": 3,
+    "name": "HELI RSH4531(27)-V05",
+    "drive": "diesel",
+    "stock": "on_order",
+    "qty": null,
+    "price": null,
+    "currency": "USD",
+    "featured": false,
+    "visible": true,
+    "images": [
+      "assets/uploads/products/heli-rsh4531-27-v05-mxsvo662b3c.webp"
+    ],
+    "shortDesc": {
+      "uz": "45 tonnalik richstaker (Reach stacker)",
+      "ru": "Ричстакер, 45 т",
+      "en": "45t Reach Stacker"
+    },
+    "fullDesc": {
+      "uz": "Xususiyatlari\n\n• Dvigatel tizimi: EURO IIIA ekologik standartiga (China Stage III) javob beruvchi VOLVO TAD1151VE dvigateli;\n\n• Uzatmalar qutisi va gidrotransformator: DANA 36000 uzatmalar qutisi;\n\n• Og‘ir yetakchi ko‘prik: Yuqori ishonchlilikka ega Kessler moyli (wet) yetakchi ko‘prigi;\n\n• A'lo darajadagi tormozlash ko‘rsatkichlari hamda yuqori unumdorlik, barqarorlik va ishonchlilikka ega gidravlik tizim;\n\n• ELME kompaniyasining mutlaqo yangi 817INN yuk ko‘tarish qurilmasi (sprederi) qo‘llanilgan.",
+      "ru": "Особенности\n\n• Двигательная система: Двигатель VOLVO TAD1151VE, соответствующий экологическому стандарту EURO IIIA (China Stage III);\n\n• Коробка передач и гидротрансформатор: Коробка передач DANA 36000;\n\n• Усиленный ведущий мост: Высоконадежный ведущий мост Kessler с тормозами в масляной ванне (мокрого типа);\n\n• Превосходная эффективность торможения и гидравлическая система с высокими показателями производительности, стабильности и надежности;\n\n• Оснащен совершенно новым грузозахватным устройством (спредером) ELME 817INN.",
+      "en": "Features\n\n• Engine System: VOLVO TAD1151VE engine meeting EURO IIIA emission standards (China Stage III);\n\n• Gearbox & Torque Converter: DANA 36000 transmission;\n\n• Heavy-Duty Drive Axle: High-reliability Kessler wet-disc drive axle;\n\n• Excellent braking performance paired with a hydraulic system delivering superior performance, stability, and reliability;\n\n• Equipped with ELME's brand-new 817INN lifting spreader."
+    },
+    "variants": [
+      "RSH4531-V05"
+    ],
+    "specs": [
+      {
+        "key": "capacity",
+        "unit": "kg",
+        "values": [
+          "45000/31000/15000"
+        ]
+      },
+      {
+        "key": "loadCenter",
+        "unit": "mm",
+        "values": [
+          "1965/3850/6400"
+        ]
+      },
+      {
+        "key": "liftingHeight",
+        "unit": "mm",
+        "values": [
+          "15050"
+        ]
+      },
+      {
+        "key": "length",
+        "unit": "mm",
+        "values": [
+          "11370"
+        ]
+      },
+      {
+        "key": "width",
+        "unit": "mm",
+        "values": [
+          "4060"
+        ]
+      },
+      {
+        "key": "height",
+        "unit": "mm",
+        "values": [
+          "4754"
+        ]
+      },
+      {
+        "key": "turnRadius",
+        "unit": "mm",
+        "values": [
+          "7990"
+        ]
+      },
+      {
+        "key": "tires",
+        "unit": "",
+        "values": [
+          "Pneumatic"
+        ]
+      },
+      {
+        "key": "enginePower",
+        "unit": "kW",
+        "values": [
+          "265"
+        ]
+      },
+      {
+        "key": "engineModel",
+        "unit": "",
+        "values": [
+          "VOLVO TAD1151VE"
+        ]
+      },
+      {
+        "key": "travelSpeed",
+        "unit": "km/h",
+        "values": [
+          "21/25"
+        ]
+      },
+      {
+        "key": "liftSpeed",
+        "unit": "mm/s",
+        "values": [
+          "520/600"
+        ]
+      },
+      {
+        "key": "gradeability",
+        "unit": "%",
+        "values": [
+          "28"
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-18"
   }
 ]
